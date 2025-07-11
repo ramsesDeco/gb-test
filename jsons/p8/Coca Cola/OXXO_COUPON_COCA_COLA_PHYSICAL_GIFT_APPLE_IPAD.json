@@ -1,0 +1,34 @@
+{
+  "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_APPLE_IPAD",
+  "company": "OXXO_COUPON",
+  "fullDescription": "¡Felicitaciones por encender tu afición y ganar con Coca-Cola! Como recompensa por tu participación, ¡has ganado un Ipad!\n\nEstamos encantados de tenerte como parte de nuestra comunidad y esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue disfrutando de tu Coca-Cola favorita!\n1. Envía un mensaje vía whatsapp al siguiente número 554 808 0824\n2. Coloca el código de tu premio, sigue las instrucciones\n3. Disfruta tu premio\n\n*Imágenes con fines ilustrativos",
+  "sponsor": "COCA_COLA",
+  "prizeDetails": "Ipad",
+  "state": "Nationwide",
+  "prizeItem": "Ipad",
+  "spinPremiaPoints": 0,
+  "instances": [
+    {
+      "ticketDetails": null,
+      "code": "AP6V19"
+    },
+    {
+      "ticketDetails": null,
+      "code": "YOSBZ5"
+    },
+    {
+      "ticketDetails": null,
+      "code": "CGF7TB"
+    },
+    {
+      "ticketDetails": null,
+      "code": "5EMNBC"
+    },
+    {
+      "ticketDetails": null,
+      "code": "25G1KB"
+    }
+  ],
+  "golden": false,
+  "qr": false
+}

@@ -1,0 +1,22 @@
+{
+  "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_PORTABLE_PLAYSTATION",
+  "company": "OXXO_COUPON",
+  "fullDescription": "¡Felicitaciones por encender tu afición y ganar con Coca-Cola! Como recompensa por tu participación, ¡has ganado un Play Station Portal!\n\nEstamos encantados de tenerte como parte de nuestra comunidad y esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue disfrutando de tu Coca-Cola favorita!\n1. Envía un mensaje vía whatsapp al siguiente número 554 808 0824\n2. Coloca el código de tu premio, sigue las instrucciones\n3. Disfruta tu premio\n\n*Imágenes con fines ilustrativos",
+  "sponsor": "COCA_COLA",
+  "prizeDetails": "Play Station Portal",
+  "state": "Nationwide",
+  "prizeItem": "Play Station Portal",
+  "spinPremiaPoints": 0,
+  "instances": [
+    {
+      "ticketDetails": null,
+      "code": "GPTY4U"
+    },
+    {
+      "ticketDetails": null,
+      "code": "2042O8"
+    }
+  ],
+  "golden": true,
+  "qr": false
+}
