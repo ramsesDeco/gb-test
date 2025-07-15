@@ -1,0 +1,1777 @@
+{
+  "name": "QA Campaign - 2BFD711FD",
+  "startDate": "2025-07-16",
+  "endDate": "2025-08-20",
+  "allowedStations": [],
+  "prizeTypeConfig": [
+    {
+      "name": "SPIN_PREMIA_EMPTY_RULE",
+      "company": "EMPTY_RULE",
+      "fullDescription": "Sin premio",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Sin premio",
+      "state": "Nationwide",
+      "prizeItem": "",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "68BB5CE2F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "AF166AE72"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3796CA37E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "92B69CF1F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1E7CF26A9"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_PREMIA_2X1_HORMIGUITAS_INDY",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 2x1 en hormiguitas indy 13g. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Producto 2x1",
+      "state": "Nationwide",
+      "prizeItem": "Producto 2x1",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "475F6E024"
+        },
+        {
+          "ticketDetails": null,
+          "code": "53151BFC0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "AEBFAB8EC"
+        },
+        {
+          "ticketDetails": null,
+          "code": "38082639D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "692F2CC9E"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_PREMIA_DISCOUNT_30_GALLETAS_CRACKETS",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en Galletas Crackets 95g. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Descuento de 30%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 30%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "CA4E7153A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9C2AA9EB4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "22CE44DCF"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EAD3F7545"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DB600549A"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_PREMIA_DISCOUNT_35_CARLOS_V",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 35% de descuento en Carlos V 18g. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Descuento de 35%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 35%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "9FB49BDE8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FB2372676"
+        },
+        {
+          "ticketDetails": null,
+          "code": "09CC7BBC1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B383A401B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "687D527F4"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_PREMIA_DISCOUNT_50_REBANADAS_BIMBO",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 50% de descuento en Rebanadas Bimbo 55g. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Descuento de 50%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 50%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "D700A9140"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9814A0A13"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2E89069D7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "524828BDC"
+        },
+        {
+          "ticketDetails": null,
+          "code": "88DB99D1B"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_VITAWA_1L",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 Agua Vitawa 1L. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Producto Gratis",
+      "state": "Nationwide",
+      "prizeItem": "Producto Gratis",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "208EE9C20"
+        },
+        {
+          "ticketDetails": null,
+          "code": "35CDB1CB3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A829BBE73"
+        },
+        {
+          "ticketDetails": null,
+          "code": "554DF2F9A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "88D7F7874"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_CACAHUATES",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 paquete de Cacahuate japones bitz variedades (Cacahuate jumbo natural bitz 150gr, Cacahuate japones habanero jumbo 130 gr, Cacahuate japones limon jumbo 150 gr, Cacahuate mezcla enchilada bitz 110 gr, Cacahuate japones enchilado jumbo 130 gr ó Cacahuate fritomix enchilado bitz 110 gr). Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Producto Gratis",
+      "state": "Nationwide",
+      "prizeItem": "Producto Gratis",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "A93960D87"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C237D4E68"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CC918A4C6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E99F2A934"
+        },
+        {
+          "ticketDetails": null,
+          "code": "03E197028"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_ANDATTI",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 Café andatti americano frío o caliente grande 16oz. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Producto Gratis",
+      "state": "Nationwide",
+      "prizeItem": "Producto Gratis",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "77822A9F4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2276CE6FA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C20CFEC4C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D29328575"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C944B86B7"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COLA_3L",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 refresco de 3L NR de la familia Coca-Cola variedad de sabores. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Producto Gratis",
+      "state": "Nationwide",
+      "prizeItem": "Producto Gratis",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "4761E3989"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4D3405BAA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "12FE1579F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "93C1F5B6C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D0479AD44"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COLA_600ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 refresco de 600ml NR de la familia Coca-Cola variedad de sabores. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Producto Gratis",
+      "state": "Nationwide",
+      "prizeItem": "Producto Gratis",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "E4A97E4F9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1AB3E11EE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "681246F2E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BBAB216C0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2006CC3B1"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_PASTELITO",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 Pastelito Gansito 50gr. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Producto Gratis",
+      "state": "Nationwide",
+      "prizeItem": "Producto Gratis",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "C9C718927"
+        },
+        {
+          "ticketDetails": null,
+          "code": "92676F48C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CECD31652"
+        },
+        {
+          "ticketDetails": null,
+          "code": "49E057040"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0EF11DA49"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_RUFLES",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 Ruffles Queso grandes 120g. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "Producto Gratis",
+      "state": "Nationwide",
+      "prizeItem": "Producto Gratis",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "2ABF68655"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9C5D9A421"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F96D39D51"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B8F62879A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "726F3751F"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "SPIN_PREMIA_POINTS_40",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 40 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "40",
+      "state": "Nationwide",
+      "prizeItem": "40 puntos Spin Premia",
+      "spinPremiaPoints": 40,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "CA747A37A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8E3F52C34"
+        },
+        {
+          "ticketDetails": null,
+          "code": "821C32570"
+        },
+        {
+          "ticketDetails": null,
+          "code": "73389F5C5"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EF1F79070"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "SPIN_PREMIA_POINTS_50",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 50 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "50",
+      "state": "Nationwide",
+      "prizeItem": "50 puntos Spin Premia",
+      "spinPremiaPoints": 50,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "99DF89636"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1C7265958"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4C0D2630B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CEAD69772"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F47BD0900"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "SPIN_PREMIA_POINTS_100",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 100 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "100",
+      "state": "Nationwide",
+      "prizeItem": "100 puntos Spin Premia",
+      "spinPremiaPoints": 100,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "7FF905148"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A17C98587"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F2EFFF461"
+        },
+        {
+          "ticketDetails": null,
+          "code": "312F9DF2F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4A34BEB4B"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "SPIN_PREMIA_POINTS_500",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 500 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "500",
+      "state": "Nationwide",
+      "prizeItem": "500 puntos Spin Premia",
+      "spinPremiaPoints": 500,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "A9C4CF25B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D7F5B257E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BC3D55125"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E926E87C1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2A577E3C2"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "SPIN_PREMIA_POINTS_1000",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 1,000 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "1,000",
+      "state": "Nationwide",
+      "prizeItem": "1,000 puntos Spin Premia",
+      "spinPremiaPoints": 1000,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "A46F78146"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6D7F80192"
+        },
+        {
+          "ticketDetails": null,
+          "code": "619D15311"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6AA83649C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "950544CE6"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "SPIN_PREMIA_POINTS_2000",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 2,000 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_PREMIA",
+      "prizeDetails": "2,000",
+      "state": "Nationwide",
+      "prizeItem": "2,000 puntos Spin Premia",
+      "spinPremiaPoints": 2000,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "386448EFB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C0025B1C5"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F59C12A26"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F92B8B10F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B1EB9BE31"
+        }
+      ],
+      "golden": true,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_FREE_CIEL_WATER_600ML_BY_1_POWERADE_1L",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 Agua Purificada Ciel 600ml comprando 1 Powerade variedad 1L (POWERADE moras 1LT, POWERADE frutas 1LT, POWERADE lima limón 1L, POWERADE uva 1LT o POWERADE naranja mandarina 1L).\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Producto gratis x comprar",
+      "state": "Nationwide",
+      "prizeItem": "Producto gratis x comprar",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "03110F9A3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6F8DAE733"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6095B2F6A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D737683EC"
+        },
+        {
+          "ticketDetails": null,
+          "code": "44FFF0444"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_15_ZERO",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 15% de descuento en un producto de 600 ml de Coca-Cola Zero.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 15%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 15%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "EF8D2FFDE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4C336443E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DF659CB87"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4397CCE67"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D5C3363CD"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_15_SPRITE",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 15% de descuento en un producto Sprite 600 ml.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 15%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 15%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "87FBCE44A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "64BCD0243"
+        },
+        {
+          "ticketDetails": null,
+          "code": "AF581C24C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "40359D864"
+        },
+        {
+          "ticketDetails": null,
+          "code": "62795F87D"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_20_ZERO",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 20% de descuento en un producto de 600 ml de Coca-Cola Zero.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 20%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 20%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "E08F13821"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A41DC23A8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4DB79BA1C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FD388CBCA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "59B554001"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_20_SPRITE",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 20% de descuento en un producto Sprite 600 ml.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 20%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 20%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "FD4A128A6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FCE9CCA25"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3C91929EA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "331692421"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4C5B46E39"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_2X1_FLAVORED_SANTA_CLARA_MILK_200ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 2x1 Leche saborizada Santa Clara variedad 200ml. (Leche cappuchino 200 ml tetra , Leche vainilla 200 ml tetra, Leche fresa 200 ml tetra ó Leche chocolate 200 ml tetra)\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Producto 2x1",
+      "state": "Nationwide",
+      "prizeItem": "Producto 2x1",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "F6B9865F5"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3630BA1AE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3F888A456"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CC127DD91"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2E4D7F1B0"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_2X1_VITAWATER_2500ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 2x1 Vitamin Water variedad 340ml a 500ml (Vitaminwater citric trop 6/500 ml fort, Vitaminwater power 6/500 ml fort, Vitaminwater restore 6/500 ml fort, Vitaminwater power 340 ml fort o Vitaminwater restore 340 ml fort).\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Producto 2x1",
+      "state": "Nationwide",
+      "prizeItem": "Producto 2x1",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "37C253E5A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B7B9DEF14"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1DC9DE426"
+        },
+        {
+          "ticketDetails": null,
+          "code": "65D9CB4BD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F9DE0AEC0"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_2X1_FLASHLYTE_SUERO_625ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 2x1 en Flashlyte suero 625 ml. (FLASHLYTE 625ML coco limón, FLASHLYTE 625ML sandia, FLASHLYTE 625ML fresa o FLASHLYTE 625ML uva)\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Producto 2x1",
+      "state": "Nationwide",
+      "prizeItem": "Producto 2x1",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "F408B17F6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "157D014CE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "32521F0BA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EAAEC43DD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9445FB9CE"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_2X40_ARTDS_355ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 2x$40 Topo Chico Hard Seltzer o Drinks Mexicanos variedad 355ml. (Margarita fresa 355ml, Margarita limón 355ml, Paloma 355ml ó Cantarito 355ml)\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Producto 2x$40 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto 2x$40 pesos",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "D8BC1AB4E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FE64D746C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F5492103E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F49DC3456"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2E5350C12"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_ZERO",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 30% de descuento en un producto de 600 ml de Coca-Cola Zero.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 30%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 30%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "D3336D26B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7A51C4C7C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "937B2D9BA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FF7E4AC40"
+        },
+        {
+          "ticketDetails": null,
+          "code": "70E859CB3"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_SPRITE",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 30% de descuento en un producto Sprite 600 ml.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 30%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 30%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "8FB60D826"
+        },
+        {
+          "ticketDetails": null,
+          "code": "26BBF786E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0437AE814"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D8528BEAB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EA896B8C3"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_FUZE_TEA",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en un producto Fuze Tea variedad 600ml y 1L (fuze tea negro dzo 600 ml, fuze tea negro sabor limon 600 ml, fuze tea negro con jugo frutos rojos 600 ml, fuze tea verde sabor limon 600 ml, fuze tea verde fresa aloe 600 ml, fuze tea negro sabor limon 1 lt o fuze tea negro durazno 1 lt).\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 30%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 30%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "DED6D1DD6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EC915F744"
+        },
+        {
+          "ticketDetails": null,
+          "code": "11A7168E7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7ECCF89F0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BEC4A61BD"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_STANTA_CLARA_MILK_1L",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en un producto Leche Santa Clara variedad 1L (Leche Entera UHT 1lt Santa Clara, Leche Deslactosada UHT 1lt Santa Clara, Leche Entera UHT 1lt Santa Clara o Leche Deslactosada UHT 1lt Santa Clara).\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 30%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 30%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "CE09F0353"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BC34AE296"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B149F1D6F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "919A8114C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1A9E1E7CE"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_FLASHLYTE_SUERO",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en un producto Flashlyte variedad 625ml. (FLASHLYTE 625ML coco limón, FLASHLYTE 625ML sandia, FLASHLYTE 625ML fresa o FLASHLYTE 625ML uva)\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 30%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 30%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "9C011D222"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E809858A8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9A59194F6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2E196D4FA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1ACAA5A63"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_3X2_POWERADE_1L",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 3x2 en productos Powerade variedad 1L (POWERADE moras 1LT, POWERADE frutas 1LT, POWERADE lima limón 1L, POWERADE uva 1LT o POWERADE naranja mandarina 1L)\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Producto 3x2",
+      "state": "Nationwide",
+      "prizeItem": "Producto 3x2",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "7D22CDA69"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2D8A3CA74"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9009EE3CD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "662AE2FAE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C3F1479F8"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_50_ZERO",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 50% de descuento en un producto de 600 ml de Coca-Cola Zero.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 50%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 50%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "49FC1AD6F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FB714446D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0C6A6A847"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F4FF412C9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0C95B941A"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_50_SPRITE",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 50% de descuento en un producto Sprite 600 ml.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Descuento de 50%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 50%",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "570C2EB08"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C4EB84A4E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F11CF3639"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C72D4CFED"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F860028DC"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_APPLE_WATCH",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicitaciones por encender tu afición y ganar con Coca-Cola! Como recompensa por tu participación, ¡has ganado un Apple Watch SE (2nd Gen)!\n\nEstamos encantados de tenerte como parte de nuestra comunidad y esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue disfrutando de tu Coca-Cola favorita!\n1. Envía un mensaje vía whatsapp al siguiente número 554 808 0824\n2. Coloca el código de tu premio, sigue las instrucciones\n3. Disfruta tu premio\n\n*Imágenes con fines ilustrativos",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Apple Watch SE (2nd Gen)",
+      "state": "Nationwide",
+      "prizeItem": "Apple Watch SE (2nd Gen)",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "FE28FB082"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0A4E6C840"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3826DD69A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7BE126470"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CC8EEA4CE"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_GO_PRO",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicitaciones por encender tu afición y ganar con Coca-Cola! Como recompensa por tu participación, ¡has ganado una Go Pro 10 Quick!\n\nEstamos encantados de tenerte como parte de nuestra comunidad y esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue disfrutando de tu Coca-Cola favorita!\n1. Envía un mensaje vía whatsapp al siguiente número 554 808 0824\n2. Coloca el código de tu premio, sigue las instrucciones\n3. Disfruta tu premio\n\n*Imágenes con fines ilustrativos",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Go Pro 10 Quick",
+      "state": "Nationwide",
+      "prizeItem": "Go Pro 10 Quick",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "9EAB70559"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EB31EF741"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3176A2B6D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BA712B203"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C3DB74657"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_APPLE_IPAD",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicitaciones por encender tu afición y ganar con Coca-Cola! Como recompensa por tu participación, ¡has ganado un Ipad!\n\nEstamos encantados de tenerte como parte de nuestra comunidad y esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue disfrutando de tu Coca-Cola favorita!\n1. Envía un mensaje vía whatsapp al siguiente número 554 808 0824\n2. Coloca el código de tu premio, sigue las instrucciones\n3. Disfruta tu premio\n\n*Imágenes con fines ilustrativos",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Ipad",
+      "state": "Nationwide",
+      "prizeItem": "Ipad",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "E899F06EA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E0EC1CEB8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "27BA53178"
+        },
+        {
+          "ticketDetails": null,
+          "code": "35A36308E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D77087BF9"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_JUICE_413M_FOR_15_MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un Jugo Del Valle Variedad 413ml a solo $15 c/u (Del Valle Durazno 413ml, Del Valle Mango 413ml o Del valle manzana 413ml).\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Producto x $15 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto x $15 pesos",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "3230C9CC0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EAA784AFC"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DFF9D44C3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B198DF5DE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "27A6ACAB8"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_FLAVORED_MILK_250ML_FOR_17_MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado una Leche Saborizada Santa Clara variedad 250ml a solo $17 c/u. (leche santa clara café supremo 250 ml, uht saborizada fresa 250 ml, uht saborizada triple choc 250 ml, leche santa clara churro 250 ML, Café MOKA 250 ml, Café Tradicional 250ml o Café Crema Irlandesa 250ml)\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Producto x $17 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto x $17 pesos",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "E9DA4C28B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8846586DA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D406A0009"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0E8DB5BAE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6CF60EDA8"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_ADIDAS_DIGITAL_WALLET_5000_MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicitaciones por encender tu afición y ganar con Coca-Cola! Como recompensa por tu participación, ¡has ganado un Monedero electrónico Adidas de $5,000 pesos!\n\nEstamos encantados de tenerte como parte de nuestra comunidad y esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue disfrutando de tu Coca-Cola favorita!\n1. Envía un mensaje vía whatsapp al siguiente número 554 808 0824\n2. Coloca el código de tu premio, sigue las instrucciones\n3. Disfruta tu premio\n\n*Imágenes con fines ilustrativos",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Monedero electrónico Adidas",
+      "state": "Nationwide",
+      "prizeItem": "Monedero electrónico Adidas",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "06109E3D2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D21330E72"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E285E13C1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E5AF35877"
+        },
+        {
+          "ticketDetails": null,
+          "code": "879523E41"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_LIVERPOOL_DIGITAL_WALLET_2000_MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicitaciones por encender tu afición y ganar con Coca-Cola! Como recompensa por tu participación, ¡has ganado un Monedero electrónico Liverpool de $2,000 pesos!\n\nEstamos encantados de tenerte como parte de nuestra comunidad y esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue disfrutando de tu Coca-Cola favorita!\n1. Envía un mensaje vía whatsapp al siguiente número 554 808 0824\n2. Coloca el código de tu premio, sigue las instrucciones\n3. Disfruta tu premio\n\n*Imágenes con fines ilustrativos",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Monedero electrónico Liverpool",
+      "state": "Nationwide",
+      "prizeItem": "Monedero electrónico Liverpool",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "C9B6C9DC4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DF5CF0B3C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "150D9DFD5"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A4850A5F9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5424426CA"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_PORTABLE_PLAYSTATION",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicitaciones por encender tu afición y ganar con Coca-Cola! Como recompensa por tu participación, ¡has ganado un Play Station Portal!\n\nEstamos encantados de tenerte como parte de nuestra comunidad y esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue disfrutando de tu Coca-Cola favorita!\n1. Envía un mensaje vía whatsapp al siguiente número 554 808 0824\n2. Coloca el código de tu premio, sigue las instrucciones\n3. Disfruta tu premio\n\n*Imágenes con fines ilustrativos",
+      "sponsor": "COCA_COLA",
+      "prizeDetails": "Play Station Portal",
+      "state": "Nationwide",
+      "prizeItem": "Play Station Portal",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "87A8BDCEA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3FD8AFE12"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B70D11B9C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A2C34FC41"
+        },
+        {
+          "ticketDetails": null,
+          "code": "758D157A3"
+        }
+      ],
+      "golden": true,
+      "qr": false
+    },
+    {
+      "name": "TECATE_EMPTY_RULE",
+      "company": "EMPTY_RULE",
+      "fullDescription": "Sin premio",
+      "sponsor": "TECATE",
+      "prizeDetails": "Sin premio",
+      "state": "Nationwide",
+      "prizeItem": "",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "D051A5FD9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "214A2AEBB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6C499DCF8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D92018BE4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1BAF611F1"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_TECATE_12_PACK_FOR_120_MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 12 pack de tecate light o tecate rojo por $120 pesos.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "Producto x $120 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto x $120 pesos",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "11C629CAF"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EBCF7C2B4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1B3C99C74"
+        },
+        {
+          "ticketDetails": null,
+          "code": "93C0924C7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D60E7C2D2"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_TECATE_12_PACK_FOR_80_MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 12 pack de tecate light o tecate rojo por $80 pesos.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "Producto x $80 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto x $80 pesos",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "D79F0C01A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "06FA666A2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5D5B51ADE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9B52B573B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "24921A825"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_TECATE_2X1_473ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 2x1 en tecate light u orginal lata de 473ml.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "Producto 2x1",
+      "state": "Nationwide",
+      "prizeItem": "Producto 2x1",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "666EE147D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D113B0DD6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4A777F6FE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C30E94709"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9907B1D18"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "OXXO_COUPON_TECATE_3X2_473ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 3x2 en tecate light u orginal lata de 473ml.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "Producto 3x2",
+      "state": "Nationwide",
+      "prizeItem": "Producto 3x2",
+      "spinPremiaPoints": 0,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "AA0A478E6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "81FCF0880"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BE9184F87"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C692F8AA4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "81A7050A7"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "TECATE_SPIN_PREMIA_POINTS_20",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 20 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "20",
+      "state": "Nationwide",
+      "prizeItem": "20 puntos Spin Premia",
+      "spinPremiaPoints": 20,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "0B65BE7A2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1F019586E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A5656FF7B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B35B6C210"
+        },
+        {
+          "ticketDetails": null,
+          "code": "22F9DBCD1"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "TECATE_SPIN_PREMIA_POINTS_40",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 40 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "40",
+      "state": "Nationwide",
+      "prizeItem": "40 puntos Spin Premia",
+      "spinPremiaPoints": 40,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "3B1485307"
+        },
+        {
+          "ticketDetails": null,
+          "code": "307B4EF56"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D353245A9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3E5EBEAF5"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9CF3CF80B"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "TECATE_SPIN_PREMIA_POINTS_200",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 200 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "200",
+      "state": "Nationwide",
+      "prizeItem": "200 puntos Spin Premia",
+      "spinPremiaPoints": 200,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "2F553CFB4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "791938370"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1BCC2234E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "95896F729"
+        },
+        {
+          "ticketDetails": null,
+          "code": "AFB9E9E00"
+        }
+      ],
+      "golden": false,
+      "qr": false
+    },
+    {
+      "name": "TECATE_SPIN_PREMIA_POINTS_3000",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 3000 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "3000",
+      "state": "Nationwide",
+      "prizeItem": "3000 puntos Spin Premia",
+      "spinPremiaPoints": 3000,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "26BD481F7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EDED0B0D7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B993DCEC1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C83EF6ACE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A7DA0CDE3"
+        }
+      ],
+      "golden": true,
+      "qr": false
+    }
+  ],
+  "nationWide": true
+}
