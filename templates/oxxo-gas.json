@@ -8,9 +8,9 @@
     "state": "Nationwide",
     "prizeItem": "15 puntos Spin Premia",
     "spinPremiaPoints": 15,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXG_SPIN_PREMIA_POINTS_25": {
     "name": "OXG_SPIN_PREMIA_POINTS_25",
@@ -21,9 +21,9 @@
     "state": "Nationwide",
     "prizeItem": "25 puntos Spin Premia",
     "spinPremiaPoints": 25,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXG_SPIN_PREMIA_POINTS_50": {
     "name": "OXG_SPIN_PREMIA_POINTS_50",
@@ -34,9 +34,9 @@
     "state": "Nationwide",
     "prizeItem": "50 puntos Spin Premia",
     "spinPremiaPoints": 50,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXG_SPIN_PREMIA_POINTS_100": {
     "name": "OXG_SPIN_PREMIA_POINTS_100",
@@ -47,9 +47,9 @@
     "state": "Nationwide",
     "prizeItem": "100 puntos Spin Premia",
     "spinPremiaPoints": 100,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXG_SPIN_PREMIA_POINTS_150": {
     "name": "OXG_SPIN_PREMIA_POINTS_150",
@@ -60,9 +60,9 @@
     "state": "Nationwide",
     "prizeItem": "150 puntos Spin Premia",
     "spinPremiaPoints": 150,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXG_SPIN_PREMIA_POINTS_1000": {
     "name": "OXG_SPIN_PREMIA_POINTS_1000",
@@ -73,9 +73,9 @@
     "state": "Nationwide",
     "prizeItem": "1,000 puntos Spin Premia",
     "spinPremiaPoints": 1000,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXG_SPIN_PREMIA_POINTS_2000": {
     "name": "OXG_SPIN_PREMIA_POINTS_2000",
@@ -86,9 +86,9 @@
     "state": "Nationwide",
     "prizeItem": "2,000 puntos Spin Premia",
     "spinPremiaPoints": 2000,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXG_VOUCHER_25": {
     "name": "OXG_VOUCHER_25",
@@ -99,9 +99,9 @@
     "state": "Nationwide",
     "prizeItem": "Vale de gasolina $25",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": true
+    "qr": true,
+    "instances": []
   },
   "OXG_VOUCHER_50": {
     "name": "OXG_VOUCHER_50",
@@ -112,9 +112,9 @@
     "state": "Nationwide",
     "prizeItem": "Vale de gasolina $50",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": true
+    "qr": true,
+    "instances": []
   },
   "OXG_VOUCHER_100": {
     "name": "OXG_VOUCHER_100",
@@ -125,9 +125,9 @@
     "state": "Nationwide",
     "prizeItem": "Vale de gasolina $100",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": true
+    "qr": true,
+    "instances": []
   },
   "OXG_VOUCHER_200": {
     "name": "OXG_VOUCHER_200",
@@ -138,9 +138,9 @@
     "state": "Nationwide",
     "prizeItem": "Vale de gasolina $200",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": true
+    "qr": true,
+    "instances": []
   },
   "OXG_VOUCHER_500": {
     "name": "OXG_VOUCHER_500",
@@ -151,9 +151,9 @@
     "state": "Nationwide",
     "prizeItem": "Vale de gasolina $500",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": true
+    "qr": true,
+    "instances": []
   },
   "OXG_VOUCHER_1000": {
     "name": "OXG_VOUCHER_1000",
@@ -164,9 +164,9 @@
     "state": "Nationwide",
     "prizeItem": "Vale de gasolina $1,000",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": true,
-    "qr": true
+    "qr": true,
+    "instances": []
   },
   "OXG_COUPON_VITAWA_1L": {
     "name": "OXG_COUPON_VITAWA_1L",
@@ -177,8 +177,8 @@
     "state": "Nationwide",
     "prizeItem": "Producto Gratis",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   }
 }

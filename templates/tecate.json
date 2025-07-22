@@ -8,9 +8,9 @@
     "state": "Nationwide",
     "prizeItem": "",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_TECATE_12_PACK_FOR_80_MXN": {
     "name": "OXXO_COUPON_TECATE_12_PACK_FOR_80_MXN",
@@ -21,9 +21,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto x $80 pesos",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_TECATE_12_PACK_FOR_120_MXN": {
     "name": "OXXO_COUPON_TECATE_12_PACK_FOR_120_MXN",
@@ -34,9 +34,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto x $120 pesos",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_TECATE_2X1_473ML": {
     "name": "OXXO_COUPON_TECATE_2X1_473ML",
@@ -47,9 +47,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto 2x1",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_TECATE_3X2_473ML": {
     "name": "OXXO_COUPON_TECATE_3X2_473ML",
@@ -60,9 +60,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto 3x2",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "TECATE_SPIN_PREMIA_POINTS_20": {
     "name": "TECATE_SPIN_PREMIA_POINTS_20",
@@ -73,9 +73,9 @@
     "state": "Nationwide",
     "prizeItem": "20 puntos Spin Premia",
     "spinPremiaPoints": 20,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "TECATE_SPIN_PREMIA_POINTS_40": {
     "name": "TECATE_SPIN_PREMIA_POINTS_40",
@@ -86,9 +86,9 @@
     "state": "Nationwide",
     "prizeItem": "40 puntos Spin Premia",
     "spinPremiaPoints": 40,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "TECATE_SPIN_PREMIA_POINTS_200": {
     "name": "TECATE_SPIN_PREMIA_POINTS_200",
@@ -99,9 +99,9 @@
     "state": "Nationwide",
     "prizeItem": "200 puntos Spin Premia",
     "spinPremiaPoints": 200,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "TECATE_SPIN_PREMIA_POINTS_3000": {
     "name": "TECATE_SPIN_PREMIA_POINTS_3000",
@@ -112,8 +112,8 @@
     "state": "Nationwide",
     "prizeItem": "3000 puntos Spin Premia",
     "spinPremiaPoints": 3000,
-    "instances": [],
     "golden": true,
-    "qr": false
+    "qr": false,
+    "instances": []
   }
 }

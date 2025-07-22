@@ -8,9 +8,9 @@
     "state": "Nationwide",
     "prizeItem": "",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_15_SABORES": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_15_SABORES",
@@ -21,9 +21,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 15%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_15_ZERO": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_15_ZERO",
@@ -34,9 +34,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 15%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_15_SPRITE": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_15_SPRITE",
@@ -47,9 +47,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 15%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_20_SABORES": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_20_SABORES",
@@ -60,9 +60,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 20%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_20_ZERO": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_20_ZERO",
@@ -73,9 +73,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 20%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_20_SPRITE": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_20_SPRITE",
@@ -86,9 +86,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 20%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_30_SABORES": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_SABORES",
@@ -99,9 +99,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 30%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_30_ZERO": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_ZERO",
@@ -112,9 +112,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 30%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_30_SPRITE": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_SPRITE",
@@ -125,9 +125,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 30%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_50_SABORES": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_50_SABORES",
@@ -138,9 +138,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 50%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_50_ZERO": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_50_ZERO",
@@ -151,9 +151,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 50%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_50_SPRITE": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_50_SPRITE",
@@ -164,9 +164,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 50%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_2X40_ARTDS_355ML": {
     "name": "OXXO_COUPON_COCA_COLA_2X40_ARTDS_355ML",
@@ -177,9 +177,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto 2x$40 pesos",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_2X1_FLASHLYTE_SUERO_625ML": {
     "name": "OXXO_COUPON_COCA_COLA_2X1_FLASHLYTE_SUERO_625ML",
@@ -190,9 +190,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto 2x1",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_30_FLASHLYTE_SUERO": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_FLASHLYTE_SUERO",
@@ -203,9 +203,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 30%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_2X1_VITAWATER_2500ML": {
     "name": "OXXO_COUPON_COCA_COLA_2X1_VITAWATER_2500ML",
@@ -216,9 +216,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto 2x1",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_FREE_CIEL_WATER_600ML_BY_1_POWERADE_1L": {
     "name": "OXXO_COUPON_COCA_COLA_FREE_CIEL_WATER_600ML_BY_1_POWERADE_1L",
@@ -229,9 +229,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto gratis x comprar",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_3X2_POWERADE_1L": {
     "name": "OXXO_COUPON_COCA_COLA_3X2_POWERADE_1L",
@@ -242,9 +242,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto 3x2",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_30_FUZE_TEA": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_FUZE_TEA",
@@ -255,9 +255,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 30%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_2X1_FLAVORED_SANTA_CLARA_MILK_200ML": {
     "name": "OXXO_COUPON_COCA_COLA_2X1_FLAVORED_SANTA_CLARA_MILK_200ML",
@@ -268,9 +268,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto 2x1",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_JUICE_413M_FOR_15_MXN": {
     "name": "OXXO_COUPON_COCA_COLA_JUICE_413M_FOR_15_MXN",
@@ -281,9 +281,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto x $15 pesos",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_DISCOUNT_30_STANTA_CLARA_MILK_1L": {
     "name": "OXXO_COUPON_COCA_COLA_DISCOUNT_30_STANTA_CLARA_MILK_1L",
@@ -294,9 +294,9 @@
     "state": "Nationwide",
     "prizeItem": "Descuento de 30%",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_FLAVORED_MILK_250ML_FOR_17_MXN": {
     "name": "OXXO_COUPON_COCA_COLA_FLAVORED_MILK_250ML_FOR_17_MXN",
@@ -307,9 +307,9 @@
     "state": "Nationwide",
     "prizeItem": "Producto x $17 pesos",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_ADIDAS_DIGITAL_WALLET_5000_MXN": {
     "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_ADIDAS_DIGITAL_WALLET_5000_MXN",
@@ -320,9 +320,9 @@
     "state": "Nationwide",
     "prizeItem": "Monedero electrónico Adidas",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_GO_PRO": {
     "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_GO_PRO",
@@ -333,9 +333,9 @@
     "state": "Nationwide",
     "prizeItem": "Go Pro 10 Quick",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_APPLE_WATCH": {
     "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_APPLE_WATCH",
@@ -346,9 +346,9 @@
     "state": "Nationwide",
     "prizeItem": "Apple Watch SE (2nd Gen)",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_PORTABLE_PLAYSTATION": {
     "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_PORTABLE_PLAYSTATION",
@@ -359,9 +359,9 @@
     "state": "Nationwide",
     "prizeItem": "Play Station Portal",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": true,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_LIVERPOOL_DIGITAL_WALLET_2000_MXN": {
     "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_LIVERPOOL_DIGITAL_WALLET_2000_MXN",
@@ -372,9 +372,9 @@
     "state": "Nationwide",
     "prizeItem": "Monedero electrónico Liverpool",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_APPLE_IPAD": {
     "name": "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_APPLE_IPAD",
@@ -385,8 +385,8 @@
     "state": "Nationwide",
     "prizeItem": "Ipad",
     "spinPremiaPoints": 0,
-    "instances": [],
     "golden": false,
-    "qr": false
+    "qr": false,
+    "instances": []
   }
 }
