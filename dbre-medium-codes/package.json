@@ -1,0 +1,13 @@
+{
+  "name": "golden-box-campaigns",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "mongodb": "^6.16.0"
+  }
+}
