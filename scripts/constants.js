@@ -6,7 +6,7 @@
 const path = require("path");
 
 // Campaña activa
-const CAMPAIGN_PERIOD = "p8";
+const CAMPAIGN_PERIOD = "p9";
 const CAMPAIGN_PERIOD_DATE = {
   startDate: "2025-07-18",
   endDate: "2025-08-21",
@@ -17,12 +17,14 @@ const BASE_DIR = path.join(__dirname, "../");
 const JSON_DIR = path.join(BASE_DIR, "jsons", CAMPAIGN_PERIOD);
 const TXT_DIR = path.join(BASE_DIR, "txt", CAMPAIGN_PERIOD);
 
-// Sponsors
+// Sponsors Directory
 const SPONSORS = {
   OXXO_GAS: "OXXO GAS",
   COCA_COLA: "Coca Cola",
   SPIN: "Spin",
   TECATE: "TECATE",
+  SOL_CLAMATO: "Sol Clamato",
+  OXXO_CEL: "OXXO CEL",
 };
 
 // Importar los templates
@@ -31,6 +33,8 @@ const TEMPLATES = {
   ...require("../templates/oxxo-gas.json"),
   ...require("../templates/spin.json"),
   ...require("../templates/tecate.json"),
+  ...require("../templates/sol-clamato.json"),
+  ...require("../templates/oxxo-cel.json"),
 };
 
 const DEFAULT_TEMPLATE = {
