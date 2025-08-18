@@ -1,4 +1,30 @@
 {
+  "OXG_SPIN_PREMIA_POINTS_5": {
+    "name": "OXG_SPIN_PREMIA_POINTS_5",
+    "company": "SPIN_PREMIA_POINTS",
+    "fullDescription": "Has ganado 5 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+    "sponsor": "OXXO_GAS",
+    "prizeDetails": "5",
+    "state": "Nationwide",
+    "prizeItem": "5 puntos Spin Premia",
+    "spinPremiaPoints": 5,
+    "golden": false,
+    "qr": false,
+    "instances": []
+  },
+  "OXG_SPIN_PREMIA_POINTS_10": {
+    "name": "OXG_SPIN_PREMIA_POINTS_10",
+    "company": "SPIN_PREMIA_POINTS",
+    "fullDescription": "Has ganado 10 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+    "sponsor": "OXXO_GAS",
+    "prizeDetails": "10",
+    "state": "Nationwide",
+    "prizeItem": "10 puntos Spin Premia",
+    "spinPremiaPoints": 10,
+    "golden": false,
+    "qr": false,
+    "instances": []
+  },
   "OXG_SPIN_PREMIA_POINTS_15": {
     "name": "OXG_SPIN_PREMIA_POINTS_15",
     "company": "SPIN_PREMIA_POINTS",

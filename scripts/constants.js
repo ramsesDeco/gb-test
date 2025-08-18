@@ -49,6 +49,13 @@ const DEFAULT_TEMPLATE = {
   qr: false,
 };
 
+const TYPE_OF_CODES_MAPPER = {
+  FILE: 'file',
+  GENERATED: 'generated',
+  GAS_VOUCHER: 'gas_voucher',
+}
+
+
 module.exports = {
   CAMPAIGN_PERIOD,
   CAMPAIGN_PERIOD_DATE,
@@ -57,4 +64,5 @@ module.exports = {
   SPONSORS,
   TEMPLATES,
   DEFAULT_TEMPLATE,
+  TYPE_OF_CODES_MAPPER,
 };

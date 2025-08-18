@@ -43,6 +43,8 @@ const QA_CAMPAIGN_PRIZES = {
     OXG_VOUCHER_200: 5,
     OXG_VOUCHER_500: 5,
     OXG_VOUCHER_1000: 5,
+    OXG_SPIN_PREMIA_POINTS_5: 5,
+    OXG_SPIN_PREMIA_POINTS_10: 5,
     OXG_SPIN_PREMIA_POINTS_15: 5,
     OXG_SPIN_PREMIA_POINTS_25: 5,
     OXG_SPIN_PREMIA_POINTS_50: 5,
@@ -138,10 +140,11 @@ Object.entries(QA_CAMPAIGN_PRIZES).forEach(([sponsor, prizes]) => {
       generatedCodes.add(code); // Agregar el código al conjunto
       const instance = { ticketDetails: null, code };
       if (sponsor === SPONSORS.OXXO_GAS) {
-        instance.backupCode = uuidv4().replace(/-/g, "").slice(0, 9).toUpperCase()
+        instance.code = uuidv4().replace(/-/g, "").toUpperCase();
+        instance.backupCode = uuidv4().replace(/-/g, "").slice(0, 9).toUpperCase();
       }
 
-      return instance
+      return instance;
 
     });
 
@@ -152,8 +155,8 @@ Object.entries(QA_CAMPAIGN_PRIZES).forEach(([sponsor, prizes]) => {
 // Crear el archivo JSON final
 const finalOutput = {
   name: `QA Campaign - ${uuidv4().replace(/-/g, "").slice(0, 9).toUpperCase()}`,
-  startDate: "2025-07-17",
-  endDate: "2025-08-20",
+  startDate: "2025-08-11",
+  endDate: "2025-09-21",
   allowedStations: [],
   prizeTypeConfig,
   nationWide: true,
