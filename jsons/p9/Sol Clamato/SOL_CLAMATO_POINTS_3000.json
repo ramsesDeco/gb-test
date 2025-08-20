@@ -1,0 +1,54 @@
+{
+  "name": "SOL_CLAMATO_POINTS_3000",
+  "company": "SPIN_PREMIA_POINTS",
+  "fullDescription": "Has ganado 3,000 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+  "sponsor": "TECATE",
+  "prizeDetails": "3,000",
+  "state": "Nationwide",
+  "prizeItem": "3,000 puntos Spin Premia",
+  "spinPremiaPoints": 3000,
+  "golden": false,
+  "qr": false,
+  "instances": [
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000001"
+    },
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000002"
+    },
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000003"
+    },
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000004"
+    },
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000005"
+    },
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000006"
+    },
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000007"
+    },
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000008"
+    },
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000009"
+    },
+    {
+      "ticketDetails": null,
+      "code": "3000SPSOL00000010"
+    }
+  ]
+}

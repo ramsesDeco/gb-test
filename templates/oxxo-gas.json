@@ -177,7 +177,7 @@
     "state": "Nationwide",
     "prizeItem": "Vale de gasolina $500",
     "spinPremiaPoints": 0,
-    "golden": false,
+    "golden": true,
     "qr": true,
     "instances": []
   },

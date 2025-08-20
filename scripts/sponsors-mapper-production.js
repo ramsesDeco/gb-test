@@ -152,7 +152,7 @@ var SPONSOR_FILES_MAPPER = {
       type: TYPE_OF_CODES_MAPPER.GENERATED,
       generated: {
         prefix: 'OXXO_CEL_NP',
-        total: 1,
+        total: 8000,
         digits: 5, // ej: 00001 or 04715
       }
     },
@@ -160,13 +160,13 @@ var SPONSOR_FILES_MAPPER = {
       type: TYPE_OF_CODES_MAPPER.FILE,
       file_name: 'Gratis Agua Bioleve 500ml 2000.txt',
     },
-    [TEMPLATES.OXXO_COUPON_OXXO_CEL_FREE_COLD_ANDATTI_20OZ.name]: {
+    [TEMPLATES.OXXO_COUPON_OXXO_CEL_FREE_COLD_ANDATTI.name]: {
       type: TYPE_OF_CODES_MAPPER.FILE,
-      file_name: 'Gratis Andatti Frio Vainilla 20oz 500.txt',
+      file_name: 'Gratis Andatti Frio Vainilla 16oz 500.txt',
     },
-    [TEMPLATES.OXXO_COUPON_OXXO_CEL_FREE_HOT_ANDATTI_20OZ.name]: {
+    [TEMPLATES.OXXO_COUPON_OXXO_CEL_FREE_HOT_ANDATTI.name]: {
       type: TYPE_OF_CODES_MAPPER.FILE,
-      file_name: 'Gratis Andatti americano regular 20oz 1000.txt',
+      file_name: 'Gratis Andatti americano regular 160oz 1000.txt',
     },
     [TEMPLATES.OXXO_COUPON_OXXO_CEL_FREE_CACAHUATES_BITZ.name]: {
       type: TYPE_OF_CODES_MAPPER.FILE,

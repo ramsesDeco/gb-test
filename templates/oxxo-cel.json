@@ -25,10 +25,10 @@
     "qr": false,
     "instances": []
   },
-  "OXXO_COUPON_OXXO_CEL_FREE_COLD_ANDATTI_20OZ": {
-    "name": "OXXO_COUPON_OXXO_CEL_FREE_COLD_ANDATTI_20OZ",
+  "OXXO_COUPON_OXXO_CEL_FREE_COLD_ANDATTI": {
+    "name": "OXXO_COUPON_OXXO_CEL_FREE_COLD_ANDATTI",
     "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! Has ganado 1 Café andatti capuchino vainilla frío grande (20oz). Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+    "fullDescription": "¡Felicidades! Has ganado 1 Café andatti capuchino vainilla frío grande (16oz). Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
     "sponsor": "OXXO",
     "prizeDetails": "Producto Gratis",
     "state": "Nationwide",
@@ -38,10 +38,10 @@
     "qr": false,
     "instances": []
   },
-  "OXXO_COUPON_OXXO_CEL_FREE_HOT_ANDATTI_20OZ": {
-    "name": "OXXO_COUPON_OXXO_CEL_FREE_HOT_ANDATTI_20OZ",
+  "OXXO_COUPON_OXXO_CEL_FREE_HOT_ANDATTI": {
+    "name": "OXXO_COUPON_OXXO_CEL_FREE_HOT_ANDATTI",
     "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! 1 Café andatti americano caliente grande (20oz). Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+    "fullDescription": "¡Felicidades! 1 Café andatti americano caliente grande (16oz). Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
     "sponsor": "OXXO",
     "prizeDetails": "Producto Gratis",
     "state": "Nationwide",
@@ -67,7 +67,7 @@
   "OXXO_COUPON_OXXO_CEL_DISCOUNT_15_SMART_WATCH": {
     "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_15_SMART_WATCH",
     "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! Has ganado un 15% de descuento en un Smart Watch Senwa modelo SG1.\nCanjea este premio en tiendas OXXO con producto disponible, para conocer en que tienda puedes canjear este cupón comunícate a Call Center 555 269 5000\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+    "fullDescription": "¡Felicidades! Has ganado un 15% de descuento en un Smart Watch Senwa modelo SG1.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
     "sponsor": "OXXO",
     "prizeDetails": "Descuento de 15%",
     "state": "Nationwide",
@@ -80,7 +80,7 @@
   "OXXO_COUPON_OXXO_CEL_DISCOUNT_30_MAXON_MX50_PHONE": {
     "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_30_MAXON_MX50_PHONE",
     "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en un teléfono Maxon modelo Mx50.\nCanjea este premio en tiendas OXXO con producto disponible, para conocer en que tienda puedes canjear este cupón comunícate a Call Center 555 269 5000\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+    "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en un teléfono Maxon modelo Mx50.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
     "sponsor": "OXXO",
     "prizeDetails": "Descuento de 30%",
     "state": "Nationwide",
@@ -93,7 +93,7 @@
   "OXXO_COUPON_OXXO_CEL_DISCOUNT_30_MAXON_MX70_PHONE": {
     "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_30_MAXON_MX70_PHONE",
     "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en un teléfono Maxon modelo Mx70.\nCanjea este premio en tiendas OXXO con producto disponible, para conocer en que tienda puedes canjear este cupón comunícate a Call Center 555 269 5000\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+    "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en un teléfono Maxon modelo Mx70.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
     "sponsor": "OXXO",
     "prizeDetails": "Descuento de 30%",
     "state": "Nationwide",
@@ -106,7 +106,7 @@
   "OXXO_COUPON_OXXO_CEL_DISCOUNT_50_MAXON_MX50_PHONE": {
     "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_50_MAXON_MX50_PHONE",
     "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! Has ganado un 50% de descuento en un teléfono Maxon modelo Mx50.\nCanjea este premio en tiendas OXXO con producto disponible, para conocer en que tienda puedes canjear este cupón comunícate a Call Center 555 269 5000\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+    "fullDescription": "¡Felicidades! Has ganado un 50% de descuento en un teléfono Maxon modelo Mx50.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
     "sponsor": "OXXO",
     "prizeDetails": "Descuento de 50%",
     "state": "Nationwide",
@@ -119,7 +119,7 @@
   "OXXO_COUPON_OXXO_CEL_DISCOUNT_50_MAXON_MX70_PHONE": {
     "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_50_MAXON_MX70_PHONE",
     "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! Has ganado un 50% de descuento en teléfono Maxon modelo Mx70.\nCanjea este premio en tiendas OXXO con producto disponible, para conocer en que tienda puedes canjear este cupón comunícate a Call Center 555 269 5000\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+    "fullDescription": "¡Felicidades! Has ganado un 50% de descuento en teléfono Maxon modelo Mx70.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
     "sponsor": "OXXO",
     "prizeDetails": "Descuento de 50%",
     "state": "Nationwide",
@@ -129,10 +129,23 @@
     "qr": false,
     "instances": []
   },
+  "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_SMART_WATCH": {
+    "name": "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_SMART_WATCH",
+    "company": "OXXO_COUPON",
+    "fullDescription": "¡Felicidades! ¡Has ganado un Smart Watch Senwa modelo SG1 o teléfono Maxon modelo MX50!. Canjea este premio en tiendas OXXO con producto disponible\nComo parte de nuestra comunidad OXXO CEL esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue navegando con OXXO CEL!\nSolo se permite un canje por cupón durante la promoción\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
+    "sponsor": "OXXO",
+    "prizeDetails": "Smart Watch",
+    "state": "Nationwide",
+    "prizeItem": "Smart Watch",
+    "spinPremiaPoints": 0,
+    "golden": true,
+    "qr": false,
+    "instances": []
+  },
   "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_MAXON_MX50_PHONE": {
     "name": "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_MAXON_MX50_PHONE",
     "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! ¡Has ganado un teléfono Maxon modelo MX50!.\n\nComo parte de nuestra comunidad OXXO CEL esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue navegando con OXXO CEL!\n\n1. Comunicate al call center 555 269 5000\n2. Comparte el código de tu premio\n3. Te compartiremos la tienda en la que podrás canjear tu premio\n\nDisfruta tu premio.\n*Imágenes con fines ilustrativos",
+    "fullDescription": "¡Felicidades! ¡Has ganado un teléfono Maxon modelo MX50!. Canjea este premio en tiendas OXXO con producto disponible\nComo parte de nuestra comunidad OXXO CEL esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue navegando con OXXO CEL!\nSolo se permite un canje por cupón durante la promoción\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
     "sponsor": "OXXO",
     "prizeDetails": "Teléfono Maxon MX50",
     "state": "Nationwide",
@@ -145,24 +158,11 @@
   "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_MAXON_MX70_PHONE": {
     "name": "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_MAXON_MX70_PHONE",
     "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! ¡Has ganado un teléfono Maxon modelo MX70!.\n\nComo parte de nuestra comunidad OXXO CEL esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue navegando con OXXO CEL!\n\n1. Comunicate al call center 555 269 5000\n2. Comparte el código de tu premio\n3. Te compartiremos la tienda en la que podrás canjear tu premio\n\nDisfruta tu premio.\n*Imágenes con fines ilustrativos",
+    "fullDescription": "¡Felicidades! Has ganado un teléfono MAXON modelo MX70 ó variedad OXXO CEL!. Canjea este premio en tiendas OXXO con producto disponible. Consulta variedad OXXO CEL en el apartado \"A.- Variedad Productos OXXO CEL\" del documento t&c\nComo parte de nuestra comunidad OXXO CEL esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue navegando con OXXO CEL!\nSolo se permite un canje por cupón durante la promoción\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
     "sponsor": "OXXO",
-    "prizeDetails": "Teléfono Maxon MX70",
+    "prizeDetails": "Teléfono Maxon MX70 ó Variedad OXXO CEL",
     "state": "Nationwide",
-    "prizeItem": "Teléfono Maxon MX70",
-    "spinPremiaPoints": 0,
-    "golden": true,
-    "qr": false,
-    "instances": []
-  },
-  "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_SMART_WATCH": {
-    "name": "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_SMART_WATCH",
-    "company": "OXXO_COUPON",
-    "fullDescription": "¡Felicidades! ¡Has ganado un Smart Watch Senwa modelo SG1!.\n\nComo parte de nuestra comunidad OXXO CEL esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue navegando con OXXO CEL!\n\n1. Comunicate al call center 555 269 5000\n2. Comparte el código de tu premio\n3. Te compartiremos la tienda en la que podrás canjear tu premio\n\nDisfruta tu premio.\n*Imágenes con fines ilustrativos",
-    "sponsor": "OXXO",
-    "prizeDetails": "Smart Watch",
-    "state": "Nationwide",
-    "prizeItem": "Smart Watch",
+    "prizeItem": "Teléfono Maxon MX70 ó Variedad OXXO CEL",
     "spinPremiaPoints": 0,
     "golden": true,
     "qr": false,
