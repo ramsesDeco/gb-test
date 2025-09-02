@@ -322,6 +322,7 @@
     "spinPremiaPoints": 0,
     "golden": false,
     "qr": false,
+    "physical": true,
     "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_GO_PRO": {
@@ -335,6 +336,7 @@
     "spinPremiaPoints": 0,
     "golden": false,
     "qr": false,
+    "physical": true,
     "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_APPLE_WATCH": {
@@ -348,6 +350,7 @@
     "spinPremiaPoints": 0,
     "golden": false,
     "qr": false,
+    "physical": true,
     "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_PORTABLE_PLAYSTATION": {
@@ -361,6 +364,7 @@
     "spinPremiaPoints": 0,
     "golden": true,
     "qr": false,
+    "physical": true,
     "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_LIVERPOOL_DIGITAL_WALLET_2000_MXN": {
@@ -374,6 +378,7 @@
     "spinPremiaPoints": 0,
     "golden": false,
     "qr": false,
+    "physical": true,
     "instances": []
   },
   "OXXO_COUPON_COCA_COLA_PHYSICAL_GIFT_APPLE_IPAD": {
@@ -387,6 +392,7 @@
     "spinPremiaPoints": 0,
     "golden": false,
     "qr": false,
+    "physical": true,
     "instances": []
   }
 }

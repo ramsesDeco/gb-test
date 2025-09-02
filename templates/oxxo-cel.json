@@ -140,6 +140,7 @@
     "spinPremiaPoints": 0,
     "golden": true,
     "qr": false,
+    "physical": true,
     "instances": []
   },
   "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_MAXON_MX50_PHONE": {
@@ -153,6 +154,7 @@
     "spinPremiaPoints": 0,
     "golden": true,
     "qr": false,
+    "physical": true,
     "instances": []
   },
   "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_MAXON_MX70_PHONE": {
@@ -166,6 +168,7 @@
     "spinPremiaPoints": 0,
     "golden": true,
     "qr": false,
+    "physical": true,
     "instances": []
   }
 }

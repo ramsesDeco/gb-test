@@ -101,6 +101,7 @@
     "spinPremiaPoints": 0,
     "golden": true,
     "qr": false,
+    "physical": true,
     "instances": []
   },
   "OXXO_COUPON_SOL_CLAMATO_PHYSICAL_GIFT_AIRBNB_DIGITAL_WALLET_5000_MXN": {
@@ -114,6 +115,7 @@
     "spinPremiaPoints": 0,
     "golden": true,
     "qr": false,
+    "physical": true,
     "instances": []
   }
 }
