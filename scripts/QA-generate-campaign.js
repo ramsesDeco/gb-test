@@ -13,6 +13,7 @@ const {
   CAMPAIGN_PERIOD,
   TEMPLATES,
   DEFAULT_TEMPLATE,
+  CAMPAIGN_PERIOD_DATE,
 } = require("./constants");
 
 const PRIZES_FOR_PERIOD = {
@@ -58,6 +59,31 @@ const PRIZES_FOR_PERIOD = {
       TEMPLATES.OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_MAXON_MX70_PHONE.name,
       TEMPLATES.OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_SMART_WATCH.name,
     ]
+  },
+  p10: {
+    [SPONSORS.OXXO_GAS]: [
+      TEMPLATES.OXG_VOUCHER_25.name,
+      TEMPLATES.OXG_VOUCHER_50.name,
+      TEMPLATES.OXG_VOUCHER_100.name,
+      TEMPLATES.OXG_VOUCHER_200.name,
+      TEMPLATES.OXG_VOUCHER_500.name,
+      TEMPLATES.OXG_VOUCHER_1000.name,
+
+      TEMPLATES.OXG_SPIN_PREMIA_POINTS_5.name,
+      TEMPLATES.OXG_SPIN_PREMIA_POINTS_10.name,
+      TEMPLATES.OXG_SPIN_PREMIA_POINTS_15.name,
+      TEMPLATES.OXG_SPIN_PREMIA_POINTS_25.name,
+      TEMPLATES.OXG_SPIN_PREMIA_POINTS_50.name,
+      TEMPLATES.OXG_SPIN_PREMIA_POINTS_100.name,
+      TEMPLATES.OXG_SPIN_PREMIA_POINTS_150.name,
+
+      TEMPLATES.OXG_COUPON_ANDATTI_COLD_2X20MXN.name,
+      TEMPLATES.OXG_COUPON_ANDATTI_HOT_2X20MXN.name,
+      TEMPLATES.OXG_COUPON_ANDATTI_COLD_DISCOUNT_20.name,
+      TEMPLATES.OXG_COUPON_ANDATTI_HOT_DISCOUNT_20.name,
+      TEMPLATES.OXG_COUPON_ANDATTI_CYH_FOR_20MXN.name,
+      TEMPLATES.OXG_COUPON_ANDATTI_CYH_FREE.name,
+    ],
   }
 }
 
@@ -90,9 +116,9 @@ Object.entries(QA_CAMPAIGN_PRIZES).forEach(([sponsor, prizes]) => {
       } while (generatedCodes.has(code)); // Asegurar que el código sea único
       generatedCodes.add(code); // Agregar el código al conjunto
       const instance = { ticketDetails: null, code };
-      if (sponsor === SPONSORS.OXXO_GAS) {
+      if (sponsor === SPONSORS.OXXO_GAS && template.company === 'OXG_VOUCHER') {
         instance.code = uuidv4().replace(/-/g, "").toUpperCase();
-        instance.backupCode = uuidv4().replace(/-/g, "").slice(0, 9).toUpperCase();
+        instance.backupCode = uuidv4().replace(/-/g, "").slice(0, 9).toUpperCase().concat(' - NIP:1020');
       }
 
       return instance;
@@ -105,9 +131,10 @@ Object.entries(QA_CAMPAIGN_PRIZES).forEach(([sponsor, prizes]) => {
 
 // Crear el archivo JSON final
 const finalOutput = {
-  name: `QA Campaign - ${uuidv4().replace(/-/g, "").slice(0, 9).toUpperCase()}`,
-  startDate: "2025-08-19",
-  endDate: "2025-09-18",
+  name: `${CAMPAIGN_PERIOD} QA Campaign - ${uuidv4().replace(/-/g, "").slice(0, 9).toUpperCase()}`,
+  startDate: CAMPAIGN_PERIOD_DATE.startDate,
+  startDate: "2025-09-15",
+  endDate: CAMPAIGN_PERIOD_DATE.endDate,
   allowedStations: [],
   prizeTypeConfig,
   nationWide: true,

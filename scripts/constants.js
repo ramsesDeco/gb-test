@@ -6,10 +6,10 @@
 const path = require("path");
 
 // Campaña activa
-const CAMPAIGN_PERIOD = "p9";
+const CAMPAIGN_PERIOD = "p10";
 const CAMPAIGN_PERIOD_DATE = {
-  startDate: "2025-08-22",
-  endDate: "2025-09-18",
+  startDate: "2025-09-19",
+  endDate: "2025-10-16",
 };
 
 // Directorios base

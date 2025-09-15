@@ -1,0 +1,1095 @@
+{
+  "name": "p10 QA Campaign - FE53B4412",
+  "startDate": "2025-09-15",
+  "endDate": "2025-10-16",
+  "allowedStations": [],
+  "prizeTypeConfig": [
+    {
+      "name": "OXG_VOUCHER_25",
+      "company": "OXG_VOUCHER",
+      "fullDescription": "Ganaste 1 vale de gasolina por $25, utiliza el NIP: 1020. Canjea este premio en cualquier estación OXXO GAS.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Vale de gasolina $25",
+      "state": "Nationwide",
+      "prizeItem": "Vale de gasolina $25",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "25F064C2FD5F4AC0A190823EA31D48CC",
+          "backupCode": "2BA0DE8FA - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4825FF059CA94BD3B4B958C9D3A5B780",
+          "backupCode": "BF26B8724 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D8FECD19193743B7BBAAA2895BDB64BD",
+          "backupCode": "92D84AEAF - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F5B88EB074A540489F115604F497E1D3",
+          "backupCode": "71ADBDCC4 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D9BED0C8AE5441269D73710F7002F75E",
+          "backupCode": "CA30B467F - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "358D8B8466AB4BEC88DD536AE45E4378",
+          "backupCode": "BC36D13E4 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EDCFC7BBBF504CEAAFBFAA8817EFB922",
+          "backupCode": "A44D5378A - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B966B8A0208F459F86201B9F2AF2A907",
+          "backupCode": "7C500668E - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CE2BA799D1BD41AFA1AE21211776EA9F",
+          "backupCode": "308CA6039 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B765CB378A9F4E85AA4FF19792462A6B",
+          "backupCode": "F3BFB70D0 - NIP:1020"
+        }
+      ]
+    },
+    {
+      "name": "OXG_VOUCHER_50",
+      "company": "OXG_VOUCHER",
+      "fullDescription": "Ganaste 1 vale de gasolina por $50, utiliza el NIP: 1020. Canjea este premio en cualquier estación OXXO GAS.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Vale de gasolina $50",
+      "state": "Nationwide",
+      "prizeItem": "Vale de gasolina $50",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "C15314158E294CA0B0A7E1AF5AACA621",
+          "backupCode": "F1FF49348 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "ABD949991A3645029A9812D0EFD26878",
+          "backupCode": "00AD9552C - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "60B6DA4E35BF4B3EA595F45173CD53ED",
+          "backupCode": "9CAD94CB9 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D69A211C651F4E9EB96AEE60804E7DE7",
+          "backupCode": "831A05989 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "63F682F74D994EA28300B2ADFE84F0A8",
+          "backupCode": "FE83D998E - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "AC7C8D37A31F4FE388E7789490D2B1B5",
+          "backupCode": "7BB40B2A6 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C6FA50E858954351A7880B3691121219",
+          "backupCode": "E5F09BF7A - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E268FDE96F7B4D9A8410FB287191E58D",
+          "backupCode": "2265A4D96 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E896491816D240C596C89F30EB05FB24",
+          "backupCode": "4FB13F8FC - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4E323636988740EDA429D38233187A7F",
+          "backupCode": "69584088A - NIP:1020"
+        }
+      ]
+    },
+    {
+      "name": "OXG_VOUCHER_100",
+      "company": "OXG_VOUCHER",
+      "fullDescription": "Ganaste 1 vale de gasolina por $100, utiliza el NIP: 1020. Canjea este premio en cualquier estación OXXO GAS.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Vale de gasolina $100",
+      "state": "Nationwide",
+      "prizeItem": "Vale de gasolina $100",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "38D1AA3D5C6E48B9A6431ED2B23129A3",
+          "backupCode": "00A3CD925 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "59A10576DAC94B15BF9E595B641F78F7",
+          "backupCode": "05DDF157F - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4608DB4F6B0A420EBCCDE02FE8898053",
+          "backupCode": "7FF17C12A - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B2B0B78AB9E74F899B897F56F710E700",
+          "backupCode": "714688B67 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "54150D7B2DB641EB9EB729195BC15352",
+          "backupCode": "4B6AA3DBD - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "85D2D264D7A74E02BDA7C83F5FD145A2",
+          "backupCode": "1E4DAA5A1 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0A3056F0A0B34D708AA47F3062F7A994",
+          "backupCode": "9267BBBDF - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "91C7BACEE79B44FDBA67EAF52E2F208F",
+          "backupCode": "819F00EE5 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "195D44A3D13942FCB503D8716D17D8E9",
+          "backupCode": "C7E8F3317 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "752DC8F8B67A4D2A9737AADB10E9BD8B",
+          "backupCode": "1AD0DAB63 - NIP:1020"
+        }
+      ]
+    },
+    {
+      "name": "OXG_VOUCHER_200",
+      "company": "OXG_VOUCHER",
+      "fullDescription": "Ganaste 1 vale de gasolina por $200, utiliza el NIP: 1020. Canjea este premio en cualquier estación OXXO GAS.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Vale de gasolina $200",
+      "state": "Nationwide",
+      "prizeItem": "Vale de gasolina $200",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "CAC5C58F50264020926595405090F78F",
+          "backupCode": "08251D0FA - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "AC5A0CC2DD354EFF9A08759C04493809",
+          "backupCode": "CD95D31E0 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "83A76A422E294538A57962F85572ACA5",
+          "backupCode": "AAEDDE82B - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CD7114AD4E2D4523A0788207C359E3B3",
+          "backupCode": "F233E87B1 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C43C72E24B254CB2A2E879B1B622CB0C",
+          "backupCode": "9BFBBAFDE - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E7FDAA18B1AB4CA0AFE266E5994CAACA",
+          "backupCode": "50C7DC6D4 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "18D53F19A6BF4C8A833BE03B0AC09F1A",
+          "backupCode": "A9FC9E4F8 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "51B66130B2114B5BB0F7F7FD72E7A337",
+          "backupCode": "E451BC4EE - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6E735ACE5E3346D995F0492C2B3F8111",
+          "backupCode": "CF7B265EF - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B6A771D002594EBF8C04A835E8DB537D",
+          "backupCode": "860B1DB65 - NIP:1020"
+        }
+      ]
+    },
+    {
+      "name": "OXG_VOUCHER_500",
+      "company": "OXG_VOUCHER",
+      "fullDescription": "Ganaste 1 vale de gasolina por $500, utiliza el NIP: 1020. Canjea este premio en cualquier estación OXXO GAS.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Vale de gasolina $500",
+      "state": "Nationwide",
+      "prizeItem": "Vale de gasolina $500",
+      "spinPremiaPoints": 0,
+      "golden": true,
+      "qr": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "650C264C51B44BC38B15A53CB3E26310",
+          "backupCode": "5076347B0 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D223A54B43A848E7B0D743517B2054EF",
+          "backupCode": "CE76E8CDF - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E774BA8D6C644F52A666A8169CE233B1",
+          "backupCode": "995759A19 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0FD0F7675E0A4EB7A48093A7D5F1C526",
+          "backupCode": "AD954EE27 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A14891DC07F44E0E91ECBF133DC08994",
+          "backupCode": "D14103DC9 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "79E2380D2F8B4D89A07C8D80CD49EA63",
+          "backupCode": "0BBF07997 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E724C336C45C4953A49AC7D2B3AE47D6",
+          "backupCode": "0600A8823 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9AC56499F3214762B5B48E0E78742555",
+          "backupCode": "4D36A3086 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4F79F0BEC1DE4370B8E2C5749846FB50",
+          "backupCode": "7C5549F78 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "44E9BDB5ABE84936BF1C628092AF2B6D",
+          "backupCode": "1457B6E31 - NIP:1020"
+        }
+      ]
+    },
+    {
+      "name": "OXG_VOUCHER_1000",
+      "company": "OXG_VOUCHER",
+      "fullDescription": "Ganaste 1 vale de gasolina por $1,000, utiliza el NIP: 1020. Canjea este premio en cualquier estación OXXO GAS.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Vale de gasolina $1,000",
+      "state": "Nationwide",
+      "prizeItem": "Vale de gasolina $1,000",
+      "spinPremiaPoints": 0,
+      "golden": true,
+      "qr": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "6B70A4C228FD4A5A938E8F36C385796F",
+          "backupCode": "A8D948074 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "215C15BE55FF4276BD47F9F385BC4D14",
+          "backupCode": "BDCEC6506 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "504FEA0F362A486BB5C25F4AB160DCDC",
+          "backupCode": "DD3018F0B - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DFF3084F54D7462AA98741C3DB46B3C9",
+          "backupCode": "5D39804FD - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A97909C3E3FB4FB4B8C5B06AE6AF78AC",
+          "backupCode": "A925DE0F3 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7EF62D819B2F44F39C21F29516625C20",
+          "backupCode": "0B4EEA3A6 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3AA13D242638413682C049C86BEE8F2B",
+          "backupCode": "0510B16E8 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D427C2D43375456283D7FAA27F12C1B7",
+          "backupCode": "83098299F - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9DC4793E2B734149949A3E7FD574DB9F",
+          "backupCode": "985760277 - NIP:1020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "85B7FC6BC3EE49DEB458B1ECBE2F46C9",
+          "backupCode": "0B2AB8520 - NIP:1020"
+        }
+      ]
+    },
+    {
+      "name": "OXG_SPIN_PREMIA_POINTS_5",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 5 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "5",
+      "state": "Nationwide",
+      "prizeItem": "5 puntos Spin Premia",
+      "spinPremiaPoints": 5,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "B4A685E06"
+        },
+        {
+          "ticketDetails": null,
+          "code": "83055FBD3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7698CB712"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1EC5C5C26"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C8C13E2C8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DD1FADE76"
+        },
+        {
+          "ticketDetails": null,
+          "code": "00E05F191"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1004FA741"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8B7F1323D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EB81CE4CE"
+        }
+      ]
+    },
+    {
+      "name": "OXG_SPIN_PREMIA_POINTS_10",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 10 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "10",
+      "state": "Nationwide",
+      "prizeItem": "10 puntos Spin Premia",
+      "spinPremiaPoints": 10,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "C23B03AB1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "09198F281"
+        },
+        {
+          "ticketDetails": null,
+          "code": "90E58E404"
+        },
+        {
+          "ticketDetails": null,
+          "code": "58715C40D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1912B04B9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3E281E6D1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E1F96B917"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6A0D7B4E7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2D1655E05"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3B4D91F66"
+        }
+      ]
+    },
+    {
+      "name": "OXG_SPIN_PREMIA_POINTS_15",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 15 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "15",
+      "state": "Nationwide",
+      "prizeItem": "15 puntos Spin Premia",
+      "spinPremiaPoints": 15,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "AE6E27463"
+        },
+        {
+          "ticketDetails": null,
+          "code": "78DDACC36"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5E3006B3E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0F41D78A9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4996AAAC6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "06C95C7B1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D3FEB6569"
+        },
+        {
+          "ticketDetails": null,
+          "code": "71EB1A872"
+        },
+        {
+          "ticketDetails": null,
+          "code": "18609530A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2F9101C57"
+        }
+      ]
+    },
+    {
+      "name": "OXG_SPIN_PREMIA_POINTS_25",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 25 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "25",
+      "state": "Nationwide",
+      "prizeItem": "25 puntos Spin Premia",
+      "spinPremiaPoints": 25,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "C11E00F49"
+        },
+        {
+          "ticketDetails": null,
+          "code": "ABFBA4769"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1C2D0BF2E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "025253E31"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0A0BED96B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5E8D4842D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "95A81BAD5"
+        },
+        {
+          "ticketDetails": null,
+          "code": "571BAFBF2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6DB6B3C97"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6AFA3ED8A"
+        }
+      ]
+    },
+    {
+      "name": "OXG_SPIN_PREMIA_POINTS_50",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 50 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "50",
+      "state": "Nationwide",
+      "prizeItem": "50 puntos Spin Premia",
+      "spinPremiaPoints": 50,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "2FDFB7687"
+        },
+        {
+          "ticketDetails": null,
+          "code": "65671B33D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2D97CACD2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E0C84E3CD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "733155D61"
+        },
+        {
+          "ticketDetails": null,
+          "code": "43BC8743A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "73D6D0FFA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "05DCECCF3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4CE110254"
+        },
+        {
+          "ticketDetails": null,
+          "code": "25EC3B2C4"
+        }
+      ]
+    },
+    {
+      "name": "OXG_SPIN_PREMIA_POINTS_100",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 100 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "100",
+      "state": "Nationwide",
+      "prizeItem": "100 puntos Spin Premia",
+      "spinPremiaPoints": 100,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "ADD94F2FA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "ADEA0DE6D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A49075205"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5A74BA717"
+        },
+        {
+          "ticketDetails": null,
+          "code": "39AD7EA07"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C88237251"
+        },
+        {
+          "ticketDetails": null,
+          "code": "46808CB43"
+        },
+        {
+          "ticketDetails": null,
+          "code": "820944D85"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8379EE2AD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DB43CB962"
+        }
+      ]
+    },
+    {
+      "name": "OXG_SPIN_PREMIA_POINTS_150",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Has ganado 150 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "150",
+      "state": "Nationwide",
+      "prizeItem": "150 puntos Spin Premia",
+      "spinPremiaPoints": 150,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "A3CB63AF3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7319A51A1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F29619940"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A30A8CEAA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5CE301C48"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C17315901"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0471C3AED"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B1A29EC2A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A22B65257"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C779CDA27"
+        }
+      ]
+    },
+    {
+      "name": "OXG_COUPON_ANDATTI_COLD_2X20MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "lorem ipsum",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Producto 2x$20 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto 2x$20 pesos",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "D8D655D05"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3918FA3D2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3C7BAB0D9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8755CF9C2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "30365AA3D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DBC49BCD0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "20DE168DD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3290BADCE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F270F1205"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1844B6FEA"
+        }
+      ]
+    },
+    {
+      "name": "OXG_COUPON_ANDATTI_HOT_2X20MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "lorem ipsum",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Producto 2x$20 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto 2x$20 pesos",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "D8AB78221"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F902E6C51"
+        },
+        {
+          "ticketDetails": null,
+          "code": "10621123B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DD31ADEFA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4EE98A0A4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5862D47B9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D73FEF0BE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0DC0DB0A1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A5B56D927"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D8C747A46"
+        }
+      ]
+    },
+    {
+      "name": "OXG_COUPON_ANDATTI_COLD_DISCOUNT_20",
+      "company": "OXXO_COUPON",
+      "fullDescription": "lorem ipsum",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Descuento de 20%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 20%",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "8A5950A8B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "646A7BAF1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EDA875020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E2FDBD052"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E8CFDFC1B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1C990D36F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E5FCBCD06"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BF026CFA7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7B134EF17"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7B1820288"
+        }
+      ]
+    },
+    {
+      "name": "OXG_COUPON_ANDATTI_HOT_DISCOUNT_20",
+      "company": "OXXO_COUPON",
+      "fullDescription": "lorem ipsum",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Descuento de 20%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 20%",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "9E7A4CC46"
+        },
+        {
+          "ticketDetails": null,
+          "code": "31AC4268C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C0779D426"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B0720054F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2DE31FC20"
+        },
+        {
+          "ticketDetails": null,
+          "code": "002241F70"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0BE171102"
+        },
+        {
+          "ticketDetails": null,
+          "code": "76DE9EAB4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7886E792C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "97FC6719E"
+        }
+      ]
+    },
+    {
+      "name": "OXG_COUPON_ANDATTI_CYH_FOR_20MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "lorem ipsum",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Producto x $20 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto x $20 pesos",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "FD763ED73"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F717078D4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A5BD6553B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3E54C21D2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5B16034BB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6395D6E37"
+        },
+        {
+          "ticketDetails": null,
+          "code": "59055215D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "80D19A74A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CFE224D02"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9A145CDB0"
+        }
+      ]
+    },
+    {
+      "name": "OXG_COUPON_ANDATTI_CYH_FREE",
+      "company": "OXXO_COUPON",
+      "fullDescription": "lorem ipsum",
+      "sponsor": "OXXO_GAS",
+      "prizeDetails": "Producto Gratis",
+      "state": "Nationwide",
+      "prizeItem": "Producto Gratis",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "F70A495C3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4804271B8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B152DCF9C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "68A6AF284"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D169555D1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F398092F4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6B4B7924F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A2352512B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A056FBCB9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "449E56E02"
+        }
+      ]
+    }
+  ],
+  "nationWide": true
+}

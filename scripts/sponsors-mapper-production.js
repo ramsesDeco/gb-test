@@ -4,7 +4,7 @@ const {
   TYPE_OF_CODES_MAPPER
 } = require("./constants");
 
-var SPONSOR_FILES_MAPPER = {
+var SPONSOR_FILES_MAPPER_P9 = {
   [SPONSORS.OXXO_GAS]: {
     [TEMPLATES.OXG_SPIN_PREMIA_POINTS_5.name]: {
       type: TYPE_OF_CODES_MAPPER.GENERATED,
@@ -204,6 +204,97 @@ var SPONSOR_FILES_MAPPER = {
       type: TYPE_OF_CODES_MAPPER.FILE,
       file_name: 'Free SmartWatch 20.txt',
     },
+  },
+}
+
+var SPONSOR_FILES_MAPPER = {
+  [SPONSORS.OXXO_GAS]: {
+    [TEMPLATES.OXG_SPIN_PREMIA_POINTS_5.name]: {
+      type: TYPE_OF_CODES_MAPPER.GENERATED,
+      generated: {
+        prefix: '5SPOXG',
+        total: 52510,
+        digits: 8, // ej: 00000001 or 00080750
+      }
+    },
+    [TEMPLATES.OXG_SPIN_PREMIA_POINTS_10.name]: {
+      type: TYPE_OF_CODES_MAPPER.GENERATED,
+      generated: {
+        prefix: '10SPOXG',
+        total: 87500,
+        digits: 8, // ej: 00000001 or 00098000
+      }
+    },
+    [TEMPLATES.OXG_SPIN_PREMIA_POINTS_15.name]: {
+      type: TYPE_OF_CODES_MAPPER.GENERATED,
+      generated: {
+        prefix: '15SPOXG',
+        total: 87500,
+        digits: 8, // ej: 00000001 or 00094705
+      }
+    },
+    [TEMPLATES.OXG_SPIN_PREMIA_POINTS_25.name]: {
+      type: TYPE_OF_CODES_MAPPER.GENERATED,
+      generated: {
+        prefix: '25SPOXG',
+        total: 47320,
+        digits: 8, // ej: 00000001 or 00050715
+      }
+    },
+    [TEMPLATES.OXG_SPIN_PREMIA_POINTS_50.name]: {
+      type: TYPE_OF_CODES_MAPPER.GENERATED,
+      generated: {
+        prefix: '50SPOXG',
+        total: 10500,
+        digits: 8, // ej: 00000001 or 00010500
+      }
+    },
+    [TEMPLATES.OXG_SPIN_PREMIA_POINTS_100.name]: {
+      type: TYPE_OF_CODES_MAPPER.GENERATED,
+      generated: {
+        prefix: '100SPOXG',
+        total: 3500,
+        digits: 8, // ej: 00000001 or 00003500
+      }
+    },
+    [TEMPLATES.OXG_SPIN_PREMIA_POINTS_150.name]: {
+      type: TYPE_OF_CODES_MAPPER.GENERATED,
+      generated: {
+        prefix: '150SPOXG',
+        total: 1750,
+        digits: 8, // ej: 00000001 or 00001750
+      }
+    },
+    [TEMPLATES.OXG_VOUCHER_25.name]: {
+      type: TYPE_OF_CODES_MAPPER.GAS_VOUCHER,
+      file_name: 'Vales GoldelBox 28-08-2025.txt',
+      value: 25,
+    },
+    [TEMPLATES.OXG_VOUCHER_50.name]: {
+      type: TYPE_OF_CODES_MAPPER.GAS_VOUCHER,
+      file_name: 'Vales GoldelBox 28-08-2025.txt',
+      value: 50,
+    },
+    [TEMPLATES.OXG_VOUCHER_100.name]: {
+      type: TYPE_OF_CODES_MAPPER.GAS_VOUCHER,
+      file_name: 'Vales GoldelBox 28-08-2025.txt',
+      value: 100,
+    },
+    [TEMPLATES.OXG_VOUCHER_200.name]: {
+      type: TYPE_OF_CODES_MAPPER.GAS_VOUCHER,
+      file_name: 'Vales GoldelBox 28-08-2025.txt',
+      value: 200,
+    },
+    [TEMPLATES.OXG_VOUCHER_500.name]: {
+      type: TYPE_OF_CODES_MAPPER.GAS_VOUCHER,
+      file_name: 'Vales GoldelBox 28-08-2025.txt',
+      value: 500,
+    },
+    [TEMPLATES.OXG_VOUCHER_1000.name]: {
+      type: TYPE_OF_CODES_MAPPER.GAS_VOUCHER,
+      file_name: 'Vales GoldelBox 28-08-2025.txt',
+      value: 1000,
+    }
   },
 }
 

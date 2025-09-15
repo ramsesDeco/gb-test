@@ -80,7 +80,7 @@ Object.entries(SPONSOR_FILES_MAPPER).forEach(([sponsorName, templatesMap]) => {
           .map(parts => ({
             ticketDetails: null,
             code: parts[1],
-            backupCode: parts[0]
+            backupCode: `${parts[0]} - NIP:1020`
           }));
         break;
       }
