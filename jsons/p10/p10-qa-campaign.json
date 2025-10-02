@@ -1,5 +1,5 @@
 {
-  "name": "p10 QA Campaign - 03B579613",
+  "name": "p10 QA Campaign - EE18CF88A",
   "startDate": "2025-09-15",
   "endDate": "2025-10-16",
   "allowedStations": [],
@@ -18,53 +18,53 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "C5532B29DCA24C7D949D9D3F625D1146",
-          "backupCode": "FCBEA202B - NIP:1020"
+          "code": "3BDB2B24136C4537BE96873DEF2265CE",
+          "backupCode": "FC81F6586 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "8DCFF90C96FD4A0E92191315969591E1",
-          "backupCode": "BE70E9756 - NIP:1020"
+          "code": "CAF75CD892BE4086B62E02313661B41A",
+          "backupCode": "BEBE5F7BF - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "CF14BD309B4643579562995CB839E5B7",
-          "backupCode": "81635CB88 - NIP:1020"
+          "code": "3E4530D3E47240629ACDAA12BDAB6DB9",
+          "backupCode": "EDF4E702A - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "B15A3F3E23BA436CB251049BF379C746",
-          "backupCode": "B1F4CC675 - NIP:1020"
+          "code": "5237184380B342A6AD45282588052F38",
+          "backupCode": "223217A50 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "C80C5AAA1069427D8ADC2A306BA088D1",
-          "backupCode": "87AED165D - NIP:1020"
+          "code": "E765F5FBFD7247E4ABEF1C798C5BB8C6",
+          "backupCode": "A7DF35EA2 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "B883715369864BE391D260825988C6F7",
-          "backupCode": "88773E7FB - NIP:1020"
+          "code": "C2A5E47FB4C54A3490DB3531E767F905",
+          "backupCode": "F323926F2 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "5AA93AA9C8B4448E9CBC63D9C9DADEF3",
-          "backupCode": "1266BCDAF - NIP:1020"
+          "code": "2B327D38F5224D719CB3A76DB66C0FE7",
+          "backupCode": "D1A2A0FA3 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "AC21B9AE26DC4A22A2124F5CF11CA376",
-          "backupCode": "8F03E0BE5 - NIP:1020"
+          "code": "97EC579E38524F9CB94F00100ACC7E16",
+          "backupCode": "34C2AF781 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "46BB159E058C4232B7AC0040F59A0349",
-          "backupCode": "705CC603C - NIP:1020"
+          "code": "16A025F472CC42C7B3597656BF132301",
+          "backupCode": "C08936231 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "6B2DE5D5F69343EAA0B05A0C8E79178A",
-          "backupCode": "7FA6A6628 - NIP:1020"
+          "code": "30544F01FE0140D99E527276B1AAE50A",
+          "backupCode": "CF3797467 - NIP:1020"
         }
       ]
     },
@@ -82,53 +82,53 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "4BC55782FEDC4AEB9600A207BEC9D4A8",
-          "backupCode": "480C00461 - NIP:1020"
+          "code": "7A53A2B8808844FABAC7337253039E91",
+          "backupCode": "A7EDE5264 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "EEC2CB2F422640D9ADFEE67A70F74637",
-          "backupCode": "08B1026C1 - NIP:1020"
+          "code": "E235DB3D56AB46E4A8FE2F46E37FA07F",
+          "backupCode": "939A8B70F - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "3189D767929C459297A01423F478BE3D",
-          "backupCode": "533DE354E - NIP:1020"
+          "code": "8B00082E32EA496EB513AF017E887D82",
+          "backupCode": "F6D3478D3 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "E0AF5DA4223242E78D063C5DA654676A",
-          "backupCode": "489019348 - NIP:1020"
+          "code": "AA6533614D244C2094DAD68940DB9341",
+          "backupCode": "30C4B26E9 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "25C334E0C45744A68ED5D5F6F1CC7033",
-          "backupCode": "AD892E376 - NIP:1020"
+          "code": "F3E401357F35448B9D5A13D69ECAFE87",
+          "backupCode": "5DA3A8D56 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "39E356BCAE6D439E9E12C15ADD773132",
-          "backupCode": "5706F7615 - NIP:1020"
+          "code": "C00D7811DF154FEE9B583B6C93A8A5AF",
+          "backupCode": "1B687BF9B - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "6603E36DD9F649D5899369A409CAE63A",
-          "backupCode": "21D42BAE9 - NIP:1020"
+          "code": "F319887E96874D02913F63E6CE2A3C6F",
+          "backupCode": "8A6688760 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "9560E786ED9C496093CAB9E0520430B8",
-          "backupCode": "CD8726CE4 - NIP:1020"
+          "code": "34CF084989CC42C9A479F279F0CF0D4D",
+          "backupCode": "9AFC84C35 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "F9DCE7E925F44D88AC068EEAA39D545E",
-          "backupCode": "5A8909AB0 - NIP:1020"
+          "code": "F5EE27664DB84EC4B2D248A48C55BEDA",
+          "backupCode": "F121C366F - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "AC7BC48BAE5B4D118406CE93D1038640",
-          "backupCode": "96B124A49 - NIP:1020"
+          "code": "A6C42D94B7C544789A6F2260822D0001",
+          "backupCode": "6BBF8141C - NIP:1020"
         }
       ]
     },
@@ -146,53 +146,53 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "8D76FB3F8C0942DB9ABF345F6B3F1E1D",
-          "backupCode": "58332D8EA - NIP:1020"
+          "code": "F8E091C5643B4160887B1E4AF136AB13",
+          "backupCode": "E7AE545E6 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "5ED0717279834B11B717DD99362B3B8F",
-          "backupCode": "6F42664F6 - NIP:1020"
+          "code": "D92D7A8CEA904AB5B1822BA674F9D9B0",
+          "backupCode": "0C1C77490 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "E8D25C14E1CE44858A85CC8BF27235B1",
-          "backupCode": "C633373D1 - NIP:1020"
+          "code": "A0A7AD9D627D4E2CB5FCFCAE8FA02FB4",
+          "backupCode": "2D4DA8664 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "F825EF87EDE04434BB6C9928732A5103",
-          "backupCode": "D0330F4CB - NIP:1020"
+          "code": "CEFA721D3278496ABA77112FCE43CDEC",
+          "backupCode": "DF0758091 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "38612E38B6744C6EBADEFD169C8702D8",
-          "backupCode": "B3C3D965E - NIP:1020"
+          "code": "9905C685AA924496ABF85095A85790F7",
+          "backupCode": "4DABFF8AE - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "A85BF6A5BE614EE5A136981339FE3E88",
-          "backupCode": "57A77C967 - NIP:1020"
+          "code": "7F20C8A96F054F4D8DA49D737FE5C18D",
+          "backupCode": "E87601092 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "FC246BC04C7F4D87970F352657F152CD",
-          "backupCode": "8432E6196 - NIP:1020"
+          "code": "F5EEB626AEDB4811B7A87CBD95A11F94",
+          "backupCode": "53E19B950 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "421759E28D8A4BD495E39D3C0837AE10",
-          "backupCode": "5EDD80A8B - NIP:1020"
+          "code": "F28DEBFA4F084133A038961CD3D6FD18",
+          "backupCode": "348631B89 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "4D59AAB1752D40849004CA8D1013C02D",
-          "backupCode": "AEC80BB52 - NIP:1020"
+          "code": "9AB4BBC07D4842D3B61B476C063D6617",
+          "backupCode": "8FC271A71 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "57E93ACDF32F49D691DFB3002EEECF1E",
-          "backupCode": "AB9D2FB75 - NIP:1020"
+          "code": "42E0C3D43C424D16B91D665C367C4E16",
+          "backupCode": "F1D17A487 - NIP:1020"
         }
       ]
     },
@@ -210,53 +210,53 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "E194BB92A2B9496A99EE1206F38725EE",
-          "backupCode": "BAE029227 - NIP:1020"
+          "code": "D402BB70CD8241759E5CED9DE941B848",
+          "backupCode": "F902B240F - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "A59ABED3618C4D0590F58A81EBF14EC2",
-          "backupCode": "6072F420A - NIP:1020"
+          "code": "084A1CED9998447EBBC5AE975DB9050F",
+          "backupCode": "D26C74171 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "F249AC45792744D8B503D4465E549C41",
-          "backupCode": "624E6FB38 - NIP:1020"
+          "code": "E1FF3F88C5C448FE96B6A196868F4706",
+          "backupCode": "0C93E3A91 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "141A11990033401480028DDA1EE1A59C",
-          "backupCode": "83A6420B6 - NIP:1020"
+          "code": "3A3816B86888468CA38B8C8EE8996F1A",
+          "backupCode": "5D16733D4 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "7822CA06C054416AB04F4F6F8742E1CD",
-          "backupCode": "A3CEF71E6 - NIP:1020"
+          "code": "0589DDFC71EE4B5A946B37205CDE50E5",
+          "backupCode": "B8A662A07 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "47B884BB748C4825A93100A603C3729E",
-          "backupCode": "E52ED0083 - NIP:1020"
+          "code": "ED4B3F775C8E423E8655FEB6F5CE4DC3",
+          "backupCode": "87C99ACE6 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "0A85AFD2D6B946A7A88E49637EB4100A",
-          "backupCode": "DC2530428 - NIP:1020"
+          "code": "6C9FFDF37A7F409DAA23B7FFA89584F9",
+          "backupCode": "7DCA5AFF8 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "A0B4065A3D004559A847F8E0C4AD845F",
-          "backupCode": "899A9CFBA - NIP:1020"
+          "code": "985AE40386624F0F8B7D4E4D0A7C217E",
+          "backupCode": "8CEAB4F05 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "D2F86E75C7BE404092B427A4B4820F3E",
-          "backupCode": "BB6697D0D - NIP:1020"
+          "code": "E7DC46AB55F14A03A1DFE9D31AB8D756",
+          "backupCode": "B9C931C88 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "89A38886AF5441FBA5D9C0947F1BCFD0",
-          "backupCode": "E9D71E27E - NIP:1020"
+          "code": "344FBDF2D3BC4B72B524BEB9CD01F132",
+          "backupCode": "F33C18068 - NIP:1020"
         }
       ]
     },
@@ -274,53 +274,53 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "8EFF753018034D05BF62E9CE57A2330B",
-          "backupCode": "4E126968A - NIP:1020"
+          "code": "4CC3B9C068C84DCFA04D4AF5850506C7",
+          "backupCode": "6277AB71D - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "0C41E96F53034933A7F82D016DCA3F83",
-          "backupCode": "DF2D894A6 - NIP:1020"
+          "code": "34DE37CD9475476B80303A65DD80FBD4",
+          "backupCode": "DB625DAA6 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "8AE182C038C041CA866787311E7174E0",
-          "backupCode": "6A481CE65 - NIP:1020"
+          "code": "623BD5DDDE874F6897D5EA1ABFF33DE3",
+          "backupCode": "9D759ABE3 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "F4D538285F9B4704B834A2E12AA09826",
-          "backupCode": "4ED402F62 - NIP:1020"
+          "code": "D6E20025E3464AEDA2477EAEA45C5B47",
+          "backupCode": "BF53AB182 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "E7B486462A654205865C972CF1205A32",
-          "backupCode": "F2C13AA2D - NIP:1020"
+          "code": "43D66B88B3004680A320DEC5B052A2CA",
+          "backupCode": "263F2858F - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "A1438C8998CB48AF990A679FE128003C",
-          "backupCode": "FF651AE9B - NIP:1020"
+          "code": "00BA28BEFDAF458685EEF0FBD8823EAD",
+          "backupCode": "9ACA8E2DE - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "4AFFF5BE2BE84899B53D204E0DDF8281",
-          "backupCode": "E956F040E - NIP:1020"
+          "code": "B736767F4C234244BD9276F1DBAC5B48",
+          "backupCode": "23C60E383 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "546320D13AC044D394E520615685C2F9",
-          "backupCode": "59F0E22B0 - NIP:1020"
+          "code": "E24855F8C48F4783A20B5ADE81088CCA",
+          "backupCode": "C14C17A5B - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "970F88F75ABA477483540F17DEA07E81",
-          "backupCode": "A1D7969BB - NIP:1020"
+          "code": "442C3364C9CD4069B541647E8EBBDF6B",
+          "backupCode": "162388150 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "BB22BB2C166640DD8E263BB2D630704B",
-          "backupCode": "E228D76FB - NIP:1020"
+          "code": "75C12E05145A44A19DB3A87B1957BAA1",
+          "backupCode": "807702FCC - NIP:1020"
         }
       ]
     },
@@ -338,60 +338,60 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "D2489766799A40829339D7B0574828A2",
-          "backupCode": "1683A9DCD - NIP:1020"
+          "code": "AF2E3329966249C5B9D28EE73D7B0022",
+          "backupCode": "1C0A24C17 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "EE4BE099526E420CB2FA308113217B88",
-          "backupCode": "64037A2B0 - NIP:1020"
+          "code": "89BA24E6F1214D20AF2E653B91E26E51",
+          "backupCode": "08CB826CC - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "003030DBAD65458EBEAD83D181F8440B",
-          "backupCode": "35FAC834F - NIP:1020"
+          "code": "4D064927A2C04AC78D067C6BDC51D172",
+          "backupCode": "499E50315 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "A86D66732642486BB79BF45A8E86D040",
-          "backupCode": "37411CFAA - NIP:1020"
+          "code": "3E9D2876863A4D96B4DD5B0971D7A591",
+          "backupCode": "58F0F3B9C - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "B26D86801C3947B49B2CA47D93999996",
-          "backupCode": "C670EFBFB - NIP:1020"
+          "code": "5385C344720A4581B1A6F348C0A090B2",
+          "backupCode": "6BB3FA042 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "96C6B5595169496198D0E6E0765BFBEF",
-          "backupCode": "C5C1DA9C2 - NIP:1020"
+          "code": "88130DCB364947359AD66C294FFBD39F",
+          "backupCode": "3F229A7A8 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "7503AC34AAC540F4BE8E4696E9B3DC87",
-          "backupCode": "5840FD54B - NIP:1020"
+          "code": "F54D1BC59DF544E5B1FD5FBD96CFB179",
+          "backupCode": "5DA70BFB1 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "66C40B0D0E104911BD6A51D5673D6AB3",
-          "backupCode": "53F439F87 - NIP:1020"
+          "code": "368B3A541184429BA1E48E023346E844",
+          "backupCode": "6254A421A - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "FCAB51C0B2EE4B02B1B93FDDDBD27E51",
-          "backupCode": "9D90741B8 - NIP:1020"
+          "code": "DA4FC5786BC34D5A9870FC032CEB3223",
+          "backupCode": "97225E967 - NIP:1020"
         },
         {
           "ticketDetails": null,
-          "code": "3529512D061E43B7A1027D77A14EF29B",
-          "backupCode": "F1B2BA278 - NIP:1020"
+          "code": "A63D2CBC227A4EF68B9F311D49A50902",
+          "backupCode": "2F55FA065 - NIP:1020"
         }
       ]
     },
     {
       "name": "OXG_SPIN_PREMIA_POINTS_5",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Ganaste 5 puntos Spin Premia. Actualizaremos tus puntos disponibles dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 5 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "OXXO_GAS",
       "prizeDetails": "5",
       "state": "Nationwide",
@@ -402,50 +402,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "49090D382"
+          "code": "EE690797D"
         },
         {
           "ticketDetails": null,
-          "code": "33AFE71E6"
+          "code": "34F301A3F"
         },
         {
           "ticketDetails": null,
-          "code": "48484CA7E"
+          "code": "375B8A3BF"
         },
         {
           "ticketDetails": null,
-          "code": "ABEC80148"
+          "code": "FBF6F30C2"
         },
         {
           "ticketDetails": null,
-          "code": "F811A0416"
+          "code": "A62275F01"
         },
         {
           "ticketDetails": null,
-          "code": "EDADFFDAA"
+          "code": "6B6C5C719"
         },
         {
           "ticketDetails": null,
-          "code": "1A31041B8"
+          "code": "922E6A4E0"
         },
         {
           "ticketDetails": null,
-          "code": "E91231D6F"
+          "code": "5487B63CA"
         },
         {
           "ticketDetails": null,
-          "code": "211EF2720"
+          "code": "EBD436ED0"
         },
         {
           "ticketDetails": null,
-          "code": "FF04415F3"
+          "code": "80073E6A7"
         }
       ]
     },
     {
       "name": "OXG_SPIN_PREMIA_POINTS_10",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Ganaste 10 puntos Spin Premia. Actualizaremos tus puntos disponibles dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 10 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "OXXO_GAS",
       "prizeDetails": "10",
       "state": "Nationwide",
@@ -456,50 +456,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "A45341740"
+          "code": "AC22BD7D0"
         },
         {
           "ticketDetails": null,
-          "code": "49137E228"
+          "code": "78EF900CF"
         },
         {
           "ticketDetails": null,
-          "code": "664B5501D"
+          "code": "1F3D4A56E"
         },
         {
           "ticketDetails": null,
-          "code": "FB4CEC6E0"
+          "code": "F9A6E634C"
         },
         {
           "ticketDetails": null,
-          "code": "DD11E210C"
+          "code": "8516EE72E"
         },
         {
           "ticketDetails": null,
-          "code": "FAA7F3449"
+          "code": "3D8231022"
         },
         {
           "ticketDetails": null,
-          "code": "959F7F2D8"
+          "code": "021082BF6"
         },
         {
           "ticketDetails": null,
-          "code": "D6E1C26B0"
+          "code": "971192F92"
         },
         {
           "ticketDetails": null,
-          "code": "E18831C81"
+          "code": "4EC72BF89"
         },
         {
           "ticketDetails": null,
-          "code": "BC9F3D94D"
+          "code": "60DEA9229"
         }
       ]
     },
     {
       "name": "OXG_SPIN_PREMIA_POINTS_15",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Ganaste 15 puntos Spin Premia. Actualizaremos tus puntos disponibles dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 15 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "OXXO_GAS",
       "prizeDetails": "15",
       "state": "Nationwide",
@@ -510,50 +510,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "42701B89A"
+          "code": "F7673B316"
         },
         {
           "ticketDetails": null,
-          "code": "E79B97349"
+          "code": "FB002DE1F"
         },
         {
           "ticketDetails": null,
-          "code": "D89E2F0FF"
+          "code": "D24C7C63D"
         },
         {
           "ticketDetails": null,
-          "code": "E2EF1FA45"
+          "code": "F6E62898F"
         },
         {
           "ticketDetails": null,
-          "code": "7CA8A3293"
+          "code": "007650566"
         },
         {
           "ticketDetails": null,
-          "code": "367C95E85"
+          "code": "F5F465C81"
         },
         {
           "ticketDetails": null,
-          "code": "5D66C1346"
+          "code": "031A35F0C"
         },
         {
           "ticketDetails": null,
-          "code": "57E39267E"
+          "code": "8CB3DC2AF"
         },
         {
           "ticketDetails": null,
-          "code": "012951903"
+          "code": "931B66BE0"
         },
         {
           "ticketDetails": null,
-          "code": "54FA3353E"
+          "code": "42731BA1D"
         }
       ]
     },
     {
       "name": "OXG_SPIN_PREMIA_POINTS_25",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Ganaste 25 puntos Spin Premia. Actualizaremos tus puntos disponibles dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 25 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "OXXO_GAS",
       "prizeDetails": "25",
       "state": "Nationwide",
@@ -564,50 +564,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "5C2394EB2"
+          "code": "26404F2B3"
         },
         {
           "ticketDetails": null,
-          "code": "0673554F8"
+          "code": "444AD4004"
         },
         {
           "ticketDetails": null,
-          "code": "DF62CDB5C"
+          "code": "58FAAB4C0"
         },
         {
           "ticketDetails": null,
-          "code": "3A38351B2"
+          "code": "16A4C8BC3"
         },
         {
           "ticketDetails": null,
-          "code": "08846A309"
+          "code": "F328E6BBF"
         },
         {
           "ticketDetails": null,
-          "code": "AAA5D1760"
+          "code": "2AE5715FC"
         },
         {
           "ticketDetails": null,
-          "code": "BF5E74E92"
+          "code": "EC570172B"
         },
         {
           "ticketDetails": null,
-          "code": "C35830CE4"
+          "code": "9B6503C7C"
         },
         {
           "ticketDetails": null,
-          "code": "6CD88798B"
+          "code": "1CE281FF9"
         },
         {
           "ticketDetails": null,
-          "code": "A3A22DC88"
+          "code": "92E433B20"
         }
       ]
     },
     {
       "name": "OXG_SPIN_PREMIA_POINTS_50",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Ganaste 50 puntos Spin Premia. Actualizaremos tus puntos disponibles dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 50 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "OXXO_GAS",
       "prizeDetails": "50",
       "state": "Nationwide",
@@ -618,50 +618,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "13C47B1A2"
+          "code": "8F3A0F886"
         },
         {
           "ticketDetails": null,
-          "code": "63CA5E6C9"
+          "code": "569606DC4"
         },
         {
           "ticketDetails": null,
-          "code": "F0560662E"
+          "code": "8769404F0"
         },
         {
           "ticketDetails": null,
-          "code": "DCCA4ACB1"
+          "code": "369BD2CA7"
         },
         {
           "ticketDetails": null,
-          "code": "0D6DB022E"
+          "code": "E16191D6A"
         },
         {
           "ticketDetails": null,
-          "code": "AE60652C1"
+          "code": "59C49B41E"
         },
         {
           "ticketDetails": null,
-          "code": "9B71A2B20"
+          "code": "F17811335"
         },
         {
           "ticketDetails": null,
-          "code": "9B8365703"
+          "code": "DD82006C9"
         },
         {
           "ticketDetails": null,
-          "code": "D74A3AE5C"
+          "code": "B48832B84"
         },
         {
           "ticketDetails": null,
-          "code": "CA1214F88"
+          "code": "250448D7F"
         }
       ]
     },
     {
       "name": "OXG_SPIN_PREMIA_POINTS_100",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Ganaste 100 puntos Spin Premia. Actualizaremos tus puntos disponibles dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 100 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "OXXO_GAS",
       "prizeDetails": "100",
       "state": "Nationwide",
@@ -672,50 +672,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "85AA5DBD4"
+          "code": "2DA4E328D"
         },
         {
           "ticketDetails": null,
-          "code": "5818E8EAE"
+          "code": "C65256839"
         },
         {
           "ticketDetails": null,
-          "code": "20FB86311"
+          "code": "BEFF7BD48"
         },
         {
           "ticketDetails": null,
-          "code": "CB601B765"
+          "code": "43A2D5AB1"
         },
         {
           "ticketDetails": null,
-          "code": "86ADAC0EF"
+          "code": "18E04DCEB"
         },
         {
           "ticketDetails": null,
-          "code": "161388570"
+          "code": "FD98D2FF0"
         },
         {
           "ticketDetails": null,
-          "code": "3A01AF901"
+          "code": "ACBCD29F6"
         },
         {
           "ticketDetails": null,
-          "code": "61AFDBB22"
+          "code": "8FAA38BD6"
         },
         {
           "ticketDetails": null,
-          "code": "ED7104128"
+          "code": "F19A953DF"
         },
         {
           "ticketDetails": null,
-          "code": "66A8B6AA3"
+          "code": "146E474CA"
         }
       ]
     },
     {
       "name": "OXG_SPIN_PREMIA_POINTS_150",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Ganaste 150 puntos Spin Premia. Actualizaremos tus puntos disponibles dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 150 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "OXXO_GAS",
       "prizeDetails": "150",
       "state": "Nationwide",
@@ -726,43 +726,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "C6113C2E6"
+          "code": "DC44DC918"
         },
         {
           "ticketDetails": null,
-          "code": "ADD0C331D"
+          "code": "1E3691AFE"
         },
         {
           "ticketDetails": null,
-          "code": "DFB3C74EF"
+          "code": "335AE6671"
         },
         {
           "ticketDetails": null,
-          "code": "BA8FB4055"
+          "code": "F45924AEC"
         },
         {
           "ticketDetails": null,
-          "code": "E0AF1FD25"
+          "code": "2C2D692D4"
         },
         {
           "ticketDetails": null,
-          "code": "C847981A9"
+          "code": "7E4D3C7D2"
         },
         {
           "ticketDetails": null,
-          "code": "6B665A8D4"
+          "code": "3C5300E28"
         },
         {
           "ticketDetails": null,
-          "code": "17F9364D4"
+          "code": "BC10894FA"
         },
         {
           "ticketDetails": null,
-          "code": "33F79A2D9"
+          "code": "55CC50054"
         },
         {
           "ticketDetails": null,
-          "code": "0215B758B"
+          "code": "207928EF2"
         }
       ]
     },
@@ -780,43 +780,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "3AD0F3227"
+          "code": "7722DF799"
         },
         {
           "ticketDetails": null,
-          "code": "A715B912A"
+          "code": "92DFBB8CF"
         },
         {
           "ticketDetails": null,
-          "code": "BF536422A"
+          "code": "B50139645"
         },
         {
           "ticketDetails": null,
-          "code": "9941CE9D2"
+          "code": "98B1F413A"
         },
         {
           "ticketDetails": null,
-          "code": "34986E320"
+          "code": "091628F5B"
         },
         {
           "ticketDetails": null,
-          "code": "3ED146493"
+          "code": "ABE33301C"
         },
         {
           "ticketDetails": null,
-          "code": "5C8A167F1"
+          "code": "71E14DE77"
         },
         {
           "ticketDetails": null,
-          "code": "8040D2B42"
+          "code": "DE91DDFA3"
         },
         {
           "ticketDetails": null,
-          "code": "D88FEE046"
+          "code": "86447F096"
         },
         {
           "ticketDetails": null,
-          "code": "757110725"
+          "code": "63B731516"
         }
       ]
     },
@@ -834,43 +834,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "A29C1DB72"
+          "code": "A16849B62"
         },
         {
           "ticketDetails": null,
-          "code": "FEE50D99D"
+          "code": "398D108DD"
         },
         {
           "ticketDetails": null,
-          "code": "812C4315B"
+          "code": "209EA9297"
         },
         {
           "ticketDetails": null,
-          "code": "F35C8B62F"
+          "code": "74F81C5BC"
         },
         {
           "ticketDetails": null,
-          "code": "121964631"
+          "code": "379395C1C"
         },
         {
           "ticketDetails": null,
-          "code": "8A83AE898"
+          "code": "73E32B158"
         },
         {
           "ticketDetails": null,
-          "code": "B3153CE18"
+          "code": "97CE93526"
         },
         {
           "ticketDetails": null,
-          "code": "908E133DC"
+          "code": "3023FD5EB"
         },
         {
           "ticketDetails": null,
-          "code": "5C1494C9C"
+          "code": "9AD668406"
         },
         {
           "ticketDetails": null,
-          "code": "87EB2803C"
+          "code": "F7B8E307E"
         }
       ]
     },
@@ -888,43 +888,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "16A49D7FA"
+          "code": "B092C5489"
         },
         {
           "ticketDetails": null,
-          "code": "BEBA68E88"
+          "code": "CD74213F5"
         },
         {
           "ticketDetails": null,
-          "code": "84EFB1795"
+          "code": "F0695ED98"
         },
         {
           "ticketDetails": null,
-          "code": "2A4DCD906"
+          "code": "CB3D3F1D6"
         },
         {
           "ticketDetails": null,
-          "code": "3E7144EF3"
+          "code": "14AAE5228"
         },
         {
           "ticketDetails": null,
-          "code": "BD161E719"
+          "code": "0505159A6"
         },
         {
           "ticketDetails": null,
-          "code": "011B752AC"
+          "code": "1640660E4"
         },
         {
           "ticketDetails": null,
-          "code": "E52821689"
+          "code": "3320D4B6F"
         },
         {
           "ticketDetails": null,
-          "code": "263D21239"
+          "code": "0A0B9439E"
         },
         {
           "ticketDetails": null,
-          "code": "4A33C8F59"
+          "code": "82B40EC54"
         }
       ]
     },
@@ -942,43 +942,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "F547A6E09"
+          "code": "E59F08E8B"
         },
         {
           "ticketDetails": null,
-          "code": "C79B2C460"
+          "code": "83E9D978D"
         },
         {
           "ticketDetails": null,
-          "code": "E57D218BD"
+          "code": "D01E20327"
         },
         {
           "ticketDetails": null,
-          "code": "ACB18028B"
+          "code": "8C0641B27"
         },
         {
           "ticketDetails": null,
-          "code": "7D9050F92"
+          "code": "709517214"
         },
         {
           "ticketDetails": null,
-          "code": "326380D4D"
+          "code": "7AEE10F64"
         },
         {
           "ticketDetails": null,
-          "code": "C12ECFA5D"
+          "code": "AD8075B57"
         },
         {
           "ticketDetails": null,
-          "code": "59A340134"
+          "code": "FE2F3E476"
         },
         {
           "ticketDetails": null,
-          "code": "8DFD02BC9"
+          "code": "85B4C290B"
         },
         {
           "ticketDetails": null,
-          "code": "8F8EC5882"
+          "code": "6D0712630"
         }
       ]
     },
@@ -996,43 +996,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "3DA5A1DCB"
+          "code": "B517A5719"
         },
         {
           "ticketDetails": null,
-          "code": "1C4FFFD93"
+          "code": "4785A0264"
         },
         {
           "ticketDetails": null,
-          "code": "1EE2BE1BD"
+          "code": "AA31EAEE9"
         },
         {
           "ticketDetails": null,
-          "code": "A11DB995C"
+          "code": "9AFB3B40C"
         },
         {
           "ticketDetails": null,
-          "code": "5524D5243"
+          "code": "29BBC9C64"
         },
         {
           "ticketDetails": null,
-          "code": "E20B724A7"
+          "code": "B4B288637"
         },
         {
           "ticketDetails": null,
-          "code": "FA0764CF3"
+          "code": "4188FC2E3"
         },
         {
           "ticketDetails": null,
-          "code": "3687D8832"
+          "code": "F5AAAE65D"
         },
         {
           "ticketDetails": null,
-          "code": "199D7773F"
+          "code": "CB5234FE6"
         },
         {
           "ticketDetails": null,
-          "code": "C83B0DBA0"
+          "code": "BAB388CB1"
         }
       ]
     },
@@ -1050,43 +1050,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "906CA68D9"
+          "code": "5EA3AF9D1"
         },
         {
           "ticketDetails": null,
-          "code": "4A05FA4D9"
+          "code": "421EF55B0"
         },
         {
           "ticketDetails": null,
-          "code": "A339E9305"
+          "code": "309AB4A88"
         },
         {
           "ticketDetails": null,
-          "code": "9B74BE0D2"
+          "code": "22347654B"
         },
         {
           "ticketDetails": null,
-          "code": "3715EA8E7"
+          "code": "90ED8B917"
         },
         {
           "ticketDetails": null,
-          "code": "F17350A59"
+          "code": "24D4A1E4F"
         },
         {
           "ticketDetails": null,
-          "code": "79862A554"
+          "code": "6DE81D0E2"
         },
         {
           "ticketDetails": null,
-          "code": "E0B9860E2"
+          "code": "F9C0C9567"
         },
         {
           "ticketDetails": null,
-          "code": "2F0E184AC"
+          "code": "BFEBED7B2"
         },
         {
           "ticketDetails": null,
-          "code": "65B183984"
+          "code": "3EABC4355"
         }
       ]
     },
@@ -1104,43 +1104,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "19F5FF68D"
+          "code": "B5A809A23"
         },
         {
           "ticketDetails": null,
-          "code": "876D3ABEA"
+          "code": "41BDC6541"
         },
         {
           "ticketDetails": null,
-          "code": "5829CBA16"
+          "code": "27C14395E"
         },
         {
           "ticketDetails": null,
-          "code": "CAC77357A"
+          "code": "4E519C6D9"
         },
         {
           "ticketDetails": null,
-          "code": "6598BE256"
+          "code": "4783A0CCD"
         },
         {
           "ticketDetails": null,
-          "code": "00E839576"
+          "code": "B51F39184"
         },
         {
           "ticketDetails": null,
-          "code": "E24989069"
+          "code": "D3160327E"
         },
         {
           "ticketDetails": null,
-          "code": "D62E7CCF0"
+          "code": "9F1A142F8"
         },
         {
           "ticketDetails": null,
-          "code": "10246994A"
+          "code": "BC0F4B965"
         },
         {
           "ticketDetails": null,
-          "code": "69D31A10D"
+          "code": "4583B6DF2"
         }
       ]
     },
@@ -1149,52 +1149,52 @@
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 Agua Vitawa 1L. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
-      "prizeDetails": "Producto Gratis",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "DE4D09BCC"
+          "code": "40EB23067"
         },
         {
           "ticketDetails": null,
-          "code": "E30E55B32"
+          "code": "CB3763460"
         },
         {
           "ticketDetails": null,
-          "code": "DA94A73B0"
+          "code": "ACADA77ED"
         },
         {
           "ticketDetails": null,
-          "code": "EB07192E0"
+          "code": "EF98642A2"
         },
         {
           "ticketDetails": null,
-          "code": "18801D88F"
+          "code": "D4EA67622"
         },
         {
           "ticketDetails": null,
-          "code": "B1D677CE6"
+          "code": "8025922E3"
         },
         {
           "ticketDetails": null,
-          "code": "4346AA3BF"
+          "code": "4C4477684"
         },
         {
           "ticketDetails": null,
-          "code": "EF8416139"
+          "code": "016C40590"
         },
         {
           "ticketDetails": null,
-          "code": "03EE586FE"
+          "code": "4CE5415DF"
         },
         {
           "ticketDetails": null,
-          "code": "2F917AC79"
+          "code": "3E80F29BA"
         }
       ]
     },
@@ -1203,52 +1203,52 @@
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 paquete de Cacahuate japones bitz variedades (Cacahuate jumbo natural bitz 150gr, Cacahuate japones habanero jumbo 130 gr, Cacahuate japones limon jumbo 150 gr, Cacahuate mezcla enchilada bitz 110 gr, Cacahuate japones enchilado jumbo 130 gr ó Cacahuate fritomix enchilado bitz 110 gr). Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
-      "prizeDetails": "Producto Gratis",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "142A40D39"
+          "code": "C3361781D"
         },
         {
           "ticketDetails": null,
-          "code": "FF5E1A585"
+          "code": "40109778B"
         },
         {
           "ticketDetails": null,
-          "code": "661A673E8"
+          "code": "E8AB4E680"
         },
         {
           "ticketDetails": null,
-          "code": "D8F7A7AF8"
+          "code": "8A04B656D"
         },
         {
           "ticketDetails": null,
-          "code": "94EDCE440"
+          "code": "90F9AAA99"
         },
         {
           "ticketDetails": null,
-          "code": "EA53002D8"
+          "code": "ED5D65C54"
         },
         {
           "ticketDetails": null,
-          "code": "E75C6BA3C"
+          "code": "16301EABA"
         },
         {
           "ticketDetails": null,
-          "code": "FC02BCB70"
+          "code": "60EE773D0"
         },
         {
           "ticketDetails": null,
-          "code": "216E9BCE6"
+          "code": "0D252D48A"
         },
         {
           "ticketDetails": null,
-          "code": "FF94F3307"
+          "code": "3AF6B97FA"
         }
       ]
     },
@@ -1257,52 +1257,52 @@
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 Café andatti americano frío o caliente grande 16oz. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
-      "prizeDetails": "Producto Gratis",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "F8A783E86"
+          "code": "3E3F14C88"
         },
         {
           "ticketDetails": null,
-          "code": "4B8C1656D"
+          "code": "7DDB50A37"
         },
         {
           "ticketDetails": null,
-          "code": "0F9565344"
+          "code": "6C0A8CF57"
         },
         {
           "ticketDetails": null,
-          "code": "96531FD58"
+          "code": "3B7F138B8"
         },
         {
           "ticketDetails": null,
-          "code": "22922BACA"
+          "code": "746E6245A"
         },
         {
           "ticketDetails": null,
-          "code": "543B322EC"
+          "code": "EE51797BC"
         },
         {
           "ticketDetails": null,
-          "code": "943599AC2"
+          "code": "98F087D0D"
         },
         {
           "ticketDetails": null,
-          "code": "7A1EA5A2D"
+          "code": "B8A1A4C91"
         },
         {
           "ticketDetails": null,
-          "code": "064CEF515"
+          "code": "2B8DDFC13"
         },
         {
           "ticketDetails": null,
-          "code": "B90876D49"
+          "code": "9D0B7F256"
         }
       ]
     },
@@ -1311,52 +1311,52 @@
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 refresco de 3L NR de la familia Coca-Cola variedad de sabores. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
-      "prizeDetails": "Producto Gratis",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "040461B48"
+          "code": "A31996B94"
         },
         {
           "ticketDetails": null,
-          "code": "9E404C80A"
+          "code": "CD38B90BF"
         },
         {
           "ticketDetails": null,
-          "code": "DB6D38D79"
+          "code": "373F73AF6"
         },
         {
           "ticketDetails": null,
-          "code": "C10315BA2"
+          "code": "C2E77F927"
         },
         {
           "ticketDetails": null,
-          "code": "6CB05EA15"
+          "code": "2EBB9B81A"
         },
         {
           "ticketDetails": null,
-          "code": "527E99299"
+          "code": "568CA60A7"
         },
         {
           "ticketDetails": null,
-          "code": "3F8B9F525"
+          "code": "0E8E1D060"
         },
         {
           "ticketDetails": null,
-          "code": "01FE09BA1"
+          "code": "6334BC4E3"
         },
         {
           "ticketDetails": null,
-          "code": "52C4933C1"
+          "code": "29422C4CF"
         },
         {
           "ticketDetails": null,
-          "code": "7804BDB58"
+          "code": "7A3C8E0F8"
         }
       ]
     },
@@ -1365,52 +1365,52 @@
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 refresco de 600ml NR de la familia Coca-Cola variedad de sabores. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
-      "prizeDetails": "Producto Gratis",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "5175F716C"
+          "code": "9BDF208E0"
         },
         {
           "ticketDetails": null,
-          "code": "F49761946"
+          "code": "88BD2C2E9"
         },
         {
           "ticketDetails": null,
-          "code": "2D2AE30A3"
+          "code": "DBB65A9F6"
         },
         {
           "ticketDetails": null,
-          "code": "D4619F7DB"
+          "code": "52212EEE3"
         },
         {
           "ticketDetails": null,
-          "code": "7ADBD42BD"
+          "code": "CA1B75AEC"
         },
         {
           "ticketDetails": null,
-          "code": "A0E3B8194"
+          "code": "BC7D80144"
         },
         {
           "ticketDetails": null,
-          "code": "65384CB82"
+          "code": "D99AA9396"
         },
         {
           "ticketDetails": null,
-          "code": "DE6A7DA80"
+          "code": "1599B32EC"
         },
         {
           "ticketDetails": null,
-          "code": "0D2C874EB"
+          "code": "ABF5A4F26"
         },
         {
           "ticketDetails": null,
-          "code": "C32B3DA24"
+          "code": "EB856BF7B"
         }
       ]
     },
@@ -1419,52 +1419,52 @@
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 Pastelito Gansito 50gr. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
-      "prizeDetails": "Producto Gratis",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "AF9BB4107"
+          "code": "33E0C47ED"
         },
         {
           "ticketDetails": null,
-          "code": "B130E1CB5"
+          "code": "3455C58C7"
         },
         {
           "ticketDetails": null,
-          "code": "02064E712"
+          "code": "5E83D1D57"
         },
         {
           "ticketDetails": null,
-          "code": "E84AA0D20"
+          "code": "A83DC4029"
         },
         {
           "ticketDetails": null,
-          "code": "0709D593F"
+          "code": "A9B14CAA0"
         },
         {
           "ticketDetails": null,
-          "code": "4EB812992"
+          "code": "DC827C656"
         },
         {
           "ticketDetails": null,
-          "code": "6AB5C6BF2"
+          "code": "1A6C78E17"
         },
         {
           "ticketDetails": null,
-          "code": "181A646AC"
+          "code": "3A5DB8AAA"
         },
         {
           "ticketDetails": null,
-          "code": "D943648FB"
+          "code": "C77120E01"
         },
         {
           "ticketDetails": null,
-          "code": "82EBD2CCC"
+          "code": "CF3D83CCC"
         }
       ]
     },
@@ -1473,52 +1473,52 @@
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 Ruffles Queso grandes 120g. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
-      "prizeDetails": "Producto Gratis",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "A9E42F2EB"
+          "code": "0AC9BE7C7"
         },
         {
           "ticketDetails": null,
-          "code": "9E4359F87"
+          "code": "9A502C6AA"
         },
         {
           "ticketDetails": null,
-          "code": "B70775C29"
+          "code": "91A988B8A"
         },
         {
           "ticketDetails": null,
-          "code": "DCEC430D6"
+          "code": "27AF5EE30"
         },
         {
           "ticketDetails": null,
-          "code": "7520C1490"
+          "code": "29828B88D"
         },
         {
           "ticketDetails": null,
-          "code": "59A375F5F"
+          "code": "05BD26B68"
         },
         {
           "ticketDetails": null,
-          "code": "7CAE07E1D"
+          "code": "6A3F61319"
         },
         {
           "ticketDetails": null,
-          "code": "73573A76E"
+          "code": "916C26727"
         },
         {
           "ticketDetails": null,
-          "code": "BE9DF205C"
+          "code": "52FD3F0C3"
         },
         {
           "ticketDetails": null,
-          "code": "932FD1C19"
+          "code": "300599FF3"
         }
       ]
     },
@@ -1536,43 +1536,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "0DCE772F3"
+          "code": "FE54D8315"
         },
         {
           "ticketDetails": null,
-          "code": "6F06D2B7B"
+          "code": "CC51FB6FB"
         },
         {
           "ticketDetails": null,
-          "code": "41BF291AA"
+          "code": "FCD362129"
         },
         {
           "ticketDetails": null,
-          "code": "7F9C99BBA"
+          "code": "EA8EB699F"
         },
         {
           "ticketDetails": null,
-          "code": "15C22A014"
+          "code": "2F815A887"
         },
         {
           "ticketDetails": null,
-          "code": "09E6E717F"
+          "code": "2D551FC45"
         },
         {
           "ticketDetails": null,
-          "code": "214B65FB4"
+          "code": "6432AE487"
         },
         {
           "ticketDetails": null,
-          "code": "C4D9D5343"
+          "code": "D280CD4F9"
         },
         {
           "ticketDetails": null,
-          "code": "CAA7201B1"
+          "code": "01FC419CF"
         },
         {
           "ticketDetails": null,
-          "code": "D03FA66E4"
+          "code": "3C84EBC3A"
         }
       ]
     },
@@ -1590,43 +1590,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "0DE34814B"
+          "code": "CA30A9F0A"
         },
         {
           "ticketDetails": null,
-          "code": "E721D84EA"
+          "code": "C0FBE8A95"
         },
         {
           "ticketDetails": null,
-          "code": "1D6C970D1"
+          "code": "BAB4211EE"
         },
         {
           "ticketDetails": null,
-          "code": "16D4CFC6B"
+          "code": "2DE81A4F0"
         },
         {
           "ticketDetails": null,
-          "code": "657D0881A"
+          "code": "3AC0B9C28"
         },
         {
           "ticketDetails": null,
-          "code": "693B46476"
+          "code": "308B47F97"
         },
         {
           "ticketDetails": null,
-          "code": "282C35259"
+          "code": "E6C48FF76"
         },
         {
           "ticketDetails": null,
-          "code": "04D03DCB4"
+          "code": "9C44197FF"
         },
         {
           "ticketDetails": null,
-          "code": "380394E52"
+          "code": "AF5D7D115"
         },
         {
           "ticketDetails": null,
-          "code": "94B2DD635"
+          "code": "3F5B11079"
         }
       ]
     },
@@ -1644,43 +1644,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "73C971673"
+          "code": "7D25DA484"
         },
         {
           "ticketDetails": null,
-          "code": "4E53AE63A"
+          "code": "BC4A006DD"
         },
         {
           "ticketDetails": null,
-          "code": "EFC6E41E1"
+          "code": "51B096058"
         },
         {
           "ticketDetails": null,
-          "code": "5A4F7BEF4"
+          "code": "738153A76"
         },
         {
           "ticketDetails": null,
-          "code": "DA2646512"
+          "code": "C52E4908E"
         },
         {
           "ticketDetails": null,
-          "code": "371F6165D"
+          "code": "961139D26"
         },
         {
           "ticketDetails": null,
-          "code": "153CD28D0"
+          "code": "2C8F0051F"
         },
         {
           "ticketDetails": null,
-          "code": "C79EBE0F1"
+          "code": "48BF8BAE5"
         },
         {
           "ticketDetails": null,
-          "code": "F167C875A"
+          "code": "D53D24B94"
         },
         {
           "ticketDetails": null,
-          "code": "C52716760"
+          "code": "CB551B7A3"
         }
       ]
     },
@@ -1698,43 +1698,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "A466F8FBA"
+          "code": "9B5582232"
         },
         {
           "ticketDetails": null,
-          "code": "A1F5F4EFD"
+          "code": "0DCCEB9A1"
         },
         {
           "ticketDetails": null,
-          "code": "156B48FDF"
+          "code": "8F44C7520"
         },
         {
           "ticketDetails": null,
-          "code": "C4408465D"
+          "code": "DD2FE049E"
         },
         {
           "ticketDetails": null,
-          "code": "EE0F9AECC"
+          "code": "3B8BD0636"
         },
         {
           "ticketDetails": null,
-          "code": "4412CA3EA"
+          "code": "BD372FE4B"
         },
         {
           "ticketDetails": null,
-          "code": "B22BA5A08"
+          "code": "5F48911E2"
         },
         {
           "ticketDetails": null,
-          "code": "C1988AB9E"
+          "code": "6824F1F02"
         },
         {
           "ticketDetails": null,
-          "code": "8E184D886"
+          "code": "903803077"
         },
         {
           "ticketDetails": null,
-          "code": "7546FF5DD"
+          "code": "EFC8BD497"
         }
       ]
     },
@@ -1752,43 +1752,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "7F3EAC833"
+          "code": "C643FC824"
         },
         {
           "ticketDetails": null,
-          "code": "419C5485C"
+          "code": "299DD000A"
         },
         {
           "ticketDetails": null,
-          "code": "B4F900004"
+          "code": "2E823A2C9"
         },
         {
           "ticketDetails": null,
-          "code": "ACD413B11"
+          "code": "1253C461E"
         },
         {
           "ticketDetails": null,
-          "code": "073290D9D"
+          "code": "50A13244B"
         },
         {
           "ticketDetails": null,
-          "code": "E788ACA7A"
+          "code": "404BEEB30"
         },
         {
           "ticketDetails": null,
-          "code": "CD42E71E9"
+          "code": "E77232413"
         },
         {
           "ticketDetails": null,
-          "code": "4C800D7DB"
+          "code": "BEBE6C0F8"
         },
         {
           "ticketDetails": null,
-          "code": "EEAFD9F39"
+          "code": "14F9849C2"
         },
         {
           "ticketDetails": null,
-          "code": "C5EF59F6A"
+          "code": "A6C368129"
         }
       ]
     },
@@ -1806,43 +1806,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "07732BF2A"
+          "code": "5524DA66D"
         },
         {
           "ticketDetails": null,
-          "code": "159190C12"
+          "code": "3F62C04F1"
         },
         {
           "ticketDetails": null,
-          "code": "A7708ECCA"
+          "code": "DB17063D4"
         },
         {
           "ticketDetails": null,
-          "code": "0045DD66B"
+          "code": "5B67FD6A4"
         },
         {
           "ticketDetails": null,
-          "code": "8A4DF4715"
+          "code": "DE237735D"
         },
         {
           "ticketDetails": null,
-          "code": "C84700AB2"
+          "code": "B83A44EBD"
         },
         {
           "ticketDetails": null,
-          "code": "D861B9B71"
+          "code": "D64B0459E"
         },
         {
           "ticketDetails": null,
-          "code": "B55FB8FD0"
+          "code": "ED58C54FC"
         },
         {
           "ticketDetails": null,
-          "code": "34972E8E0"
+          "code": "D4E42994B"
         },
         {
           "ticketDetails": null,
-          "code": "69ECB2497"
+          "code": "47A849C56"
         }
       ]
     },
@@ -1860,43 +1860,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "534F27613"
+          "code": "36BACEAD6"
         },
         {
           "ticketDetails": null,
-          "code": "39C702D7E"
+          "code": "ABD274A37"
         },
         {
           "ticketDetails": null,
-          "code": "C14CF1031"
+          "code": "BE9576E99"
         },
         {
           "ticketDetails": null,
-          "code": "AA68C05F6"
+          "code": "4214C847C"
         },
         {
           "ticketDetails": null,
-          "code": "A6D36596E"
+          "code": "2CF5D0EED"
         },
         {
           "ticketDetails": null,
-          "code": "9D5BAB7C1"
+          "code": "A591115FF"
         },
         {
           "ticketDetails": null,
-          "code": "424752DAE"
+          "code": "8FE7AF24B"
         },
         {
           "ticketDetails": null,
-          "code": "548F40949"
+          "code": "029B3BBCF"
         },
         {
           "ticketDetails": null,
-          "code": "A4C149EF7"
+          "code": "AEBA9EEEC"
         },
         {
           "ticketDetails": null,
-          "code": "582289614"
+          "code": "BACB7284C"
         }
       ]
     },
@@ -1914,50 +1914,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "6F2846F60"
+          "code": "B32B4FE3B"
         },
         {
           "ticketDetails": null,
-          "code": "C2A346794"
+          "code": "08491DDFE"
         },
         {
           "ticketDetails": null,
-          "code": "78E7E9495"
+          "code": "AA97E8101"
         },
         {
           "ticketDetails": null,
-          "code": "2F0F09966"
+          "code": "049EC9CF9"
         },
         {
           "ticketDetails": null,
-          "code": "F141365C3"
+          "code": "8EE4CDD14"
         },
         {
           "ticketDetails": null,
-          "code": "E333861E5"
+          "code": "E80449DD9"
         },
         {
           "ticketDetails": null,
-          "code": "A374E597C"
+          "code": "43BF6FB28"
         },
         {
           "ticketDetails": null,
-          "code": "4978EAEA7"
+          "code": "628DB6169"
         },
         {
           "ticketDetails": null,
-          "code": "6D400C5E4"
+          "code": "F4C16976F"
         },
         {
           "ticketDetails": null,
-          "code": "AF3C63992"
+          "code": "060558849"
         }
       ]
     },
     {
       "name": "SPIN_PREMIA_POINTS_10",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 10 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 10 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
       "prizeDetails": "10",
       "state": "Nationwide",
@@ -1968,50 +1968,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "CFFB4B98F"
+          "code": "CD549098C"
         },
         {
           "ticketDetails": null,
-          "code": "60220D87B"
+          "code": "3BE7CE18C"
         },
         {
           "ticketDetails": null,
-          "code": "6F75E22E7"
+          "code": "B69B81454"
         },
         {
           "ticketDetails": null,
-          "code": "24F7A907D"
+          "code": "88057FF99"
         },
         {
           "ticketDetails": null,
-          "code": "458137564"
+          "code": "F9E435361"
         },
         {
           "ticketDetails": null,
-          "code": "25646F6CF"
+          "code": "60AB1619E"
         },
         {
           "ticketDetails": null,
-          "code": "C3FA70301"
+          "code": "E02F70CD6"
         },
         {
           "ticketDetails": null,
-          "code": "9F5D2B3FB"
+          "code": "006F2D154"
         },
         {
           "ticketDetails": null,
-          "code": "CDD2A1F36"
+          "code": "08A338B39"
         },
         {
           "ticketDetails": null,
-          "code": "EF86637C4"
+          "code": "DB9C15A35"
         }
       ]
     },
     {
       "name": "SPIN_PREMIA_POINTS_40",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 40 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 40 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
       "prizeDetails": "40",
       "state": "Nationwide",
@@ -2022,50 +2022,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "E8A4B8782"
+          "code": "B3A9D75A3"
         },
         {
           "ticketDetails": null,
-          "code": "5071E3927"
+          "code": "1B637E857"
         },
         {
           "ticketDetails": null,
-          "code": "2A828B9DC"
+          "code": "C403ECC7A"
         },
         {
           "ticketDetails": null,
-          "code": "361DA5BE1"
+          "code": "6C07D853D"
         },
         {
           "ticketDetails": null,
-          "code": "F6B91276F"
+          "code": "2C9B6A7CE"
         },
         {
           "ticketDetails": null,
-          "code": "26E48A12A"
+          "code": "49EE5DDB3"
         },
         {
           "ticketDetails": null,
-          "code": "9B4B38467"
+          "code": "AAB7EBF54"
         },
         {
           "ticketDetails": null,
-          "code": "6F01F3802"
+          "code": "13836CB58"
         },
         {
           "ticketDetails": null,
-          "code": "2D744B7D5"
+          "code": "3365108A9"
         },
         {
           "ticketDetails": null,
-          "code": "B6FCD485B"
+          "code": "233902903"
         }
       ]
     },
     {
       "name": "SPIN_PREMIA_POINTS_50",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 50 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 50 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
       "prizeDetails": "50",
       "state": "Nationwide",
@@ -2076,50 +2076,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "65E8157CB"
+          "code": "C39F9CD7D"
         },
         {
           "ticketDetails": null,
-          "code": "FB8E36730"
+          "code": "2D4B54551"
         },
         {
           "ticketDetails": null,
-          "code": "53D0FAC49"
+          "code": "23F8839D9"
         },
         {
           "ticketDetails": null,
-          "code": "A16C7788B"
+          "code": "6E1E2F7BF"
         },
         {
           "ticketDetails": null,
-          "code": "2E7E70428"
+          "code": "1D6848A2B"
         },
         {
           "ticketDetails": null,
-          "code": "37E528455"
+          "code": "E26887D9E"
         },
         {
           "ticketDetails": null,
-          "code": "E6B0A4B6B"
+          "code": "9ABD3360E"
         },
         {
           "ticketDetails": null,
-          "code": "F943F3A95"
+          "code": "90EFC8F72"
         },
         {
           "ticketDetails": null,
-          "code": "1183F287F"
+          "code": "FF032AAE1"
         },
         {
           "ticketDetails": null,
-          "code": "A6CC6D6AF"
+          "code": "854643886"
         }
       ]
     },
     {
       "name": "SPIN_PREMIA_POINTS_100",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 100 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 100 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
       "prizeDetails": "100",
       "state": "Nationwide",
@@ -2130,50 +2130,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "B26E442AE"
+          "code": "B1E2B59A9"
         },
         {
           "ticketDetails": null,
-          "code": "825EC890E"
+          "code": "9AADFFD57"
         },
         {
           "ticketDetails": null,
-          "code": "3DAB6DBF0"
+          "code": "FF1F9B430"
         },
         {
           "ticketDetails": null,
-          "code": "E20F2027E"
+          "code": "379288528"
         },
         {
           "ticketDetails": null,
-          "code": "D70D45B87"
+          "code": "6053C5B6B"
         },
         {
           "ticketDetails": null,
-          "code": "9B495EE3D"
+          "code": "3EC4EDBEC"
         },
         {
           "ticketDetails": null,
-          "code": "5C1309FB6"
+          "code": "1A30B7D9E"
         },
         {
           "ticketDetails": null,
-          "code": "53AD0516F"
+          "code": "43F0B3EFB"
         },
         {
           "ticketDetails": null,
-          "code": "B9E40041B"
+          "code": "2E2CA219F"
         },
         {
           "ticketDetails": null,
-          "code": "977749614"
+          "code": "874CDDE6F"
         }
       ]
     },
     {
       "name": "SPIN_PREMIA_POINTS_500",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 500 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 500 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
       "prizeDetails": "500",
       "state": "Nationwide",
@@ -2184,50 +2184,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "3DB51B68E"
+          "code": "64AA58115"
         },
         {
           "ticketDetails": null,
-          "code": "D14348130"
+          "code": "C18C156A7"
         },
         {
           "ticketDetails": null,
-          "code": "91C418112"
+          "code": "9411B1EFA"
         },
         {
           "ticketDetails": null,
-          "code": "F85F99111"
+          "code": "C88B719C1"
         },
         {
           "ticketDetails": null,
-          "code": "3BEAE5797"
+          "code": "67972B573"
         },
         {
           "ticketDetails": null,
-          "code": "B59AE18E2"
+          "code": "84AAB5F06"
         },
         {
           "ticketDetails": null,
-          "code": "64A9509B0"
+          "code": "2B5615914"
         },
         {
           "ticketDetails": null,
-          "code": "9D46315F2"
+          "code": "354A5E6CC"
         },
         {
           "ticketDetails": null,
-          "code": "226E07C08"
+          "code": "3888F1AE8"
         },
         {
           "ticketDetails": null,
-          "code": "8B5A73F3E"
+          "code": "38DDF6115"
         }
       ]
     },
     {
       "name": "SPIN_PREMIA_POINTS_1000",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 1,000 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 1,000 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
       "prizeDetails": "1,000",
       "state": "Nationwide",
@@ -2238,50 +2238,50 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "F7D6507D8"
+          "code": "BA6DF90E9"
         },
         {
           "ticketDetails": null,
-          "code": "E1AF971A7"
+          "code": "A6F4DEF97"
         },
         {
           "ticketDetails": null,
-          "code": "1807E61E7"
+          "code": "DB6AC7EF5"
         },
         {
           "ticketDetails": null,
-          "code": "A2C44165D"
+          "code": "6BE9CA11E"
         },
         {
           "ticketDetails": null,
-          "code": "7D2BAF6DF"
+          "code": "AFF691659"
         },
         {
           "ticketDetails": null,
-          "code": "57AFC9A69"
+          "code": "819932643"
         },
         {
           "ticketDetails": null,
-          "code": "134C0A220"
+          "code": "0CF093B8E"
         },
         {
           "ticketDetails": null,
-          "code": "F5334B9FA"
+          "code": "07717A8AD"
         },
         {
           "ticketDetails": null,
-          "code": "80ECDDEDD"
+          "code": "05846BEF3"
         },
         {
           "ticketDetails": null,
-          "code": "70AB18993"
+          "code": "83B3519EE"
         }
       ]
     },
     {
       "name": "SPIN_PREMIA_POINTS_2000",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 2,000 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "fullDescription": "Ganaste 2,000 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
       "sponsor": "SPIN_PREMIA",
       "prizeDetails": "2,000",
       "state": "Nationwide",
@@ -2292,43 +2292,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "0927B5FDF"
+          "code": "863603233"
         },
         {
           "ticketDetails": null,
-          "code": "2C59384A5"
+          "code": "D6E1B9256"
         },
         {
           "ticketDetails": null,
-          "code": "1EEEC6944"
+          "code": "14AB77C84"
         },
         {
           "ticketDetails": null,
-          "code": "407825755"
+          "code": "E8158BC9C"
         },
         {
           "ticketDetails": null,
-          "code": "04256B9C7"
+          "code": "511438307"
         },
         {
           "ticketDetails": null,
-          "code": "E216160BC"
+          "code": "89AF8B24B"
         },
         {
           "ticketDetails": null,
-          "code": "ABF23E412"
+          "code": "9D548287D"
         },
         {
           "ticketDetails": null,
-          "code": "5056DAE97"
+          "code": "257BD9AE2"
         },
         {
           "ticketDetails": null,
-          "code": "3DDE8C86C"
+          "code": "05BCF5295"
         },
         {
           "ticketDetails": null,
-          "code": "773CACB61"
+          "code": "0827D7C3E"
         }
       ]
     },
@@ -2336,7 +2336,7 @@
       "name": "SOL_CLAMATO_EMPTY_RULE",
       "company": "EMPTY_RULE",
       "fullDescription": "Sin premio",
-      "sponsor": "TECATE",
+      "sponsor": "SOL_CLAMATO",
       "prizeDetails": "Sin premio",
       "state": "Nationwide",
       "prizeItem": "",
@@ -2346,51 +2346,51 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "822E999BA"
+          "code": "2928F637F"
         },
         {
           "ticketDetails": null,
-          "code": "79220FF3D"
+          "code": "E1D4BC399"
         },
         {
           "ticketDetails": null,
-          "code": "0A73D51DC"
+          "code": "D258F9DDF"
         },
         {
           "ticketDetails": null,
-          "code": "793DA7849"
+          "code": "CB1DED894"
         },
         {
           "ticketDetails": null,
-          "code": "DBA4BCAEA"
+          "code": "A350194CE"
         },
         {
           "ticketDetails": null,
-          "code": "FE7DC2402"
+          "code": "E441E0767"
         },
         {
           "ticketDetails": null,
-          "code": "A4BCDE3A5"
+          "code": "2A9F307A2"
         },
         {
           "ticketDetails": null,
-          "code": "231360F9D"
+          "code": "102B2967A"
         },
         {
           "ticketDetails": null,
-          "code": "3EF3C1597"
+          "code": "A9CB3EE2B"
         },
         {
           "ticketDetails": null,
-          "code": "D1189BA2A"
+          "code": "63DA66AB1"
         }
       ]
     },
     {
       "name": "SOL_CLAMATO_POINTS_20",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 20 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
-      "sponsor": "TECATE",
+      "fullDescription": "Ganaste 20 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SOL_CLAMATO",
       "prizeDetails": "20",
       "state": "Nationwide",
       "prizeItem": "20 puntos Spin Premia",
@@ -2400,51 +2400,51 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "EA74E02CC"
+          "code": "34ADAF45D"
         },
         {
           "ticketDetails": null,
-          "code": "29B8F73B8"
+          "code": "57D033A54"
         },
         {
           "ticketDetails": null,
-          "code": "0CB026957"
+          "code": "78CED5725"
         },
         {
           "ticketDetails": null,
-          "code": "2279812D9"
+          "code": "89D84A359"
         },
         {
           "ticketDetails": null,
-          "code": "DFF44B1C0"
+          "code": "1BCE01C85"
         },
         {
           "ticketDetails": null,
-          "code": "D79CA53D6"
+          "code": "38B0C6009"
         },
         {
           "ticketDetails": null,
-          "code": "8364627BB"
+          "code": "322F9EB37"
         },
         {
           "ticketDetails": null,
-          "code": "D56AB9021"
+          "code": "C4A622FA8"
         },
         {
           "ticketDetails": null,
-          "code": "F8E467D80"
+          "code": "89610D140"
         },
         {
           "ticketDetails": null,
-          "code": "7683854C7"
+          "code": "E104222EB"
         }
       ]
     },
     {
       "name": "SOL_CLAMATO_POINTS_200",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 200 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
-      "sponsor": "TECATE",
+      "fullDescription": "Ganaste 200 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SOL_CLAMATO",
       "prizeDetails": "200",
       "state": "Nationwide",
       "prizeItem": "200 puntos Spin Premia",
@@ -2454,51 +2454,51 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "55AA3E4EB"
+          "code": "11E1225BA"
         },
         {
           "ticketDetails": null,
-          "code": "68B187071"
+          "code": "E0520C69C"
         },
         {
           "ticketDetails": null,
-          "code": "73055F1D0"
+          "code": "76112B8B3"
         },
         {
           "ticketDetails": null,
-          "code": "E056A848B"
+          "code": "D08A39132"
         },
         {
           "ticketDetails": null,
-          "code": "C02BC1984"
+          "code": "8BAC239CF"
         },
         {
           "ticketDetails": null,
-          "code": "B629366FF"
+          "code": "CAA39931E"
         },
         {
           "ticketDetails": null,
-          "code": "F1228A896"
+          "code": "6EE5F2E79"
         },
         {
           "ticketDetails": null,
-          "code": "8DA2120F3"
+          "code": "9B4D92562"
         },
         {
           "ticketDetails": null,
-          "code": "D10EEC5C6"
+          "code": "C72060F04"
         },
         {
           "ticketDetails": null,
-          "code": "058867778"
+          "code": "F7DE87487"
         }
       ]
     },
     {
       "name": "SOL_CLAMATO_POINTS_3000",
       "company": "SPIN_PREMIA_POINTS",
-      "fullDescription": "Has ganado 3,000 puntos Spin Premia. Verás tus puntos reflejados en tu cuenta dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
-      "sponsor": "TECATE",
+      "fullDescription": "Ganaste 3,000 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SOL_CLAMATO",
       "prizeDetails": "3,000",
       "state": "Nationwide",
       "prizeItem": "3,000 puntos Spin Premia",
@@ -2508,43 +2508,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "96B7B9A56"
+          "code": "07B43615C"
         },
         {
           "ticketDetails": null,
-          "code": "2EC4E8EC8"
+          "code": "C60E0E301"
         },
         {
           "ticketDetails": null,
-          "code": "B83B9AD0E"
+          "code": "77F54A2C3"
         },
         {
           "ticketDetails": null,
-          "code": "1F4959BF1"
+          "code": "EC4C7F142"
         },
         {
           "ticketDetails": null,
-          "code": "6BBF52B95"
+          "code": "00ED2401C"
         },
         {
           "ticketDetails": null,
-          "code": "6D079BEC6"
+          "code": "ED53AF504"
         },
         {
           "ticketDetails": null,
-          "code": "E4BCC9DA9"
+          "code": "6FDE28657"
         },
         {
           "ticketDetails": null,
-          "code": "A278E5D92"
+          "code": "75E710353"
         },
         {
           "ticketDetails": null,
-          "code": "B72F6780B"
+          "code": "55FB042BB"
         },
         {
           "ticketDetails": null,
-          "code": "10A590C86"
+          "code": "BA2BA3E17"
         }
       ]
     },
@@ -2552,7 +2552,7 @@
       "name": "OXXO_COUPON_SOL_CLAMATO_2X1_473ML",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado un 2x1 en Sol Clamato de 473ml.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
-      "sponsor": "TECATE",
+      "sponsor": "SOL_CLAMATO",
       "prizeDetails": "Producto 2x1",
       "state": "Nationwide",
       "prizeItem": "Producto 2x1",
@@ -2562,43 +2562,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "8DA78CFD9"
+          "code": "223BB476C"
         },
         {
           "ticketDetails": null,
-          "code": "D6AC58579"
+          "code": "DD5F44499"
         },
         {
           "ticketDetails": null,
-          "code": "4784645FC"
+          "code": "8456CCB48"
         },
         {
           "ticketDetails": null,
-          "code": "AA70D442E"
+          "code": "66779A18E"
         },
         {
           "ticketDetails": null,
-          "code": "2E4811BA5"
+          "code": "097475657"
         },
         {
           "ticketDetails": null,
-          "code": "5DF28C338"
+          "code": "E02B6BD58"
         },
         {
           "ticketDetails": null,
-          "code": "1D6EC48BD"
+          "code": "B7695F0F3"
         },
         {
           "ticketDetails": null,
-          "code": "00B4BED3B"
+          "code": "CC00A4A04"
         },
         {
           "ticketDetails": null,
-          "code": "84E368362"
+          "code": "0A098AE34"
         },
         {
           "ticketDetails": null,
-          "code": "14718829E"
+          "code": "05BCEB2A5"
         }
       ]
     },
@@ -2606,7 +2606,7 @@
       "name": "OXXO_COUPON_SOL_CLAMATO_3X2_473ML",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado un 3x2 en Sol Clamato de 473ml.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
-      "sponsor": "TECATE",
+      "sponsor": "SOL_CLAMATO",
       "prizeDetails": "Producto 3x2",
       "state": "Nationwide",
       "prizeItem": "Producto 3x2",
@@ -2616,43 +2616,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "CBE358107"
+          "code": "3C1641417"
         },
         {
           "ticketDetails": null,
-          "code": "A5646C070"
+          "code": "3206DB545"
         },
         {
           "ticketDetails": null,
-          "code": "905F59267"
+          "code": "DC1DA6BFC"
         },
         {
           "ticketDetails": null,
-          "code": "1F6EFA94D"
+          "code": "F28C99B2A"
         },
         {
           "ticketDetails": null,
-          "code": "B64E93DF4"
+          "code": "464E38BEA"
         },
         {
           "ticketDetails": null,
-          "code": "54F5FD166"
+          "code": "FBD4CADF9"
         },
         {
           "ticketDetails": null,
-          "code": "37F87E27D"
+          "code": "A08BF9101"
         },
         {
           "ticketDetails": null,
-          "code": "070D8AE86"
+          "code": "03074CF68"
         },
         {
           "ticketDetails": null,
-          "code": "2C72AC0E5"
+          "code": "304221A16"
         },
         {
           "ticketDetails": null,
-          "code": "6C20720BC"
+          "code": "D7306DD55"
         }
       ]
     },
@@ -2660,7 +2660,7 @@
       "name": "OXXO_COUPON_SOL_CLAMATO_4X3_473ML",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado un 4x3 en Sol Clamato de 473ml.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
-      "sponsor": "TECATE",
+      "sponsor": "SOL_CLAMATO",
       "prizeDetails": "Producto 4x3",
       "state": "Nationwide",
       "prizeItem": "Producto 4x3",
@@ -2670,43 +2670,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "BB84F9250"
+          "code": "6AAB8EC5A"
         },
         {
           "ticketDetails": null,
-          "code": "73212F8D1"
+          "code": "52018E4A9"
         },
         {
           "ticketDetails": null,
-          "code": "0A9E1E62E"
+          "code": "3AC4B80EF"
         },
         {
           "ticketDetails": null,
-          "code": "217A16FBA"
+          "code": "AAD76CD6C"
         },
         {
           "ticketDetails": null,
-          "code": "BD9D2C5BE"
+          "code": "318D900F2"
         },
         {
           "ticketDetails": null,
-          "code": "6F0C89E64"
+          "code": "ED0E867ED"
         },
         {
           "ticketDetails": null,
-          "code": "49697A286"
+          "code": "0744F60FA"
         },
         {
           "ticketDetails": null,
-          "code": "53EBD74B2"
+          "code": "AE25B2122"
         },
         {
           "ticketDetails": null,
-          "code": "71AC7AF8B"
+          "code": "92FB40C3C"
         },
         {
           "ticketDetails": null,
-          "code": "BC0E07CE4"
+          "code": "4487531BF"
         }
       ]
     },
@@ -2714,7 +2714,7 @@
       "name": "OXXO_COUPON_SOL_CLAMATO_PHYSICAL_GIFT_AIRBNB_DIGITAL_WALLET_2500_MXN",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades!\nHas ganado una tarjeta de regalo de Airbnb con un valor de $2,500 MXN.\n¡Prepárate para tu próxima aventura!\nPara canjear tu tarjeta, solo sigue estos sencillos pasos\n\n1. Accede a tu cuenta de Airbnb:\nInicia sesión desde airbnb.mx o en la app móvil.\n2. Ve a la sección de \"Pagos y créditos\"\nDentro de tu perfil, selecciona la opción \"Pagos y créditos\" o \"Créditos y cupones\".\n3. Canjea la tarjeta de regalo:\nIngresa el código que te compartimos y sigue las instrucciones en pantalla.\n\n¡Listo! El saldo se aplicará automáticamente a tu próxima reserva.\nGracias por participar y ¡felices viajes!",
-      "sponsor": "TECATE",
+      "sponsor": "SOL_CLAMATO",
       "prizeDetails": "Monedero electrónico Airbnb",
       "state": "Nationwide",
       "prizeItem": "Monedero electrónico Airbnb",
@@ -2725,43 +2725,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "9F3F0D979"
+          "code": "C5A3A6944"
         },
         {
           "ticketDetails": null,
-          "code": "7120D3C13"
+          "code": "14A4B15E3"
         },
         {
           "ticketDetails": null,
-          "code": "44EA12736"
+          "code": "44D9CC1F7"
         },
         {
           "ticketDetails": null,
-          "code": "EF3B234E2"
+          "code": "A875BAA73"
         },
         {
           "ticketDetails": null,
-          "code": "874C0DF1D"
+          "code": "F04973F93"
         },
         {
           "ticketDetails": null,
-          "code": "7EF1FDDF4"
+          "code": "FFCD2F455"
         },
         {
           "ticketDetails": null,
-          "code": "78F61EAD7"
+          "code": "AB0FAF479"
         },
         {
           "ticketDetails": null,
-          "code": "BFF9C5935"
+          "code": "CE425CB86"
         },
         {
           "ticketDetails": null,
-          "code": "0C3F5BF69"
+          "code": "9D2561A7E"
         },
         {
           "ticketDetails": null,
-          "code": "DDF60E5C7"
+          "code": "ECBC25AF8"
         }
       ]
     },
@@ -2769,7 +2769,7 @@
       "name": "OXXO_COUPON_SOL_CLAMATO_PHYSICAL_GIFT_AIRBNB_DIGITAL_WALLET_5000_MXN",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades!\nHas ganado una tarjeta de regalo de Airbnb con un valor de $5,000 MXN.\n¡Prepárate para tu próxima aventura!\nPara canjear tu tarjeta, solo sigue estos sencillos pasos\n\n1. Accede a tu cuenta de Airbnb:\nInicia sesión desde airbnb.mx o en la app móvil.\n2. Ve a la sección de \"Pagos y créditos\"\nDentro de tu perfil, selecciona la opción \"Pagos y créditos\" o \"Créditos y cupones\".\n3. Canjea la tarjeta de regalo:\nIngresa el código que te compartimos y sigue las instrucciones en pantalla.\n\n¡Listo! El saldo se aplicará automáticamente a tu próxima reserva.\nGracias por participar y ¡felices viajes!",
-      "sponsor": "TECATE",
+      "sponsor": "SOL_CLAMATO",
       "prizeDetails": "Monedero electrónico Airbnb",
       "state": "Nationwide",
       "prizeItem": "Monedero electrónico Airbnb",
@@ -2780,43 +2780,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "5CAE1B486"
+          "code": "25764B90F"
         },
         {
           "ticketDetails": null,
-          "code": "3A3BEBA49"
+          "code": "09C6DA4AA"
         },
         {
           "ticketDetails": null,
-          "code": "74109E902"
+          "code": "A65E8B11A"
         },
         {
           "ticketDetails": null,
-          "code": "7BA743D6D"
+          "code": "ED5F339E1"
         },
         {
           "ticketDetails": null,
-          "code": "B59C420F1"
+          "code": "FFD70D1F4"
         },
         {
           "ticketDetails": null,
-          "code": "558A22609"
+          "code": "3AF5E0206"
         },
         {
           "ticketDetails": null,
-          "code": "7D7D4B9E0"
+          "code": "8CE93F931"
         },
         {
           "ticketDetails": null,
-          "code": "077AF350F"
+          "code": "BF868FF32"
         },
         {
           "ticketDetails": null,
-          "code": "8018680FA"
+          "code": "C1EA1151B"
         },
         {
           "ticketDetails": null,
-          "code": "255DCD286"
+          "code": "B739EA1B5"
         }
       ]
     },
@@ -2824,7 +2824,7 @@
       "name": "OXXO_CEL_EMPTY_RULE",
       "company": "EMPTY_RULE",
       "fullDescription": "Sin premio",
-      "sponsor": "OXXO",
+      "sponsor": "OXXO_CEL",
       "prizeDetails": "Sin premio",
       "state": "Nationwide",
       "prizeItem": "",
@@ -2834,43 +2834,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "1913A75E0"
+          "code": "125A72B5F"
         },
         {
           "ticketDetails": null,
-          "code": "D9C937140"
+          "code": "71DD146F0"
         },
         {
           "ticketDetails": null,
-          "code": "20CFD7916"
+          "code": "B2C008CB7"
         },
         {
           "ticketDetails": null,
-          "code": "B337FA15F"
+          "code": "34621449A"
         },
         {
           "ticketDetails": null,
-          "code": "F8AB575D8"
+          "code": "F5509C337"
         },
         {
           "ticketDetails": null,
-          "code": "6C92DACCB"
+          "code": "03A7C98B4"
         },
         {
           "ticketDetails": null,
-          "code": "EDD05CBA2"
+          "code": "E41CF53F0"
         },
         {
           "ticketDetails": null,
-          "code": "9DD35348F"
+          "code": "90E8DD891"
         },
         {
           "ticketDetails": null,
-          "code": "649996DB7"
+          "code": "C5F67809A"
         },
         {
           "ticketDetails": null,
-          "code": "05FA81640"
+          "code": "5D2A1EFEA"
         }
       ]
     },
@@ -2878,53 +2878,53 @@
       "name": "OXXO_COUPON_OXXO_CEL_FREE_BIOLEVE_500ML",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 Bioleve 500 ml. Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
-      "sponsor": "OXXO",
-      "prizeDetails": "Producto Gratis",
+      "sponsor": "OXXO_CEL",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "CBF1CD79B"
+          "code": "BBC1CFF1D"
         },
         {
           "ticketDetails": null,
-          "code": "5BC389FE6"
+          "code": "E74817A4B"
         },
         {
           "ticketDetails": null,
-          "code": "E9E0319D1"
+          "code": "64BA81A37"
         },
         {
           "ticketDetails": null,
-          "code": "C227C1D3A"
+          "code": "B0D2710C4"
         },
         {
           "ticketDetails": null,
-          "code": "930DC87D1"
+          "code": "0042686F9"
         },
         {
           "ticketDetails": null,
-          "code": "FD48E9F62"
+          "code": "7750597F8"
         },
         {
           "ticketDetails": null,
-          "code": "EBFBAA0D0"
+          "code": "8A089F9AB"
         },
         {
           "ticketDetails": null,
-          "code": "893857264"
+          "code": "7F1CDAD9A"
         },
         {
           "ticketDetails": null,
-          "code": "1874A972C"
+          "code": "798BC44FC"
         },
         {
           "ticketDetails": null,
-          "code": "355C780C9"
+          "code": "D159FA8ED"
         }
       ]
     },
@@ -2932,53 +2932,53 @@
       "name": "OXXO_COUPON_OXXO_CEL_FREE_COLD_ANDATTI",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 Café andatti capuchino vainilla frío grande (16oz). Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
-      "sponsor": "OXXO",
-      "prizeDetails": "Producto Gratis",
+      "sponsor": "OXXO_CEL",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "6BE36300F"
+          "code": "C27212407"
         },
         {
           "ticketDetails": null,
-          "code": "1B78938CC"
+          "code": "A07565E42"
         },
         {
           "ticketDetails": null,
-          "code": "37F28FEAD"
+          "code": "334A87A05"
         },
         {
           "ticketDetails": null,
-          "code": "E4A9F8C5D"
+          "code": "02499925D"
         },
         {
           "ticketDetails": null,
-          "code": "1F4E9E82F"
+          "code": "BAEF92AD4"
         },
         {
           "ticketDetails": null,
-          "code": "B7D728C53"
+          "code": "ADB10AF9A"
         },
         {
           "ticketDetails": null,
-          "code": "8DEBECBA3"
+          "code": "985C485BE"
         },
         {
           "ticketDetails": null,
-          "code": "6B30717F3"
+          "code": "DD75C335A"
         },
         {
           "ticketDetails": null,
-          "code": "6C2D1A864"
+          "code": "8F39B5948"
         },
         {
           "ticketDetails": null,
-          "code": "8B1D02EAC"
+          "code": "A2E15543F"
         }
       ]
     },
@@ -2986,53 +2986,53 @@
       "name": "OXXO_COUPON_OXXO_CEL_FREE_HOT_ANDATTI",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! 1 Café andatti americano caliente grande (16oz). Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
-      "sponsor": "OXXO",
-      "prizeDetails": "Producto Gratis",
+      "sponsor": "OXXO_CEL",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "821F8F928"
+          "code": "C6B34EC24"
         },
         {
           "ticketDetails": null,
-          "code": "51A5909A9"
+          "code": "777911C90"
         },
         {
           "ticketDetails": null,
-          "code": "4BB2CA4A2"
+          "code": "CC4F33DBB"
         },
         {
           "ticketDetails": null,
-          "code": "4E569970B"
+          "code": "AB53C9419"
         },
         {
           "ticketDetails": null,
-          "code": "831003996"
+          "code": "7AFDECD6A"
         },
         {
           "ticketDetails": null,
-          "code": "1ABF9FB39"
+          "code": "D5EBBC98F"
         },
         {
           "ticketDetails": null,
-          "code": "843F303DF"
+          "code": "409107EE0"
         },
         {
           "ticketDetails": null,
-          "code": "AE4FFC1D9"
+          "code": "24DBB63CE"
         },
         {
           "ticketDetails": null,
-          "code": "A0B2BBE29"
+          "code": "29471667F"
         },
         {
           "ticketDetails": null,
-          "code": "3C6524125"
+          "code": "B848F4BE8"
         }
       ]
     },
@@ -3040,53 +3040,53 @@
       "name": "OXXO_COUPON_OXXO_CEL_FREE_CACAHUATES_BITZ",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 paquete de Cacahuate japones bitz natural 108gr (7502294222265). Canjea este premio en cualquier tienda OXXO.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
-      "sponsor": "OXXO",
-      "prizeDetails": "Producto Gratis",
+      "sponsor": "OXXO_CEL",
+      "prizeDetails": "Producto de regalo",
       "state": "Nationwide",
-      "prizeItem": "Producto Gratis",
+      "prizeItem": "Producto de regalo",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "F2819818C"
+          "code": "44C6CA16A"
         },
         {
           "ticketDetails": null,
-          "code": "485692A3A"
+          "code": "D93CCBFC6"
         },
         {
           "ticketDetails": null,
-          "code": "66179ECDD"
+          "code": "EF73A5C01"
         },
         {
           "ticketDetails": null,
-          "code": "9DB0619B7"
+          "code": "C976A08A1"
         },
         {
           "ticketDetails": null,
-          "code": "14C73BEE0"
+          "code": "D7110D027"
         },
         {
           "ticketDetails": null,
-          "code": "24A2CC6B3"
+          "code": "1B3752D24"
         },
         {
           "ticketDetails": null,
-          "code": "0409A9F0D"
+          "code": "683635DBC"
         },
         {
           "ticketDetails": null,
-          "code": "E19A54A54"
+          "code": "43593CC59"
         },
         {
           "ticketDetails": null,
-          "code": "EC7D19B22"
+          "code": "18FFF47D3"
         },
         {
           "ticketDetails": null,
-          "code": "9D24F6154"
+          "code": "A4B95712A"
         }
       ]
     },
@@ -3094,7 +3094,7 @@
       "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_15_SMART_WATCH",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado un 15% de descuento en un Smart Watch Senwa modelo SG1.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
-      "sponsor": "OXXO",
+      "sponsor": "OXXO_CEL",
       "prizeDetails": "Descuento de 15%",
       "state": "Nationwide",
       "prizeItem": "Descuento de 15%",
@@ -3104,43 +3104,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "FFBEB9425"
+          "code": "18ED2FC5F"
         },
         {
           "ticketDetails": null,
-          "code": "09BA083AD"
+          "code": "D9E4E5A79"
         },
         {
           "ticketDetails": null,
-          "code": "6795DC8FB"
+          "code": "01380DA32"
         },
         {
           "ticketDetails": null,
-          "code": "E37004429"
+          "code": "6B6F8FA67"
         },
         {
           "ticketDetails": null,
-          "code": "6C2E9CF7B"
+          "code": "8F5C2322C"
         },
         {
           "ticketDetails": null,
-          "code": "9C7052A09"
+          "code": "665CCEB59"
         },
         {
           "ticketDetails": null,
-          "code": "1BECB8288"
+          "code": "E658E537A"
         },
         {
           "ticketDetails": null,
-          "code": "FB3F7CEF1"
+          "code": "68C2D1F85"
         },
         {
           "ticketDetails": null,
-          "code": "8BCAEF9BF"
+          "code": "864FE7307"
         },
         {
           "ticketDetails": null,
-          "code": "BE8238BD4"
+          "code": "8DF0A67A7"
         }
       ]
     },
@@ -3148,7 +3148,7 @@
       "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_30_MAXON_MX50_PHONE",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en un teléfono Maxon modelo Mx50.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
-      "sponsor": "OXXO",
+      "sponsor": "OXXO_CEL",
       "prizeDetails": "Descuento de 30%",
       "state": "Nationwide",
       "prizeItem": "Descuento de 30%",
@@ -3158,43 +3158,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "7CBFE5FDD"
+          "code": "E046F58D9"
         },
         {
           "ticketDetails": null,
-          "code": "B21A03C18"
+          "code": "2F2A5FA12"
         },
         {
           "ticketDetails": null,
-          "code": "08918B317"
+          "code": "D8E8424EB"
         },
         {
           "ticketDetails": null,
-          "code": "954238BEF"
+          "code": "FB645FF48"
         },
         {
           "ticketDetails": null,
-          "code": "54DCD478E"
+          "code": "2136E124D"
         },
         {
           "ticketDetails": null,
-          "code": "772F8073F"
+          "code": "FE26D7FFB"
         },
         {
           "ticketDetails": null,
-          "code": "212CACEFB"
+          "code": "631ADC60A"
         },
         {
           "ticketDetails": null,
-          "code": "EBA5AD34E"
+          "code": "CB62AA09A"
         },
         {
           "ticketDetails": null,
-          "code": "B8806A237"
+          "code": "46BF03DF3"
         },
         {
           "ticketDetails": null,
-          "code": "71D4C0C7E"
+          "code": "EC0DBE3E1"
         }
       ]
     },
@@ -3202,7 +3202,7 @@
       "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_30_MAXON_MX70_PHONE",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado un 30% de descuento en un teléfono Maxon modelo Mx70.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
-      "sponsor": "OXXO",
+      "sponsor": "OXXO_CEL",
       "prizeDetails": "Descuento de 30%",
       "state": "Nationwide",
       "prizeItem": "Descuento de 30%",
@@ -3212,43 +3212,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "DA2CFA9DE"
+          "code": "BFDA0110C"
         },
         {
           "ticketDetails": null,
-          "code": "6A9C974FD"
+          "code": "78B413506"
         },
         {
           "ticketDetails": null,
-          "code": "6E6FFC6C6"
+          "code": "1BCDC2F27"
         },
         {
           "ticketDetails": null,
-          "code": "0BAD7BE75"
+          "code": "6ED89B16F"
         },
         {
           "ticketDetails": null,
-          "code": "96B1329D1"
+          "code": "07B109A89"
         },
         {
           "ticketDetails": null,
-          "code": "D16CFDD2C"
+          "code": "6EFC5EC40"
         },
         {
           "ticketDetails": null,
-          "code": "CCC0EEC67"
+          "code": "C3442785D"
         },
         {
           "ticketDetails": null,
-          "code": "312723733"
+          "code": "1EE2787E0"
         },
         {
           "ticketDetails": null,
-          "code": "BA3D72FE0"
+          "code": "04820AF1D"
         },
         {
           "ticketDetails": null,
-          "code": "5F868697D"
+          "code": "27574F492"
         }
       ]
     },
@@ -3256,7 +3256,7 @@
       "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_50_MAXON_MX50_PHONE",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado un 50% de descuento en un teléfono Maxon modelo Mx50.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
-      "sponsor": "OXXO",
+      "sponsor": "OXXO_CEL",
       "prizeDetails": "Descuento de 50%",
       "state": "Nationwide",
       "prizeItem": "Descuento de 50%",
@@ -3266,43 +3266,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "FE40844FA"
+          "code": "F2C76A792"
         },
         {
           "ticketDetails": null,
-          "code": "3149BA429"
+          "code": "4D0977B4E"
         },
         {
           "ticketDetails": null,
-          "code": "22B87BB90"
+          "code": "118E9E32D"
         },
         {
           "ticketDetails": null,
-          "code": "1040C8C6A"
+          "code": "91D7EB3E6"
         },
         {
           "ticketDetails": null,
-          "code": "0D51DAA03"
+          "code": "F65FD31E9"
         },
         {
           "ticketDetails": null,
-          "code": "0786FD099"
+          "code": "4FF83913A"
         },
         {
           "ticketDetails": null,
-          "code": "6E1D9B345"
+          "code": "9EBD015B7"
         },
         {
           "ticketDetails": null,
-          "code": "963265547"
+          "code": "5F7FBF1A7"
         },
         {
           "ticketDetails": null,
-          "code": "7D58564EF"
+          "code": "CD82A9CFE"
         },
         {
           "ticketDetails": null,
-          "code": "B2C33E9B2"
+          "code": "55A901EBE"
         }
       ]
     },
@@ -3310,7 +3310,7 @@
       "name": "OXXO_COUPON_OXXO_CEL_DISCOUNT_50_MAXON_MX70_PHONE",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado un 50% de descuento en teléfono Maxon modelo Mx70.\nCanjea este premio en tiendas OXXO con producto disponible.\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
-      "sponsor": "OXXO",
+      "sponsor": "OXXO_CEL",
       "prizeDetails": "Descuento de 50%",
       "state": "Nationwide",
       "prizeItem": "Descuento de 50%",
@@ -3320,43 +3320,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "0121617BA"
+          "code": "057CCFDEE"
         },
         {
           "ticketDetails": null,
-          "code": "6A349EC9B"
+          "code": "82FBD37F0"
         },
         {
           "ticketDetails": null,
-          "code": "437D4E9FC"
+          "code": "626391565"
         },
         {
           "ticketDetails": null,
-          "code": "516C05F0C"
+          "code": "8C92D7262"
         },
         {
           "ticketDetails": null,
-          "code": "D5C540307"
+          "code": "FE38E96CF"
         },
         {
           "ticketDetails": null,
-          "code": "71D934536"
+          "code": "4ABB4C51A"
         },
         {
           "ticketDetails": null,
-          "code": "F2F3B852E"
+          "code": "16E7615FB"
         },
         {
           "ticketDetails": null,
-          "code": "D5CDFB7B4"
+          "code": "7EF34BD2B"
         },
         {
           "ticketDetails": null,
-          "code": "74C95A267"
+          "code": "AF6038A3B"
         },
         {
           "ticketDetails": null,
-          "code": "F8FAF085D"
+          "code": "EC58DA603"
         }
       ]
     },
@@ -3364,7 +3364,7 @@
       "name": "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_MAXON_MX50_PHONE",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! ¡Has ganado un teléfono Maxon modelo MX50!. Canjea este premio en tiendas OXXO con producto disponible\nComo parte de nuestra comunidad OXXO CEL esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue navegando con OXXO CEL!\nSolo se permite un canje por cupón durante la promoción\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
-      "sponsor": "OXXO",
+      "sponsor": "OXXO_CEL",
       "prizeDetails": "Teléfono Maxon MX50",
       "state": "Nationwide",
       "prizeItem": "Teléfono Maxon MX50",
@@ -3375,43 +3375,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "95C40F20A"
+          "code": "554091A5D"
         },
         {
           "ticketDetails": null,
-          "code": "795DC2AE0"
+          "code": "D50774F32"
         },
         {
           "ticketDetails": null,
-          "code": "75114CFFE"
+          "code": "B56931F76"
         },
         {
           "ticketDetails": null,
-          "code": "13DABC97C"
+          "code": "2D3F480B2"
         },
         {
           "ticketDetails": null,
-          "code": "32092CB92"
+          "code": "489570A4A"
         },
         {
           "ticketDetails": null,
-          "code": "E4D2BB110"
+          "code": "17C71AFB4"
         },
         {
           "ticketDetails": null,
-          "code": "3AE5C89F5"
+          "code": "724910769"
         },
         {
           "ticketDetails": null,
-          "code": "CD76B91DB"
+          "code": "9D8F83A34"
         },
         {
           "ticketDetails": null,
-          "code": "46E6B8A29"
+          "code": "2914ED668"
         },
         {
           "ticketDetails": null,
-          "code": "80E5D5D6D"
+          "code": "3EED29B7F"
         }
       ]
     },
@@ -3419,7 +3419,7 @@
       "name": "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_MAXON_MX70_PHONE",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado un teléfono MAXON modelo MX70 ó variedad OXXO CEL!. Canjea este premio en tiendas OXXO con producto disponible. Consulta variedad OXXO CEL en el apartado \"A.- Variedad Productos OXXO CEL\" del documento t&c\nComo parte de nuestra comunidad OXXO CEL esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue navegando con OXXO CEL!\nSolo se permite un canje por cupón durante la promoción\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
-      "sponsor": "OXXO",
+      "sponsor": "OXXO_CEL",
       "prizeDetails": "Teléfono Maxon MX70 ó Variedad OXXO CEL",
       "state": "Nationwide",
       "prizeItem": "Teléfono Maxon MX70 ó Variedad OXXO CEL",
@@ -3430,43 +3430,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "7850283CE"
+          "code": "BAF6C158A"
         },
         {
           "ticketDetails": null,
-          "code": "5AB574742"
+          "code": "DDD51FC18"
         },
         {
           "ticketDetails": null,
-          "code": "2717B0FD1"
+          "code": "36B89126A"
         },
         {
           "ticketDetails": null,
-          "code": "D49B5D2A8"
+          "code": "0B425589B"
         },
         {
           "ticketDetails": null,
-          "code": "62232561E"
+          "code": "CF42D58A2"
         },
         {
           "ticketDetails": null,
-          "code": "CEB650119"
+          "code": "4D4E44322"
         },
         {
           "ticketDetails": null,
-          "code": "0E8AE4F2B"
+          "code": "E77798F52"
         },
         {
           "ticketDetails": null,
-          "code": "1B00AC8CB"
+          "code": "73D8E90F7"
         },
         {
           "ticketDetails": null,
-          "code": "AEF659335"
+          "code": "39AA7FA68"
         },
         {
           "ticketDetails": null,
-          "code": "209DC7502"
+          "code": "02F6894BE"
         }
       ]
     },
@@ -3474,7 +3474,7 @@
       "name": "OXXO_COUPON_OXXO_CEL_PHYSICAL_GIFT_SMART_WATCH",
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! ¡Has ganado un Smart Watch Senwa modelo SG1 o teléfono Maxon modelo MX50!. Canjea este premio en tiendas OXXO con producto disponible\nComo parte de nuestra comunidad OXXO CEL esperamos seguir celebrando contigo en futuras promociones.\n\n¡Disfruta de tus premios y sigue navegando con OXXO CEL!\nSolo se permite un canje por cupón durante la promoción\n*Imágenes con fines ilustrativos, sujeto a disponibilidad",
-      "sponsor": "OXXO",
+      "sponsor": "OXXO_CEL",
       "prizeDetails": "Smart Watch",
       "state": "Nationwide",
       "prizeItem": "Smart Watch",
@@ -3485,43 +3485,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "A8D91126A"
+          "code": "9C1DDC6CB"
         },
         {
           "ticketDetails": null,
-          "code": "197516E9F"
+          "code": "5B17D619D"
         },
         {
           "ticketDetails": null,
-          "code": "6F7F47090"
+          "code": "9CD411402"
         },
         {
           "ticketDetails": null,
-          "code": "19972EAF5"
+          "code": "86A8CFB9A"
         },
         {
           "ticketDetails": null,
-          "code": "249A4B859"
+          "code": "E8124F5CF"
         },
         {
           "ticketDetails": null,
-          "code": "6FE4DF2D7"
+          "code": "83B14031E"
         },
         {
           "ticketDetails": null,
-          "code": "7AB60814D"
+          "code": "FEC72ADB8"
         },
         {
           "ticketDetails": null,
-          "code": "0DC49F7B9"
+          "code": "8CEA5E2C2"
         },
         {
           "ticketDetails": null,
-          "code": "A9C62FE3A"
+          "code": "B10069A75"
         },
         {
           "ticketDetails": null,
-          "code": "6BCC8995F"
+          "code": "9FF5FDDCD"
         }
       ]
     },
@@ -3539,43 +3539,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "B519D5EA3"
+          "code": "DFA9D5375"
         },
         {
           "ticketDetails": null,
-          "code": "B2F95D06A"
+          "code": "6CB8F9E53"
         },
         {
           "ticketDetails": null,
-          "code": "26A78EFA2"
+          "code": "2C83E702D"
         },
         {
           "ticketDetails": null,
-          "code": "BB25B3FB6"
+          "code": "729B6FC1C"
         },
         {
           "ticketDetails": null,
-          "code": "566ED2CEE"
+          "code": "415D3DE54"
         },
         {
           "ticketDetails": null,
-          "code": "A34CFA5C9"
+          "code": "2BA573ED4"
         },
         {
           "ticketDetails": null,
-          "code": "8F125D66F"
+          "code": "8725CFBB6"
         },
         {
           "ticketDetails": null,
-          "code": "773E0E622"
+          "code": "25EE14DF7"
         },
         {
           "ticketDetails": null,
-          "code": "DD4E26759"
+          "code": "C1AEA9D73"
         },
         {
           "ticketDetails": null,
-          "code": "68E7618CB"
+          "code": "938591FBC"
         }
       ]
     },
@@ -3593,43 +3593,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "6D1D376FD"
+          "code": "049C3D3AD"
         },
         {
           "ticketDetails": null,
-          "code": "38D1D667D"
+          "code": "43683941C"
         },
         {
           "ticketDetails": null,
-          "code": "A407E47AB"
+          "code": "E384BE422"
         },
         {
           "ticketDetails": null,
-          "code": "69B2B8AD8"
+          "code": "8DA1C51B4"
         },
         {
           "ticketDetails": null,
-          "code": "C4296B43D"
+          "code": "EF1340F68"
         },
         {
           "ticketDetails": null,
-          "code": "FFD37D5FC"
+          "code": "3505B04A9"
         },
         {
           "ticketDetails": null,
-          "code": "DA49B6DEC"
+          "code": "3BF392EDD"
         },
         {
           "ticketDetails": null,
-          "code": "5307CBB7E"
+          "code": "0F06FB196"
         },
         {
           "ticketDetails": null,
-          "code": "A90AD99D8"
+          "code": "2C2027B98"
         },
         {
           "ticketDetails": null,
-          "code": "56905E8A0"
+          "code": "1D9821A9E"
         }
       ]
     },
@@ -3647,43 +3647,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "B6BB19CDC"
+          "code": "3DF2C3D12"
         },
         {
           "ticketDetails": null,
-          "code": "E95B35CA5"
+          "code": "53534DF65"
         },
         {
           "ticketDetails": null,
-          "code": "EC8355508"
+          "code": "5CA39ECFE"
         },
         {
           "ticketDetails": null,
-          "code": "64BAA9DA2"
+          "code": "ED205EA7D"
         },
         {
           "ticketDetails": null,
-          "code": "AB3D235D6"
+          "code": "1A63A38A0"
         },
         {
           "ticketDetails": null,
-          "code": "0B57A0CE2"
+          "code": "64015E7DD"
         },
         {
           "ticketDetails": null,
-          "code": "A59FF2B89"
+          "code": "4C7107604"
         },
         {
           "ticketDetails": null,
-          "code": "6D27B5F91"
+          "code": "AD849C525"
         },
         {
           "ticketDetails": null,
-          "code": "F9DF25FB4"
+          "code": "A2E3C9EC7"
         },
         {
           "ticketDetails": null,
-          "code": "E610C16A1"
+          "code": "44F612942"
         }
       ]
     },
@@ -3701,43 +3701,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "ED38C4615"
+          "code": "A16B448B5"
         },
         {
           "ticketDetails": null,
-          "code": "84C78530A"
+          "code": "E6AE11240"
         },
         {
           "ticketDetails": null,
-          "code": "81782E3AC"
+          "code": "09B55F236"
         },
         {
           "ticketDetails": null,
-          "code": "230A10A00"
+          "code": "2FF072C93"
         },
         {
           "ticketDetails": null,
-          "code": "680E82291"
+          "code": "AB52F8EAA"
         },
         {
           "ticketDetails": null,
-          "code": "5A059869D"
+          "code": "449C2B82D"
         },
         {
           "ticketDetails": null,
-          "code": "B67A4C156"
+          "code": "08D9FC0F4"
         },
         {
           "ticketDetails": null,
-          "code": "7DF6A89E7"
+          "code": "7EB41779B"
         },
         {
           "ticketDetails": null,
-          "code": "9494B0BAF"
+          "code": "E406E533F"
         },
         {
           "ticketDetails": null,
-          "code": "A0B3F68F3"
+          "code": "FD4C99E70"
         }
       ]
     },
@@ -3755,43 +3755,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "FBBAA5CE8"
+          "code": "BB7ABD8A2"
         },
         {
           "ticketDetails": null,
-          "code": "C03203F22"
+          "code": "BE188C0F4"
         },
         {
           "ticketDetails": null,
-          "code": "D62BEC30B"
+          "code": "A2A3CCEB6"
         },
         {
           "ticketDetails": null,
-          "code": "ADE1B8E34"
+          "code": "9D7B83F47"
         },
         {
           "ticketDetails": null,
-          "code": "548DDDCA5"
+          "code": "65DE32158"
         },
         {
           "ticketDetails": null,
-          "code": "A8163CA5E"
+          "code": "75645CF87"
         },
         {
           "ticketDetails": null,
-          "code": "DC0DF5C38"
+          "code": "EF4256A8A"
         },
         {
           "ticketDetails": null,
-          "code": "B697DD0D6"
+          "code": "8DFB8B225"
         },
         {
           "ticketDetails": null,
-          "code": "64A079F50"
+          "code": "44F6AA4D1"
         },
         {
           "ticketDetails": null,
-          "code": "6DFE402B6"
+          "code": "D7BE611E6"
         }
       ]
     },
@@ -3809,43 +3809,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "FBAB3720C"
+          "code": "E99277A6A"
         },
         {
           "ticketDetails": null,
-          "code": "C68C086A5"
+          "code": "807B3B70A"
         },
         {
           "ticketDetails": null,
-          "code": "A411F1CAD"
+          "code": "4EA756544"
         },
         {
           "ticketDetails": null,
-          "code": "A588174D4"
+          "code": "05D2A90E8"
         },
         {
           "ticketDetails": null,
-          "code": "BC8968737"
+          "code": "A95170355"
         },
         {
           "ticketDetails": null,
-          "code": "AF7E210AB"
+          "code": "9EED30455"
         },
         {
           "ticketDetails": null,
-          "code": "3726983B9"
+          "code": "B04CC060E"
         },
         {
           "ticketDetails": null,
-          "code": "5B0691973"
+          "code": "B8731F488"
         },
         {
           "ticketDetails": null,
-          "code": "B8433C8AF"
+          "code": "31A22066C"
         },
         {
           "ticketDetails": null,
-          "code": "415C561ED"
+          "code": "5F2DD26C9"
         }
       ]
     },
@@ -3863,43 +3863,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "272CACC01"
+          "code": "5D1C1F7B9"
         },
         {
           "ticketDetails": null,
-          "code": "39AEFEF0E"
+          "code": "340D2E5CF"
         },
         {
           "ticketDetails": null,
-          "code": "29389A0BF"
+          "code": "1864F3BE8"
         },
         {
           "ticketDetails": null,
-          "code": "24006B1BB"
+          "code": "AC8951ED5"
         },
         {
           "ticketDetails": null,
-          "code": "6B61B7C5D"
+          "code": "0D4FE4E3F"
         },
         {
           "ticketDetails": null,
-          "code": "01C25FD7B"
+          "code": "39D81A486"
         },
         {
           "ticketDetails": null,
-          "code": "52A90A764"
+          "code": "8B32E68C7"
         },
         {
           "ticketDetails": null,
-          "code": "B45E84E3E"
+          "code": "DFD73BDCD"
         },
         {
           "ticketDetails": null,
-          "code": "631E7B087"
+          "code": "CF14C7DE0"
         },
         {
           "ticketDetails": null,
-          "code": "28C8821D2"
+          "code": "B816B931D"
         }
       ]
     },
@@ -3917,43 +3917,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "15C7FF2FB"
+          "code": "6E14C81EE"
         },
         {
           "ticketDetails": null,
-          "code": "1504C7465"
+          "code": "01E7E66CC"
         },
         {
           "ticketDetails": null,
-          "code": "DCDAA0A1C"
+          "code": "8DA2193F1"
         },
         {
           "ticketDetails": null,
-          "code": "478B15CDC"
+          "code": "7D5ABC0AC"
         },
         {
           "ticketDetails": null,
-          "code": "8AAA162C6"
+          "code": "3224E7BDB"
         },
         {
           "ticketDetails": null,
-          "code": "ACEB9EA2F"
+          "code": "E06606C24"
         },
         {
           "ticketDetails": null,
-          "code": "2D6BA5E68"
+          "code": "82060E0D3"
         },
         {
           "ticketDetails": null,
-          "code": "2A7B0D153"
+          "code": "B1AA669F9"
         },
         {
           "ticketDetails": null,
-          "code": "BBC500A17"
+          "code": "D2BB4EFB5"
         },
         {
           "ticketDetails": null,
-          "code": "B2E45EBD5"
+          "code": "05F7B36C8"
         }
       ]
     },
@@ -3971,43 +3971,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "2ECE2C545"
+          "code": "25DA3EDF0"
         },
         {
           "ticketDetails": null,
-          "code": "B624D0D63"
+          "code": "7C11779B6"
         },
         {
           "ticketDetails": null,
-          "code": "B4DB5E32C"
+          "code": "D0F2461BE"
         },
         {
           "ticketDetails": null,
-          "code": "E7634D2CB"
+          "code": "DF1DC43AA"
         },
         {
           "ticketDetails": null,
-          "code": "0429507FC"
+          "code": "8E1825B7B"
         },
         {
           "ticketDetails": null,
-          "code": "5C9C14DB3"
+          "code": "A98ECA3F2"
         },
         {
           "ticketDetails": null,
-          "code": "1DD1813C9"
+          "code": "C481182EF"
         },
         {
           "ticketDetails": null,
-          "code": "66EFDD945"
+          "code": "579CEA01C"
         },
         {
           "ticketDetails": null,
-          "code": "32F1972AF"
+          "code": "7238295B9"
         },
         {
           "ticketDetails": null,
-          "code": "DDD6EE6E6"
+          "code": "FB9E12361"
         }
       ]
     },
@@ -4025,43 +4025,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "BA53BCCFB"
+          "code": "345A88D64"
         },
         {
           "ticketDetails": null,
-          "code": "7FFD31CB4"
+          "code": "7E5567496"
         },
         {
           "ticketDetails": null,
-          "code": "D8BD390AC"
+          "code": "44F0A1488"
         },
         {
           "ticketDetails": null,
-          "code": "ECC39C641"
+          "code": "FC7A3E3F8"
         },
         {
           "ticketDetails": null,
-          "code": "A56FC5C52"
+          "code": "608435DAF"
         },
         {
           "ticketDetails": null,
-          "code": "55B4E84F6"
+          "code": "DFB1E566D"
         },
         {
           "ticketDetails": null,
-          "code": "7E1ACBDC5"
+          "code": "A0CBAD554"
         },
         {
           "ticketDetails": null,
-          "code": "306D687CF"
+          "code": "7B5A3440C"
         },
         {
           "ticketDetails": null,
-          "code": "26AB43F78"
+          "code": "D62593EC8"
         },
         {
           "ticketDetails": null,
-          "code": "EA9DA004B"
+          "code": "EDCBA0EA0"
         }
       ]
     },
@@ -4079,43 +4079,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "19AFE2175"
+          "code": "C3C25BCCD"
         },
         {
           "ticketDetails": null,
-          "code": "D632A4773"
+          "code": "72FF02532"
         },
         {
           "ticketDetails": null,
-          "code": "71A2BF765"
+          "code": "06FF436DD"
         },
         {
           "ticketDetails": null,
-          "code": "B61FA4B78"
+          "code": "BE7FE1474"
         },
         {
           "ticketDetails": null,
-          "code": "883E8386D"
+          "code": "D229E79EE"
         },
         {
           "ticketDetails": null,
-          "code": "3ED3D8A03"
+          "code": "93BF1D933"
         },
         {
           "ticketDetails": null,
-          "code": "9208FC436"
+          "code": "B9BC407A8"
         },
         {
           "ticketDetails": null,
-          "code": "4805A7666"
+          "code": "045258CEF"
         },
         {
           "ticketDetails": null,
-          "code": "3EA80A12D"
+          "code": "1FD5A5E53"
         },
         {
           "ticketDetails": null,
-          "code": "A35E58865"
+          "code": "E4F85DC31"
         }
       ]
     },
@@ -4133,43 +4133,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "39030E765"
+          "code": "ED116E802"
         },
         {
           "ticketDetails": null,
-          "code": "23EFB51F7"
+          "code": "7D6E7F7A9"
         },
         {
           "ticketDetails": null,
-          "code": "1736793DC"
+          "code": "0BECB2BC0"
         },
         {
           "ticketDetails": null,
-          "code": "E55FE85D9"
+          "code": "D3A5E3B98"
         },
         {
           "ticketDetails": null,
-          "code": "A8BFC9820"
+          "code": "B41FD7730"
         },
         {
           "ticketDetails": null,
-          "code": "23437188F"
+          "code": "69CDA2614"
         },
         {
           "ticketDetails": null,
-          "code": "062D9FED6"
+          "code": "10B882436"
         },
         {
           "ticketDetails": null,
-          "code": "445BEF06E"
+          "code": "AB295186A"
         },
         {
           "ticketDetails": null,
-          "code": "A3375A66A"
+          "code": "37EBD6C5C"
         },
         {
           "ticketDetails": null,
-          "code": "365E974D6"
+          "code": "039678C10"
         }
       ]
     },
@@ -4187,43 +4187,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "D8F95FA31"
+          "code": "C5EF1576E"
         },
         {
           "ticketDetails": null,
-          "code": "EE5FAD13D"
+          "code": "3B9730E65"
         },
         {
           "ticketDetails": null,
-          "code": "8C1BE7F16"
+          "code": "02C37177F"
         },
         {
           "ticketDetails": null,
-          "code": "C2EB7CE17"
+          "code": "CFF7CCAA5"
         },
         {
           "ticketDetails": null,
-          "code": "5CA332D89"
+          "code": "1EF562967"
         },
         {
           "ticketDetails": null,
-          "code": "1964408B9"
+          "code": "24D79A60D"
         },
         {
           "ticketDetails": null,
-          "code": "FC7D70965"
+          "code": "51FEBF007"
         },
         {
           "ticketDetails": null,
-          "code": "D76699575"
+          "code": "F69809D69"
         },
         {
           "ticketDetails": null,
-          "code": "E54C807E5"
+          "code": "4ED77B162"
         },
         {
           "ticketDetails": null,
-          "code": "17A3D5413"
+          "code": "9E42A082A"
         }
       ]
     },
@@ -4241,43 +4241,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "5F34A0970"
+          "code": "11C62D275"
         },
         {
           "ticketDetails": null,
-          "code": "0C749CA28"
+          "code": "E4A41EAC5"
         },
         {
           "ticketDetails": null,
-          "code": "4BF7BD6C1"
+          "code": "9275B6F61"
         },
         {
           "ticketDetails": null,
-          "code": "C8BD93213"
+          "code": "DC4FA8BB5"
         },
         {
           "ticketDetails": null,
-          "code": "491947AAA"
+          "code": "2F0D468CB"
         },
         {
           "ticketDetails": null,
-          "code": "2CE851EF3"
+          "code": "B4F34FDA4"
         },
         {
           "ticketDetails": null,
-          "code": "3759FC448"
+          "code": "6D6CCA4F4"
         },
         {
           "ticketDetails": null,
-          "code": "8A1BACAB5"
+          "code": "8F95EB360"
         },
         {
           "ticketDetails": null,
-          "code": "EE9628944"
+          "code": "B7ECD5C16"
         },
         {
           "ticketDetails": null,
-          "code": "8E0B6F16A"
+          "code": "8E9829CBD"
         }
       ]
     },
@@ -4295,43 +4295,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "E99A56EFC"
+          "code": "6A8E3A043"
         },
         {
           "ticketDetails": null,
-          "code": "BD0D405A1"
+          "code": "DD2F1596C"
         },
         {
           "ticketDetails": null,
-          "code": "3C5A7C563"
+          "code": "5D1F644A1"
         },
         {
           "ticketDetails": null,
-          "code": "000AFAF47"
+          "code": "7ED9CB401"
         },
         {
           "ticketDetails": null,
-          "code": "BE9DEDCE7"
+          "code": "502FF7E51"
         },
         {
           "ticketDetails": null,
-          "code": "4FB9C0C77"
+          "code": "BED139FD1"
         },
         {
           "ticketDetails": null,
-          "code": "E8BB872B9"
+          "code": "750474441"
         },
         {
           "ticketDetails": null,
-          "code": "F34C99A2C"
+          "code": "5863A24D6"
         },
         {
           "ticketDetails": null,
-          "code": "F7838C09A"
+          "code": "76C762A3B"
         },
         {
           "ticketDetails": null,
-          "code": "6E281EBE0"
+          "code": "BAA311CCD"
         }
       ]
     },
@@ -4349,43 +4349,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "E2C3E8B68"
+          "code": "14DB7CEB9"
         },
         {
           "ticketDetails": null,
-          "code": "BCBDF38ED"
+          "code": "DF7CB259E"
         },
         {
           "ticketDetails": null,
-          "code": "55A70C14A"
+          "code": "45CCED48C"
         },
         {
           "ticketDetails": null,
-          "code": "5926AFEE4"
+          "code": "988DB59A2"
         },
         {
           "ticketDetails": null,
-          "code": "036EE5F9B"
+          "code": "5C531808F"
         },
         {
           "ticketDetails": null,
-          "code": "404CC235A"
+          "code": "B4A40F513"
         },
         {
           "ticketDetails": null,
-          "code": "AE4A100ED"
+          "code": "7CC52CAC8"
         },
         {
           "ticketDetails": null,
-          "code": "5D6E1D097"
+          "code": "914EED80A"
         },
         {
           "ticketDetails": null,
-          "code": "6F3BBA34D"
+          "code": "6D105A337"
         },
         {
           "ticketDetails": null,
-          "code": "5A86D60EA"
+          "code": "C6779DB22"
         }
       ]
     },
@@ -4403,43 +4403,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "025551F53"
+          "code": "E7A1688D4"
         },
         {
           "ticketDetails": null,
-          "code": "24DAAB84E"
+          "code": "063BDFA26"
         },
         {
           "ticketDetails": null,
-          "code": "A131D0347"
+          "code": "B9B1C08EF"
         },
         {
           "ticketDetails": null,
-          "code": "772E569DB"
+          "code": "F58C0A05C"
         },
         {
           "ticketDetails": null,
-          "code": "0776B0771"
+          "code": "82AC72DD1"
         },
         {
           "ticketDetails": null,
-          "code": "8643E5EE2"
+          "code": "FF5E2AAD5"
         },
         {
           "ticketDetails": null,
-          "code": "7B26B59D8"
+          "code": "4A12B119F"
         },
         {
           "ticketDetails": null,
-          "code": "0D6D093C7"
+          "code": "AEEB9B976"
         },
         {
           "ticketDetails": null,
-          "code": "89C6FD57D"
+          "code": "EC29C08C1"
         },
         {
           "ticketDetails": null,
-          "code": "89E0B277A"
+          "code": "1139D830D"
         }
       ]
     },
@@ -4448,52 +4448,52 @@
       "company": "OXXO_COUPON",
       "fullDescription": "¡Felicidades! Has ganado 1 Agua Purificada Ciel 600ml comprando 1 Powerade variedad 1L (POWERADE moras 1LT, POWERADE frutas 1LT, POWERADE lima limón 1L, POWERADE uva 1LT o POWERADE naranja mandarina 1L).\n\nRecuerda consultar la vigencia en la parte superior.\nSolo se permite un canje por cupón durante la promoción\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
       "sponsor": "COCA_COLA",
-      "prizeDetails": "Producto gratis x comprar",
+      "prizeDetails": "Producto de regalo x comprar",
       "state": "Nationwide",
-      "prizeItem": "Producto gratis x comprar",
+      "prizeItem": "Producto de regalo x comprar",
       "spinPremiaPoints": 0,
       "golden": false,
       "qr": false,
       "instances": [
         {
           "ticketDetails": null,
-          "code": "C28061E87"
+          "code": "7CB0241FC"
         },
         {
           "ticketDetails": null,
-          "code": "88874E427"
+          "code": "54785D831"
         },
         {
           "ticketDetails": null,
-          "code": "C50EDB96B"
+          "code": "1A25EF5D4"
         },
         {
           "ticketDetails": null,
-          "code": "1B7DCDF94"
+          "code": "2095821E9"
         },
         {
           "ticketDetails": null,
-          "code": "A49393815"
+          "code": "D8000B2AA"
         },
         {
           "ticketDetails": null,
-          "code": "17B9EBF8B"
+          "code": "AAB483B91"
         },
         {
           "ticketDetails": null,
-          "code": "170625BBA"
+          "code": "EF1407DFB"
         },
         {
           "ticketDetails": null,
-          "code": "892EDA010"
+          "code": "87ACC3C5E"
         },
         {
           "ticketDetails": null,
-          "code": "D30AC1ABA"
+          "code": "B0209628B"
         },
         {
           "ticketDetails": null,
-          "code": "076E957A4"
+          "code": "3DBD40FE5"
         }
       ]
     },
@@ -4511,43 +4511,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "F810E7E21"
+          "code": "4475C41C4"
         },
         {
           "ticketDetails": null,
-          "code": "57B0009C5"
+          "code": "3D8F3B776"
         },
         {
           "ticketDetails": null,
-          "code": "0605B856D"
+          "code": "3AB8318D2"
         },
         {
           "ticketDetails": null,
-          "code": "4CBB642B3"
+          "code": "0C2A41A35"
         },
         {
           "ticketDetails": null,
-          "code": "A91D16A5B"
+          "code": "DBBD8CC78"
         },
         {
           "ticketDetails": null,
-          "code": "26E890955"
+          "code": "BC7509FD2"
         },
         {
           "ticketDetails": null,
-          "code": "9332DB39F"
+          "code": "EA5A7E28A"
         },
         {
           "ticketDetails": null,
-          "code": "92A360104"
+          "code": "2646F9A30"
         },
         {
           "ticketDetails": null,
-          "code": "BF9A9A0F3"
+          "code": "C519C3B5B"
         },
         {
           "ticketDetails": null,
-          "code": "86785CE20"
+          "code": "081ACE3AB"
         }
       ]
     },
@@ -4565,43 +4565,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "D0643E5B7"
+          "code": "DD1D06831"
         },
         {
           "ticketDetails": null,
-          "code": "DE694230B"
+          "code": "11965BA2C"
         },
         {
           "ticketDetails": null,
-          "code": "86563264B"
+          "code": "1B8A1598F"
         },
         {
           "ticketDetails": null,
-          "code": "92C7A0937"
+          "code": "1296D8A52"
         },
         {
           "ticketDetails": null,
-          "code": "8ED563A5D"
+          "code": "C0137B3E8"
         },
         {
           "ticketDetails": null,
-          "code": "1775C3915"
+          "code": "006839257"
         },
         {
           "ticketDetails": null,
-          "code": "44AB16E32"
+          "code": "5AA95B981"
         },
         {
           "ticketDetails": null,
-          "code": "2797C82B4"
+          "code": "3BD8C3CB1"
         },
         {
           "ticketDetails": null,
-          "code": "4E9D99AB3"
+          "code": "0A33414FD"
         },
         {
           "ticketDetails": null,
-          "code": "5BC9ACAAB"
+          "code": "C2556FB20"
         }
       ]
     },
@@ -4619,43 +4619,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "299F3A235"
+          "code": "B99345A38"
         },
         {
           "ticketDetails": null,
-          "code": "76963B54A"
+          "code": "108F97E65"
         },
         {
           "ticketDetails": null,
-          "code": "B52BF896F"
+          "code": "55B3EC8D8"
         },
         {
           "ticketDetails": null,
-          "code": "0FB05BDD0"
+          "code": "7E538A75E"
         },
         {
           "ticketDetails": null,
-          "code": "70C9CCB47"
+          "code": "B4BB23827"
         },
         {
           "ticketDetails": null,
-          "code": "7A1213497"
+          "code": "3D91EC1A8"
         },
         {
           "ticketDetails": null,
-          "code": "A86EF7265"
+          "code": "CFB5221EE"
         },
         {
           "ticketDetails": null,
-          "code": "42503BC69"
+          "code": "0983E9625"
         },
         {
           "ticketDetails": null,
-          "code": "384A54763"
+          "code": "E2C9131D2"
         },
         {
           "ticketDetails": null,
-          "code": "11A2564E5"
+          "code": "9F94DF47F"
         }
       ]
     },
@@ -4673,43 +4673,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "696AA3FE9"
+          "code": "F826347CC"
         },
         {
           "ticketDetails": null,
-          "code": "D23A03893"
+          "code": "88233A5BE"
         },
         {
           "ticketDetails": null,
-          "code": "0C3EB9B96"
+          "code": "AFAD7CE52"
         },
         {
           "ticketDetails": null,
-          "code": "C89D54898"
+          "code": "F11F64123"
         },
         {
           "ticketDetails": null,
-          "code": "138699713"
+          "code": "CC028458A"
         },
         {
           "ticketDetails": null,
-          "code": "23A260032"
+          "code": "652C1CFC1"
         },
         {
           "ticketDetails": null,
-          "code": "203D51894"
+          "code": "6670DA90D"
         },
         {
           "ticketDetails": null,
-          "code": "E7D73BF3E"
+          "code": "63DA882BB"
         },
         {
           "ticketDetails": null,
-          "code": "2BEEB83B5"
+          "code": "954327F83"
         },
         {
           "ticketDetails": null,
-          "code": "F5D164647"
+          "code": "0C1985D5B"
         }
       ]
     },
@@ -4727,43 +4727,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "405897883"
+          "code": "6BB1C18FE"
         },
         {
           "ticketDetails": null,
-          "code": "181EACF98"
+          "code": "F6C1339DB"
         },
         {
           "ticketDetails": null,
-          "code": "179955D39"
+          "code": "812053360"
         },
         {
           "ticketDetails": null,
-          "code": "C48CB049C"
+          "code": "6B8A572AC"
         },
         {
           "ticketDetails": null,
-          "code": "EEFF33BDA"
+          "code": "15624BFE3"
         },
         {
           "ticketDetails": null,
-          "code": "41FF480D8"
+          "code": "75819FEF6"
         },
         {
           "ticketDetails": null,
-          "code": "0DB51A0E6"
+          "code": "D7A13BC1E"
         },
         {
           "ticketDetails": null,
-          "code": "8AEE3E2DA"
+          "code": "741A67871"
         },
         {
           "ticketDetails": null,
-          "code": "E232013D6"
+          "code": "1D4CFB2F8"
         },
         {
           "ticketDetails": null,
-          "code": "A8EADA0A9"
+          "code": "EAE816B02"
         }
       ]
     },
@@ -4781,43 +4781,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "0A21D7454"
+          "code": "82070D2F2"
         },
         {
           "ticketDetails": null,
-          "code": "7B8EC16C5"
+          "code": "A7C604A3B"
         },
         {
           "ticketDetails": null,
-          "code": "C3A3FB804"
+          "code": "D8DB2793F"
         },
         {
           "ticketDetails": null,
-          "code": "43BCB1D8E"
+          "code": "AD322D555"
         },
         {
           "ticketDetails": null,
-          "code": "61CCFC25F"
+          "code": "4C75CBCD7"
         },
         {
           "ticketDetails": null,
-          "code": "389074350"
+          "code": "C96401563"
         },
         {
           "ticketDetails": null,
-          "code": "618ECA5B7"
+          "code": "4BCDBEFA0"
         },
         {
           "ticketDetails": null,
-          "code": "7E9A3CF3A"
+          "code": "06F86D79A"
         },
         {
           "ticketDetails": null,
-          "code": "C1FE341B7"
+          "code": "598BBC64D"
         },
         {
           "ticketDetails": null,
-          "code": "9F4AF5870"
+          "code": "E8DEBA3BE"
         }
       ]
     },
@@ -4836,43 +4836,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "CB18FBCEB"
+          "code": "0786DCADA"
         },
         {
           "ticketDetails": null,
-          "code": "56D857533"
+          "code": "2FA513684"
         },
         {
           "ticketDetails": null,
-          "code": "CEE59CF09"
+          "code": "A80EBF89B"
         },
         {
           "ticketDetails": null,
-          "code": "AF56E9374"
+          "code": "22A73D4D7"
         },
         {
           "ticketDetails": null,
-          "code": "0C1BAD85A"
+          "code": "500FDD4AA"
         },
         {
           "ticketDetails": null,
-          "code": "B8708AA46"
+          "code": "523C6994C"
         },
         {
           "ticketDetails": null,
-          "code": "F1C42CD46"
+          "code": "AF90666C6"
         },
         {
           "ticketDetails": null,
-          "code": "524121015"
+          "code": "03DD86839"
         },
         {
           "ticketDetails": null,
-          "code": "B09C9141B"
+          "code": "78F149976"
         },
         {
           "ticketDetails": null,
-          "code": "12549BA9D"
+          "code": "D460D2BA1"
         }
       ]
     },
@@ -4891,43 +4891,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "67ADD5C13"
+          "code": "E38FA9BD5"
         },
         {
           "ticketDetails": null,
-          "code": "14E3CA8C1"
+          "code": "E5DC9E186"
         },
         {
           "ticketDetails": null,
-          "code": "B36E4B8FE"
+          "code": "385AB4A3E"
         },
         {
           "ticketDetails": null,
-          "code": "E91342A7F"
+          "code": "666DCCC37"
         },
         {
           "ticketDetails": null,
-          "code": "37F8E4BE7"
+          "code": "E02BE1385"
         },
         {
           "ticketDetails": null,
-          "code": "7B9040FAE"
+          "code": "9D22E3CA7"
         },
         {
           "ticketDetails": null,
-          "code": "55C76FAA2"
+          "code": "FE88BFD84"
         },
         {
           "ticketDetails": null,
-          "code": "8E9FCBFAB"
+          "code": "D7A57DF39"
         },
         {
           "ticketDetails": null,
-          "code": "4683A1056"
+          "code": "A3E0C6C3D"
         },
         {
           "ticketDetails": null,
-          "code": "355901154"
+          "code": "62E2CA3F9"
         }
       ]
     },
@@ -4946,43 +4946,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "467F0784B"
+          "code": "93F9010E4"
         },
         {
           "ticketDetails": null,
-          "code": "E9751B2EE"
+          "code": "C676509F1"
         },
         {
           "ticketDetails": null,
-          "code": "0A254F02F"
+          "code": "9E2A68DBD"
         },
         {
           "ticketDetails": null,
-          "code": "28C21BF76"
+          "code": "700BA6F8F"
         },
         {
           "ticketDetails": null,
-          "code": "AA2D89139"
+          "code": "49EA2ED7A"
         },
         {
           "ticketDetails": null,
-          "code": "A67FD18A6"
+          "code": "509F8598D"
         },
         {
           "ticketDetails": null,
-          "code": "88C0AEC7C"
+          "code": "D71C92A68"
         },
         {
           "ticketDetails": null,
-          "code": "FCEBCA960"
+          "code": "37BACAFA1"
         },
         {
           "ticketDetails": null,
-          "code": "37406F6F4"
+          "code": "AF423F70E"
         },
         {
           "ticketDetails": null,
-          "code": "455266D13"
+          "code": "283732360"
         }
       ]
     },
@@ -5001,43 +5001,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "B68DACCD4"
+          "code": "A539E7E93"
         },
         {
           "ticketDetails": null,
-          "code": "1DED5C0C0"
+          "code": "781E7B2D6"
         },
         {
           "ticketDetails": null,
-          "code": "160528FCC"
+          "code": "E20C861D3"
         },
         {
           "ticketDetails": null,
-          "code": "80C79C85D"
+          "code": "9EC86F534"
         },
         {
           "ticketDetails": null,
-          "code": "D344D9FB7"
+          "code": "F60BAE434"
         },
         {
           "ticketDetails": null,
-          "code": "996355D0E"
+          "code": "CA4A91292"
         },
         {
           "ticketDetails": null,
-          "code": "283A75420"
+          "code": "BD54D38A2"
         },
         {
           "ticketDetails": null,
-          "code": "3F9E7CFFA"
+          "code": "2398BCAB4"
         },
         {
           "ticketDetails": null,
-          "code": "60AE5A85E"
+          "code": "CB07F64D3"
         },
         {
           "ticketDetails": null,
-          "code": "5F0CE8C8A"
+          "code": "D007C5B7A"
         }
       ]
     },
@@ -5056,43 +5056,43 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "D5E147016"
+          "code": "A257C53AC"
         },
         {
           "ticketDetails": null,
-          "code": "00536FE06"
+          "code": "730362EB7"
         },
         {
           "ticketDetails": null,
-          "code": "081D593AC"
+          "code": "E56B96EA5"
         },
         {
           "ticketDetails": null,
-          "code": "E96F4D05D"
+          "code": "40A3C6793"
         },
         {
           "ticketDetails": null,
-          "code": "568B3E66C"
+          "code": "EB0D4F58B"
         },
         {
           "ticketDetails": null,
-          "code": "06A0D3C6A"
+          "code": "D4EA535A0"
         },
         {
           "ticketDetails": null,
-          "code": "E3CF69CFE"
+          "code": "6A15AB6DC"
         },
         {
           "ticketDetails": null,
-          "code": "212F8D2E0"
+          "code": "EC5FC8A2D"
         },
         {
           "ticketDetails": null,
-          "code": "9378DD27D"
+          "code": "F76661ED8"
         },
         {
           "ticketDetails": null,
-          "code": "31892A195"
+          "code": "CC6D550C7"
         }
       ]
     },
@@ -5111,43 +5111,1399 @@
       "instances": [
         {
           "ticketDetails": null,
-          "code": "7F4B93FD6"
+          "code": "CB0934C7E"
         },
         {
           "ticketDetails": null,
-          "code": "DB3462C7D"
+          "code": "D8DB4C5AF"
         },
         {
           "ticketDetails": null,
-          "code": "15C357913"
+          "code": "837633D7E"
         },
         {
           "ticketDetails": null,
-          "code": "489EC265C"
+          "code": "8D48730E6"
         },
         {
           "ticketDetails": null,
-          "code": "48F2D0CF3"
+          "code": "804A4F955"
         },
         {
           "ticketDetails": null,
-          "code": "A89CD0178"
+          "code": "E573A9B42"
         },
         {
           "ticketDetails": null,
-          "code": "CF7AD0B4A"
+          "code": "F347112FE"
         },
         {
           "ticketDetails": null,
-          "code": "8C39D429A"
+          "code": "8F6746B56"
         },
         {
           "ticketDetails": null,
-          "code": "FA745C1A3"
+          "code": "F57519B8B"
         },
         {
           "ticketDetails": null,
-          "code": "8BE5A0CB7"
+          "code": "1B895EA23"
+        }
+      ]
+    },
+    {
+      "name": "TECATE_EMPTY_RULE",
+      "company": "EMPTY_RULE",
+      "fullDescription": "Sin premio",
+      "sponsor": "TECATE",
+      "prizeDetails": "Sin premio",
+      "state": "Nationwide",
+      "prizeItem": "",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "DBCB4C764"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B3382198B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "42152F70E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CD9EF4735"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3700DDBE3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BE4D13B2B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B6D4FAD9F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B2A58D528"
+        },
+        {
+          "ticketDetails": null,
+          "code": "399022F1F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D497F0F8D"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_TECATE_12_PACK_FOR_80_MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 12 pack de tecate light o tecate rojo por $80 pesos.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "Producto x $80 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto x $80 pesos",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "B6463890E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A7474F0E8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0D56D7CC7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CC7AAC914"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CFF8B2212"
+        },
+        {
+          "ticketDetails": null,
+          "code": "41F689D03"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7208C4C26"
+        },
+        {
+          "ticketDetails": null,
+          "code": "ED27ED7A7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "658FBC9E2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "979CB43F8"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_TECATE_12_PACK_FOR_120_MXN",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 12 pack de tecate light o tecate rojo por $120 pesos.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "Producto x $120 pesos",
+      "state": "Nationwide",
+      "prizeItem": "Producto x $120 pesos",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "2A0A1A45B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "35AD1D42E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2FF228552"
+        },
+        {
+          "ticketDetails": null,
+          "code": "746CF88F8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BA59997D0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7C0837D20"
+        },
+        {
+          "ticketDetails": null,
+          "code": "67F4131AB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F05E22656"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B503565EA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B4B9DF8CA"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_TECATE_2X1_473ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 2x1 en tecate light u orginal lata de 473ml.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "Producto 2x1",
+      "state": "Nationwide",
+      "prizeItem": "Producto 2x1",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "55D28A713"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6D5969010"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0E8B36FE0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "845E5CE51"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6E21A972F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BCEE28824"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B132B3950"
+        },
+        {
+          "ticketDetails": null,
+          "code": "36E91B01F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "39B5A9EF0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FC592BB3A"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_TECATE_3X2_473ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un 3x2 en tecate light u orginal lata de 473ml.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "Producto 3x2",
+      "state": "Nationwide",
+      "prizeItem": "Producto 3x2",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "CE3B5517E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "412DDEDF1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4C4F3EA94"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E543FAC54"
+        },
+        {
+          "ticketDetails": null,
+          "code": "53C57472D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A9F162C5E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "31FF09D4D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B5CEDA77B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C219773BD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6B96E9348"
+        }
+      ]
+    },
+    {
+      "name": "TECATE_SPIN_PREMIA_POINTS_20",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Ganaste 20 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "20",
+      "state": "Nationwide",
+      "prizeItem": "20 puntos Spin Premia",
+      "spinPremiaPoints": 20,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "9B7D1EEE9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C6C228D8D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F829AB446"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7E05C41C3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A181C89F9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0C5BE49A6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "872B2A398"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D51B9282D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "26B03C39A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FF67EA4DC"
+        }
+      ]
+    },
+    {
+      "name": "TECATE_SPIN_PREMIA_POINTS_40",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Ganaste 40 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "40",
+      "state": "Nationwide",
+      "prizeItem": "40 puntos Spin Premia",
+      "spinPremiaPoints": 40,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "EEED5045F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9DD68D21C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CD65DA754"
+        },
+        {
+          "ticketDetails": null,
+          "code": "29FBB4F10"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C3B603893"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6A1B03CD8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A06A9560B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C49240D5F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EAD963B6D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "150B414EA"
+        }
+      ]
+    },
+    {
+      "name": "TECATE_SPIN_PREMIA_POINTS_200",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Ganaste 200 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "200",
+      "state": "Nationwide",
+      "prizeItem": "200 puntos Spin Premia",
+      "spinPremiaPoints": 200,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "9125A291B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "76AEE556B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "452B8508E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D966BA9E4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EAE31A5A1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4C3324F01"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C4C6BBD6B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4E22BF29E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BAEE40278"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DA30150BD"
+        }
+      ]
+    },
+    {
+      "name": "TECATE_SPIN_PREMIA_POINTS_3000",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Ganaste 3,000 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "TECATE",
+      "prizeDetails": "3000",
+      "state": "Nationwide",
+      "prizeItem": "3000 puntos Spin Premia",
+      "spinPremiaPoints": 3000,
+      "golden": true,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "DA64083D7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B4D1D4361"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1F45C83CD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "ACEA38E99"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EA505E77F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CC18F4975"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B9CC27AAB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "AF95DABDD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EDC16D596"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B45627126"
+        }
+      ]
+    },
+    {
+      "name": "SPIN_BY_OXXO_SPIN_PREMIA_POINTS_10",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Ganaste 10 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "10",
+      "state": "Nationwide",
+      "prizeItem": "10 puntos Spin Premia",
+      "spinPremiaPoints": 10,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "0AFA6B999"
+        },
+        {
+          "ticketDetails": null,
+          "code": "019EA0BEA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F9BA2F20B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4057F2DEE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7B40E5895"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A14C0AB31"
+        },
+        {
+          "ticketDetails": null,
+          "code": "08977F90F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "14139DE2B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "459564DBD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "805AD5DCF"
+        }
+      ]
+    },
+    {
+      "name": "SPIN_BY_OXXO_SPIN_PREMIA_POINTS_100",
+      "company": "SPIN_PREMIA_POINTS",
+      "fullDescription": "Ganaste 100 puntos Spin Premia. Actualizaremos tus puntos dentro de las siguientes 48 horas.\n\n¿Necesitas ayuda? Contáctanos por llamada o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "100",
+      "state": "Nationwide",
+      "prizeItem": "100 puntos Spin Premia",
+      "spinPremiaPoints": 100,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "6E4DE3B55"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8C11B5B4C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5E69C85A0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0A4B2DEAF"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B9CB83ED6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F257D9082"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A9E9F0FF3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5EC3E5CF6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "9D67FA380"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4B1DF004A"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_DISCOUNT_50_GANSITO_50GR",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 50% en PASTELITO GANSITO MARINELA 50 GR.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Descuento de 50%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 50%",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "9482CB46A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B7182F145"
+        },
+        {
+          "ticketDetails": null,
+          "code": "746B4E039"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BB88ACB21"
+        },
+        {
+          "ticketDetails": null,
+          "code": "64C6A23CD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EF42953B5"
+        },
+        {
+          "ticketDetails": null,
+          "code": "610C32BEC"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7F4A3F2CE"
+        },
+        {
+          "ticketDetails": null,
+          "code": "ABF46F3D9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E94359487"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_DISCOUNT_50_AGUA_MINERAL_TOPO_CHICO_600ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 50% en AGUA MINERAL TOPO CHICO 600 ML BOTELLA NO RETORNABLE.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Descuento de 50%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 50%",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "7BDDFFF5F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "155AEEC4F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "64F32A637"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8AC523FAF"
+        },
+        {
+          "ticketDetails": null,
+          "code": "545396720"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FD6543092"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5C35BFE7C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BC533C667"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8AD2E784E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0F12B4734"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_DISCOUNT_30_RUFFLES_QUESO_48G",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 30% en RUFFLES QUESO 48G.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Descuento de 30%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 30%",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "351B32BCB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A6E57F75D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "868BEC308"
+        },
+        {
+          "ticketDetails": null,
+          "code": "670265384"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D9EFC53D0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1A64791EC"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C6D264D1F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "37ABEA83C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0D4BB0909"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DF673FE52"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_DISCOUNT_50_REBANADAS_BIMBO_55G",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un descuento de 50% en rebanadas Bimbo 55g.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Descuento de 50%",
+      "state": "Nationwide",
+      "prizeItem": "Descuento de 50%",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "E0E757576"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CA5C13FE2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "576215A3C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "72CDE7331"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2A279AB40"
+        },
+        {
+          "ticketDetails": null,
+          "code": "EB827A084"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5CF992011"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6004D70F4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8C3890534"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4898325AA"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_FREE_CACAHUATES_BITZ",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 producto de regalo en OXXO.Cacahuates Bitz.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Producto de regalo",
+      "state": "Nationwide",
+      "prizeItem": "Producto de regalo",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "F855A1F50"
+        },
+        {
+          "ticketDetails": null,
+          "code": "636DC5E78"
+        },
+        {
+          "ticketDetails": null,
+          "code": "24E49A533"
+        },
+        {
+          "ticketDetails": null,
+          "code": "CB73DD0B1"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B6E1B2D39"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6A9491255"
+        },
+        {
+          "ticketDetails": null,
+          "code": "AC2A097BD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1344D0279"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BD128F6C4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A2598B650"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_FREE_COCACOLA_600ML",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 producto de regalo en OXXO.Coca-Cola 600ml.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Producto de regalo",
+      "state": "Nationwide",
+      "prizeItem": "Producto de regalo",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "45AE4E8E6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D024364A7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "957C2554D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2BD01703D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2298CCB8E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D80FBBA19"
+        },
+        {
+          "ticketDetails": null,
+          "code": "60E568823"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5C8CF77F4"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FF97D8EC8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B46019DA1"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_FREE_AGUA_CIEL_1L",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 producto de regalo en OXXO.Agua Ciel 1L.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Producto de regalo",
+      "state": "Nationwide",
+      "prizeItem": "Producto de regalo",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "38D0AC4E9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DDB8BE095"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0032863EB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8EED5E214"
+        },
+        {
+          "ticketDetails": null,
+          "code": "ABE78B9DB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F1CEEB68B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D939CC380"
+        },
+        {
+          "ticketDetails": null,
+          "code": "8C565AC2D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2830A6E28"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F92EB6155"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_FREE_ANDATTI",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado 1 producto de regalo en OXXO.Café Andatti Grande 16oz.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Producto de regalo",
+      "state": "Nationwide",
+      "prizeItem": "Producto de regalo",
+      "spinPremiaPoints": 0,
+      "golden": false,
+      "qr": false,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "1FA20510D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D9E2D0772"
+        },
+        {
+          "ticketDetails": null,
+          "code": "242A1A437"
+        },
+        {
+          "ticketDetails": null,
+          "code": "06AB255DA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "820429882"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BB54EFDF9"
+        },
+        {
+          "ticketDetails": null,
+          "code": "73C2E463C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "D85B7BBF6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2EECBE4A0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "0B3853D26"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_PHYSICAL_GIFT_A",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un premio fisico A.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Premio fisico A",
+      "state": "Nationwide",
+      "prizeItem": "Premio fisico A",
+      "spinPremiaPoints": 0,
+      "golden": true,
+      "qr": false,
+      "physical": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "A19F86D1F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C0C5C4E52"
+        },
+        {
+          "ticketDetails": null,
+          "code": "08AD0FCFA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "BEF8B98ED"
+        },
+        {
+          "ticketDetails": null,
+          "code": "35D693FE2"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1AD71D3EA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A5712B240"
+        },
+        {
+          "ticketDetails": null,
+          "code": "14ECE1C56"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A36C4FC46"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5B84DEEE8"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_PHYSICAL_GIFT_B",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un premio fisico B.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Premio fisico B",
+      "state": "Nationwide",
+      "prizeItem": "Premio fisico B",
+      "spinPremiaPoints": 0,
+      "golden": true,
+      "qr": false,
+      "physical": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "64A13489D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B844A485B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "7B5E82F41"
+        },
+        {
+          "ticketDetails": null,
+          "code": "2496A8E54"
+        },
+        {
+          "ticketDetails": null,
+          "code": "15C75EB6E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "762C0185C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "AF8FF4362"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F6C394F87"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3ACBFF2D8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1B826952F"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_PHYSICAL_GIFT_C",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un premio fisico C.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Premio fisico C",
+      "state": "Nationwide",
+      "prizeItem": "Premio fisico C",
+      "spinPremiaPoints": 0,
+      "golden": true,
+      "qr": false,
+      "physical": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "8245B6424"
+        },
+        {
+          "ticketDetails": null,
+          "code": "75C4F97C8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "56B5394A6"
+        },
+        {
+          "ticketDetails": null,
+          "code": "53F1D5AAA"
+        },
+        {
+          "ticketDetails": null,
+          "code": "848612D5A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "887C9098A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "FE2661A09"
+        },
+        {
+          "ticketDetails": null,
+          "code": "837D4F488"
+        },
+        {
+          "ticketDetails": null,
+          "code": "6F167AB3C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "76FC85484"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_PHYSICAL_GIFT_D",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un premio fisico D.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Premio fisico D",
+      "state": "Nationwide",
+      "prizeItem": "Premio fisico D",
+      "spinPremiaPoints": 0,
+      "golden": true,
+      "qr": false,
+      "physical": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "15B9B67A8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "5402F9601"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4D62300AB"
+        },
+        {
+          "ticketDetails": null,
+          "code": "3F7EDEF47"
+        },
+        {
+          "ticketDetails": null,
+          "code": "11869C87B"
+        },
+        {
+          "ticketDetails": null,
+          "code": "38826C9C3"
+        },
+        {
+          "ticketDetails": null,
+          "code": "406453C1E"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A216C55E8"
+        },
+        {
+          "ticketDetails": null,
+          "code": "438F06A6F"
+        },
+        {
+          "ticketDetails": null,
+          "code": "413497BA8"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_PHYSICAL_GIFT_E",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un premio fisico E.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Premio fisico E",
+      "state": "Nationwide",
+      "prizeItem": "Premio fisico E",
+      "spinPremiaPoints": 0,
+      "golden": true,
+      "qr": false,
+      "physical": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "4208F454C"
+        },
+        {
+          "ticketDetails": null,
+          "code": "636F95020"
+        },
+        {
+          "ticketDetails": null,
+          "code": "DBFD3A792"
+        },
+        {
+          "ticketDetails": null,
+          "code": "38EEE0EED"
+        },
+        {
+          "ticketDetails": null,
+          "code": "4488D79C0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F80B67E3D"
+        },
+        {
+          "ticketDetails": null,
+          "code": "014B94956"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F022AEA71"
+        },
+        {
+          "ticketDetails": null,
+          "code": "907A07329"
+        },
+        {
+          "ticketDetails": null,
+          "code": "56E05D3C0"
+        }
+      ]
+    },
+    {
+      "name": "OXXO_COUPON_SPIN_BY_OXXO_PHYSICAL_GIFT_F",
+      "company": "OXXO_COUPON",
+      "fullDescription": "¡Felicidades! Has ganado un premio fisico F.\n\nSolo se permite un canje por cupón durante la promoción\n\nRecuerda consultar la vigencia en la parte superior.\n¿Dudas? Comunícate con nosotros al teléfono y/o chat de WhatsApp al 555 269 5000",
+      "sponsor": "SPIN_BY_OXXO",
+      "prizeDetails": "Premio fisico F",
+      "state": "Nationwide",
+      "prizeItem": "Premio fisico F",
+      "spinPremiaPoints": 0,
+      "golden": true,
+      "qr": false,
+      "physical": true,
+      "instances": [
+        {
+          "ticketDetails": null,
+          "code": "150695BEC"
+        },
+        {
+          "ticketDetails": null,
+          "code": "1853B48BF"
+        },
+        {
+          "ticketDetails": null,
+          "code": "F8E91F264"
+        },
+        {
+          "ticketDetails": null,
+          "code": "C96C4383A"
+        },
+        {
+          "ticketDetails": null,
+          "code": "A27763313"
+        },
+        {
+          "ticketDetails": null,
+          "code": "72C4235E7"
+        },
+        {
+          "ticketDetails": null,
+          "code": "E0BC9D1AD"
+        },
+        {
+          "ticketDetails": null,
+          "code": "B3B7475F0"
+        },
+        {
+          "ticketDetails": null,
+          "code": "017469556"
+        },
+        {
+          "ticketDetails": null,
+          "code": "288D18827"
         }
       ]
     }

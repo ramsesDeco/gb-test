@@ -6,7 +6,6 @@ const {
   DEFAULT_TEMPLATE,
   TXT_DIR,
   JSON_DIR,
-  SPONSORS,
   TYPE_OF_CODES_MAPPER
 } = require("./constants");
 

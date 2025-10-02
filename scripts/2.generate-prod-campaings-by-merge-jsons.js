@@ -40,7 +40,7 @@ inputDirs.forEach((dir) => {
 });
 
 const finalOutput = {
-  name: `${CAMPAIGN_PERIOD} Prod campaign`,
+  name: `${CAMPAIGN_PERIOD}-2025 Prod campaign`,
   startDate: CAMPAIGN_PERIOD_DATE.startDate,
   endDate: CAMPAIGN_PERIOD_DATE.endDate,
   allowedStations: [],
@@ -48,7 +48,7 @@ const finalOutput = {
   nationWide: true,
 };
 
-const outputPath = path.join(JSON_DIR, `${CAMPAIGN_PERIOD}-prod-campaign.json`);
+const outputPath = path.join(JSON_DIR, `${CAMPAIGN_PERIOD}-2025-prod-campaign.json`);
 fs.writeFileSync(outputPath, JSON.stringify(finalOutput, null, 2));
 
 console.log(

@@ -19,12 +19,13 @@ const TXT_DIR = path.join(BASE_DIR, "txt", CAMPAIGN_PERIOD);
 
 // Sponsors Directory
 const SPONSORS = {
-  OXXO_GAS: "OXXO GAS",
-  COCA_COLA: "Coca Cola",
-  SPIN: "Spin",
+  SPIN_PREMIA: "SPIN_PREMIA",
+  SPIN_BY_OXXO: "SPIN_BY_OXXO",
+  OXXO_GAS: "OXXO_GAS",
+  OXXO_CEL: "OXXO_CEL",
+  COCA_COLA: "COCA_COLA",
   TECATE: "TECATE",
-  SOL_CLAMATO: "Sol Clamato",
-  OXXO_CEL: "OXXO CEL",
+  SOL_CLAMATO: "SOL_CLAMATO",
 };
 
 // Importar los templates
@@ -35,6 +36,7 @@ const TEMPLATES = {
   ...require("../templates/tecate.json"),
   ...require("../templates/sol-clamato.json"),
   ...require("../templates/oxxo-cel.json"),
+  ...require("../templates/spin-by-oxxo.json"),
 };
 
 const DEFAULT_TEMPLATE = {
